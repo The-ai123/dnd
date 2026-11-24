@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { readdir } from 'node:fs/promises';
 
 export { OriginalAssetStore, assetHash, type OriginalAsset } from './originals';
+export { PyramidJobs, ImageJobError, verifyPyramid, type PyramidManifest, type PyramidJob, type PyramidResult } from './pyramid';
 
 /** Synthetic image: proves packaged sharp/libvips and tile output, without importing user assets. */
 export async function proveImageTiles(directory: string): Promise<void> {

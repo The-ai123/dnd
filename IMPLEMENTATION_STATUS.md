@@ -1,5 +1,7 @@
 # Architecture implementation handoff
 
+E02 branch continuation, November 24, 2026: `codex/e02-image-tiles` implements image pyramid jobs and viewport tile rendering. E02 is Active in `WORK_BOARD.md`, pending branch integration. The evidence below belongs to this branch and does not change main's integrated task status.
+
 Integration verified November 9, 2026: `main` includes A02A, A04 and B02, with their completion records reconciled in `WORK_BOARD.md`. `npm run check` passes TypeScript and 34 tests; Windows packaging and the packaged desktop smoke test pass. Offline snapshot/catalog verification and all six snapshot audit tests pass. The work board has 52 unique task rows, valid statuses/dependencies and no cycles. A02B remains open.
 
 Updated November 6, 2026. The user authorized implementation in the architecture chat. Planning-only wording in older documents records prior scope; unresolved product decisions remain unresolved.
@@ -51,3 +53,13 @@ Completed November 9, 2026 in commit `20e99fd` on `codex/b03-assets` in an isola
 Verification: `npm run check` passed TypeScript and all 42 tests, including eight B03 integration tests. Coverage includes pre/post-publication process exits, failed transaction rollback, historical references after reopen, world isolation, corrupt/missing files, duplicate/empty/multi-chunk originals, linked-directory rejection, disposable/rebuilt tiles and schema upgrades from B02. `npm run package` and `npm run test:e2e` both passed for the isolated Windows x64 package. Dependency versions are unchanged; persistence adds the local assets workspace dependency. [Consumer contract and scope](docs/contracts/B03.md)
 
 B04 still owns durable command/version/revision-journal semantics, B07 owns historical document payloads, B08 owns orphan recovery and E02 owns image decoding/preflight and production tile jobs. B04/E02 are now prerequisite-ready. Product import UI and public asset transport are later work.
+
+## E02 — image pyramids, texture ownership and viewport rendering
+
+The asset utility process now runs serial bounded-queue image jobs with hash verification, JPEG/PNG/WebP/TIFF preflight, EXIF normalization, resource allowances, a small preview, staged 256-pixel PNG pyramids, structured recoverable errors and cooperative cancellation. Successful results publish under unique disposable derived directories; originals and retained asset references are unchanged. The host worker client forwards cancellation, retains image-job error codes and waits for image completion without abandoning jobs at the generic IPC timeout.
+
+The map adapter selects/culls tiles for camera zoom and device pixel ratio, keeps a low-resolution overview beneath loading detail, bounds texture ownership with LRU eviction, limits concurrent loads, and destroys stale/evicted/disposed textures and bitmaps. Pan/zoom, container/display-scale changes and restored WebGL contexts invalidate an otherwise idle renderer. The packaged development scene displays actual worker-generated tiles through a protocol restricted to the synthetic public fixture.
+
+Verification: TypeScript and all 53 source tests pass, including 11 E02 tests; Windows packaging and the expanded packaged smoke test pass. Cases include an 8,192 × 4,096 original producing 512 full-resolution tiles with an explicit 512 MiB engineering allowance, lower-resource rejection, supported formats, edge/overview/preview output, exact original preservation/rebuilds, cancellation and cleanup, queue limits, culling/DPI selection, bounded cache/in-flight work and stale completion disposal. The packaged test covers native utility-process cancellation/retry, tile fetch/decode/WebGL display, emulated 1×/2× display scale, physical canvas resolution, cache accounting, invalid tile rejection, public privacy and player reopen. The player screenshot was visually inspected.
+
+Detailed API, cancellation boundary, memory-accounting limits, supported formats and downstream responsibilities: [E02 consumer contract](docs/contracts/E02.md). Real world/role/scene asset grants and fog-composited pixels remain E01/E07; product import/editor workflows remain later tasks. G03 still owns physical mixed-monitor, representative hardware, total process/GPU memory and frame-time certification. No dependency versions or persistence schemas changed.

@@ -1,5 +1,7 @@
-import { app, BrowserWindow, ipcMain, dialog } from 'electron';
+import { app, BrowserWindow, ipcMain, dialog, protocol } from 'electron';
 import { join } from 'node:path';
+import { readFile } from 'node:fs/promises';
+import type { PyramidResult } from '@dnd/assets';
 import { channels, privateSnapshotSchema, type IpcResponse } from '@dnd/contracts';
 import type { WindowRole } from '@dnd/domain';
 import { WorkerClient } from './worker-client';
@@ -11,6 +13,7 @@ declare const STORYTELLER_WINDOW_VITE_NAME: string;
 declare const PLAYER_WINDOW_VITE_NAME: string;
 
 const roles = new Map<number, WindowRole>();
+protocol.registerSchemesAsPrivileged([{ scheme: 'dnd-tile', privileges: { standard: true, secure: true, supportFetchAPI: true, corsEnabled: true } }]);
 let engine: WorkerClient;
 let assets: WorkerClient;
 let playerWindow: BrowserWindow | undefined;
@@ -50,7 +53,22 @@ void app.whenReady().then(async () => {
   assets = new WorkerClient(join(__dirname, 'asset-process.cjs'), 'Asset jobs');
   const dataPath = process.env['DND_SMOKE_DATA'] ?? app.getPath('userData');
   await engine.call('initialize', dataPath);
-  imageTilesVerified = await assets.call('probe', join(dataPath, 'compatibility', 'tiles')) === true;
+  const fixture = await assets.call('probe', join(dataPath, 'compatibility', 'tiles')) as PyramidResult;
+  imageTilesVerified = fixture.manifest.version === 1;
+  // Synthetic public pixels only. E01 owns real scene grants and fog-composited tiles.
+  protocol.handle('dnd-tile', async request => {
+    const url = new URL(request.url);
+    const parts = /^\/(\d+)\/(\d+)\/(\d+)$/.exec(url.pathname);
+    if (request.method !== 'GET' || url.hostname !== 'compat' || url.search || !parts) return new Response(null, { status: 404 });
+    const [level, x, y] = parts.slice(1).map(Number) as [number, number, number];
+    const scale = 2 ** (fixture.manifest.maxLevel - level);
+    if (!Number.isSafeInteger(level) || level < 0 || level > fixture.manifest.maxLevel
+      || x >= Math.ceil(fixture.manifest.width / scale / 256) || y >= Math.ceil(fixture.manifest.height / scale / 256)) return new Response(null, { status: 404 });
+    try {
+      const bytes = await readFile(join(fixture.directory, 'image_files', String(level), `${x}_${y}.png`));
+      return new Response(bytes, { headers: { 'Content-Type': 'image/png', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' } });
+    } catch { return new Response(null, { status: 404 }); }
+  });
   for (const role of ['storyteller', 'player'] as const) {
     ipcMain.handle(role === 'storyteller' ? channels.storytellerRequest : channels.playerRequest, async (event, input: unknown) =>
       handleIpcRequest({ registeredRole: roles.get(event.sender.id), isMainFrame: event.senderFrame !== null && event.senderFrame === event.sender.mainFrame }, role, input, async request => {
