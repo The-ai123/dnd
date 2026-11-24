@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: November 9, 2026. A02A groundwork, A04 geometry feasibility and B02 storage are integrated. A02B retains the remaining full-catalog coverage work. Completion evidence and downstream prerequisites are recorded below.
+Updated: November 24, 2026. E02 is Complete on `codex/e02-image-tiles` after implementation, verification and final acceptance review. Main integration remains separate. Completion evidence and downstream prerequisites are recorded below.
 
 ## 1. Status rules
 
@@ -63,7 +63,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | D05 | Notes/quests/lore with rich text and record links | To Do | — | D01, C06 | Build |
 | D06 | Tiered loot/shop generation drafts/finalized stock | To Do | — | D01, B07 | Build |
 | E01 | Private/public scene projections and epochs | To Do | — | B04, B05 | Build |
-| E02 | Tile-image jobs, GPU cache and viewport renderer | Active | Codex — E02 chat (`codex/e02-image-tiles`) | A03, B03 | Build |
+| E02 | Tile-image jobs, GPU cache and viewport renderer | Complete | Codex — E02 chat (`codex/e02-image-tiles`) | A03, B03 | Build |
 | E03 | Geometry editor/grid/scale/cameras | To Do | — | A04, E02, D02 | Build |
 | E04 | Square tokens/stacks/health/conditions/selection/targets | To Do | — | E01, E03, A05 | Build |
 | E05 | Hover/retained/pinned inspectors and party HP panel | To Do | — | E04, D01 | Build |
@@ -85,7 +85,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03 and S01.
-- **Active:** E02 on `codex/e02-image-tiles`; implementation and branch verification are recorded in its claim below.
+- **Complete on this branch:** E02; implementation, verification and final review are recorded below. Main integration remains separate.
 - **Next:** B04 remains ready to claim. E03/E06 retain their other prerequisites. S02 still needs B07; F04 still needs D01 and F02.
 
 ### Ready parallel work — November 9 handoff
@@ -95,17 +95,17 @@ The following lanes have completed task prerequisites. They are opportunities, n
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
 | B04 | Atomic commands, idempotency, record revisions and query projections | Ready from main after B02/B03. Claim command execution/history modules in `packages/engine/**`, specific `packages/persistence/**` integration files and command tests. Use [B03 consumer contract](docs/contracts/B03.md) |
-| E02 | Production image tile jobs, GPU cache and viewport rendering | Ready from main after A03/B03. Claim `packages/map-view/**`, specific background image/tile worker files and rendering tests. Coordinate asset/persistence access through the B03 contract; renderer code receives safe projections |
+| E02 | Production image tile jobs, GPU cache and viewport rendering | Complete on `codex/e02-image-tiles`; see the reviewed consumer contract and completion evidence below. Main integration remains separate |
 
-B04 is prerequisite-ready To Do; E02 is claimed Active on its own branch. Keep native dependency changes, root status files and shared manifests under one integrator. Split shared asset/persistence files explicitly before either lane edits them.
+B04 is prerequisite-ready To Do; E02 is Complete on its own branch. Keep native dependency changes, root status files and shared manifests under one integrator. Split shared asset/persistence files explicitly before either lane edits them.
 
 A02A removes the content-planning blocker from S02, but S02 still requires B07. F04 still requires D01 and F02. F05 requires A02B. S03 retains its S02 dependency and baseline-completeness checks. B03 is integrated, so B04 and E02 are eligible in parallel. After B04, B05 and B07 become eligible in parallel. These later waves are conditional.
 
-### E02 active claim — November 9, 2026
+### E02 completed claim — November 24, 2026
 
-Codex — this E02 chat owns `codex/e02-image-tiles` in an isolated worktree. Prerequisites A03/B03 are Complete. Write scope: `packages/assets/src/pyramid.ts`, `packages/assets/src/index.ts`, `packages/map-view/**`, `apps/desktop/main/asset-process.ts`, `apps/desktop/main/index.ts`, `apps/desktop/main/worker-client.ts`, `apps/desktop/player/index.html`, `tests/integration/tiles.test.ts`, `tests/e2e/desktop.spec.ts`, `docs/contracts/E02.md`, `IMPLEMENTATION_STATUS.md`, and this board. B03 originals/repositories and existing main-checkout deletions remain outside this claim. Implement bounded cancellable pyramid jobs, viewport tile selection, bounded texture ownership, and rendering verification. Status remains Active until acceptance evidence is reviewed/integrated.
+Codex — this E02 chat owns `codex/e02-image-tiles` in an isolated worktree. Prerequisites A03/B03 are Complete. Write scope: `packages/assets/src/pyramid.ts`, `packages/assets/src/index.ts`, `packages/map-view/**`, `apps/desktop/main/asset-process.ts`, `apps/desktop/main/index.ts`, `apps/desktop/main/worker-client.ts`, `apps/desktop/player/index.html`, `tests/integration/tiles.test.ts`, `tests/e2e/desktop.spec.ts`, `docs/contracts/E02.md`, `IMPLEMENTATION_STATUS.md`, and this board. B03 originals/repositories and existing main-checkout deletions remain outside this claim. Bounded cancellable pyramid jobs, viewport tile selection, bounded texture ownership, and rendering verification are implemented in `8981a63`. Final acceptance review is complete.
 
-November 24 continuation: implementation is ready on this branch with resource-aware preflight, four tested single-frame formats, cancellable serial native jobs, staged pyramid publication and small previews; visible-tile/DPI selection, overview fallback, bounded LRU textures and stale-result disposal; and a synthetic-only packaged tile transport. Branch verification covers TypeScript, 53 source tests, Windows packaging and packaged DPI/native cancellation/privacy/window-reopen checks. See [E02 consumer contract and evidence](docs/contracts/E02.md). Physical mixed-monitor/performance certification remains G03; E01/E07 retain real public grants/fog. E02 is still **Active** (in progress), as requested, pending branch integration; no downstream prerequisite is promoted on main.
+November 24 completion: resource-aware preflight, four tested single-frame formats, cancellable serial native jobs, staged pyramid publication and small previews; visible-tile/DPI selection, overview fallback, bounded LRU textures and stale-result disposal; and a synthetic-only packaged tile transport satisfy E02's acceptance scope. TypeScript, all 53 source tests, Windows packaging and packaged DPI/native cancellation/privacy/window-reopen checks pass. Final source/diff review and `git diff --check` pass. See [E02 consumer contract and evidence](docs/contracts/E02.md). Physical mixed-monitor/performance certification remains G03; E01/E07 retain real public grants/fog. Status is **Complete** on this branch following the user's instruction to finish. Main is unchanged; E03 still requires D02.
 
 ### B03 completed claim — November 9, 2026
 
