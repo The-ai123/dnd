@@ -51,3 +51,12 @@ Completed November 9, 2026 in commit `20e99fd` on `codex/b03-assets` in an isola
 Verification: `npm run check` passed TypeScript and all 42 tests, including eight B03 integration tests. Coverage includes pre/post-publication process exits, failed transaction rollback, historical references after reopen, world isolation, corrupt/missing files, duplicate/empty/multi-chunk originals, linked-directory rejection, disposable/rebuilt tiles and schema upgrades from B02. `npm run package` and `npm run test:e2e` both passed for the isolated Windows x64 package. Dependency versions are unchanged; persistence adds the local assets workspace dependency. [Consumer contract and scope](docs/contracts/B03.md)
 
 B04 still owns durable command/version/revision-journal semantics, B07 owns historical document payloads, B08 owns orphan recovery and E02 owns image decoding/preflight and production tile jobs. B04/E02 are now prerequisite-ready. Product import UI and public asset transport are later work.
+
+
+## B04 — atomic command foundation (November 9, 2026)
+
+Branch `codex/b04-commands` implements schema-4 command outcomes, ordered world revisions, immutable before/after record history and atomic multi-record/link/asset updates. A storage-independent engine authority serializes commands/queries, installs trusted handlers and notifies only after commit. Retries retain the original durable result across restart; conflicts are durable terminal outcomes; command ID reuse with altered input is rejected. Revision-zero adoption preserves current legacy payloads/links/assets and then forbids direct record writes. Deletion retains history/assets and recreation advances record versions.
+
+Consumer API, retry semantics, adoption limits and downstream boundaries: [B04 contract](docs/contracts/B04.md). Production session handlers remain uninstalled until B05/B06 implement the lifecycle/reservation/backup policies. The desktop fixture remains unchanged; this task does not claim playable session workflows, product replay/restore, editor checkpoints or production E01 scene projections.
+
+Final verification, November 24, 2026: `npm run check` passes TypeScript and all 52 tests, including ten B04 cases; `npm run package` and `npm run test:e2e` pass. Native packaging requires a normal staging directory outside the hidden worktree/cache path so existing native-unpack globs match. No dependency or packaging-configuration changes were needed. B04 remains Active on its own branch pending main integration.

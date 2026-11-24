@@ -1,3 +1,5 @@
+export { CommandAuthority } from './commands';
+
 import type { PrivateSnapshot, PublicScene, PlayerSelection } from '@dnd/contracts';
 
 export interface EngineEntity {

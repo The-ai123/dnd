@@ -5,6 +5,8 @@ import { idSchema, recordReferenceSchema, revisionSchema } from '@dnd/contracts'
 import type Database from 'better-sqlite3';
 import { OriginalAssetStore, assetHash, type OriginalAsset } from '@dnd/assets/originals';
 import { openWriter, type Migration } from './database';
+import { commandMigration, currentRevision, executeCommand, readerView } from './commands';
+import type { CommandHandler, CommandReader, WorldCommand } from '@dnd/contracts';
 import { checkStorageEntry, localDirectory } from './layout';
 
 type RecordReference = ReturnType<typeof recordReferenceSchema.parse>;
@@ -72,6 +74,7 @@ const worldMigrations: readonly Migration[] = [
     CREATE INDEX record_asset_references_hash ON record_asset_references (hash);
     INSERT INTO record_asset_versions SELECT kind, recordId, version FROM records;
   `),
+  commandMigration,
 ];
 
 function databasePath(folder: string, name: string): string {
@@ -169,7 +172,36 @@ export class WorldRepository {
     `).all(recordReferenceSchema.parse(reference)) as RecordReference[];
   }
 
+  get revision(): number { return currentRevision(this.db); }
+
+  execute(command: WorldCommand, handler: CommandHandler) {
+    if (this.db.inTransaction) throw new Error('Nested command execution is forbidden');
+    return executeCommand(this.db, this, this.worldInstanceId, command, handler,
+      (record, links, assets) => this.writeRecord(record, links, assets));
+  }
+
+  project<T>(builder: (reader: CommandReader) => T): { worldInstanceId: string; revision: number; value: T } {
+    return this.db.transaction(() => {
+      const value = builder(readerView(this));
+      if (value && typeof (value as { then?: unknown }).then === 'function') throw new Error('Projection must be synchronous');
+      return { worldInstanceId: this.worldInstanceId, revision: this.revision, value };
+    })();
+  }
+
+  history(reference: RecordReference): { version: number; revision: number; beforeState: string; afterState: string }[] {
+    return this.db.prepare('SELECT version, revision, beforeState, afterState FROM record_revisions WHERE kind = @kind AND recordId = @recordId ORDER BY version')
+      .all(recordReferenceSchema.parse(reference)) as { version: number; revision: number; beforeState: string; afterState: string }[];
+  }
+
+  /** Legacy/bootstrap writes are permitted only before the first command outcome. */
   write(record: StoredRecord, links: readonly RecordReference[] = [], assets: readonly string[] = []): void {
+    if (this.db.inTransaction) throw new Error('Bootstrap writes cannot run inside a command or query');
+    if (this.db.prepare('SELECT 1 FROM command_outcomes LIMIT 1').get()) throw new Error('Use command execution after adopting the journal');
+    this.writeRecord(record, links, assets);
+    // The first durable command outcome captures the legacy revision-zero baseline.
+  }
+
+  private writeRecord(record: StoredRecord, links: readonly RecordReference[] = [], assets: readonly string[] = []): void {
     recordReferenceSchema.parse({ kind: record.kind, recordId: record.recordId });
     revisionSchema.parse(record.version);
     revisionSchema.min(1).parse(record.documentVersion);

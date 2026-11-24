@@ -42,7 +42,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B01 | Strict domain/IPC contracts and role-scoped envelopes | Complete | Codex — B01 implementation chat | A01, A03 | Build |
 | B02 | World/catalog storage, migrations, writer repositories | Complete | Codex — B02 implementation chat (`codex/b02-world-storage`) | B01 | Build |
 | B03 | Immutable original-asset ingestion/references | Complete | Codex — B03 chat (`codex/b03-assets`) | B02 | Build |
-| B04 | Atomic commands, idempotency, revisions/projections | To Do | — | B02, B03 | Build |
+| B04 | Atomic commands, idempotency, revisions/projections | Active | Codex — B04 chat (`codex/b04-commands`) | B02, B03 | Build |
 | B05 | Canonical identities, sessions, clocks, reservations | To Do | — | B04 | Build |
 | B06 | Session action groups, conflict-aware undo/redo, completion | To Do | — | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | To Do | — | B04, A05 | Build |
@@ -85,18 +85,19 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03 and S01.
-- **Next:** B04 and E02 can start in parallel. E03/E06 retain their other prerequisites. S02 still needs B07; F04 still needs D01 and F02.
+- **Active:** B04 is claimed by this chat on `codex/b04-commands`; E02 remains a separate lane.
+- **Next:** B04 is underway; E02 can proceed independently. E03/E06 retain their other prerequisites. S02 still needs B07; F04 still needs D01 and F02.
 
 ### Ready parallel work — November 9 handoff
 
-The following lanes have completed task prerequisites. They are opportunities, not new claims. The assigned owner must record exact paths before writing and satisfy the task's own evidence/gate.
+The following lanes have completed task prerequisites. B04 is claimed below; other lanes require their own claim. The assigned owner must record exact paths before writing and satisfy the task's own evidence/gate.
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B04 | Atomic commands, idempotency, record revisions and query projections | Ready from main after B02/B03. Claim command execution/history modules in `packages/engine/**`, specific `packages/persistence/**` integration files and command tests. Use [B03 consumer contract](docs/contracts/B03.md) |
+| B04 | Atomic commands, idempotency, record revisions and query projections | Active on `codex/b04-commands` after B02/B03. Claim command execution/history modules in `packages/engine/**`, specific `packages/persistence/**` integration files and command tests. Use [B03 consumer contract](docs/contracts/B03.md) |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Ready from main after A03/B03. Claim `packages/map-view/**`, specific background image/tile worker files and rendering tests. Coordinate asset/persistence access through the B03 contract; renderer code receives safe projections |
 
-B04 and E02 are the two currently prerequisite-ready To Do tasks. Keep native dependency changes, root status files and shared manifests under one integrator. Split shared asset/persistence files explicitly before either lane edits them.
+B04 is Active in this chat; E02 is the other prerequisite-ready lane. Keep native dependency changes, root status files and shared manifests under one integrator. Split shared asset/persistence files explicitly before either lane edits them.
 
 A02A removes the content-planning blocker from S02, but S02 still requires B07. F04 still requires D01 and F02. F05 requires A02B. S03 retains its S02 dependency and baseline-completeness checks. B03 is integrated, so B04 and E02 are eligible in parallel. After B04, B05 and B07 become eligible in parallel. These later waves are conditional.
 
@@ -253,3 +254,9 @@ Partial-work handoff (if any):
 - **P03:** WORK_BOARD.md added; all implementation tasks assigned explicit dependencies, gate and initial status; no Active implementation claim or fabricated validation. Dependency consistency/cycle checks recorded by this planning update.
 
 Future completion entry: `Task | Owner | Date | Commit/files | Behavioral/test evidence | Remaining limitations/new task IDs`.
+
+### B04 active claim — November 9, 2026
+
+Codex — B04 chat owns `codex/b04-commands`. B02/B03 are integrated. Exact write scope: `packages/contracts/src/commands.ts`, `packages/contracts/src/index.ts`, `packages/persistence/src/repositories.ts`, `packages/persistence/src/commands.ts`, `packages/engine/src/commands.ts`, `packages/engine/src/index.ts`, `tests/integration/commands.test.ts`, schema-version assertions in `tests/integration/persistence.test.ts` and `tests/integration/assets.test.ts`, `docs/contracts/B04.md`, `IMPLEMENTATION_STATUS.md` and this board. Evidence: atomic state/history/assets, durable retries/conflicts, process-exit rollback/lost acknowledgement, revision-tagged projections and post-commit publication. Lifecycle policies remain B05/B06; checkpoints remain B07. Existing main deletions are preserved.
+
+Implementation and final review finished November 24, 2026. TypeScript and all 52 tests pass, including ten B04 cases and pre/post-commit process exits. Windows packaging and the packaged two-window/native/privacy smoke test pass. [Consumer contract and limits](docs/contracts/B04.md). B04 remains **Active**, as requested, pending main integration; downstream tasks are not claimed. Dependency versions and packaging configuration are unchanged. Packaging verification used a fresh normal temporary directory: staging under the hidden worktree/cache directories prevents the existing native-unpack glob from matching.
