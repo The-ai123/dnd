@@ -43,7 +43,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B02 | World/catalog storage, migrations, writer repositories | Complete | Codex — B02 implementation chat (`codex/b02-world-storage`) | B01 | Build |
 | B03 | Immutable original-asset ingestion/references | Complete | Codex — B03 chat (`codex/b03-assets`) | B02 | Build |
 | B04 | Atomic commands, idempotency, revisions/projections | Complete | Codex — B04 chat (`codex/b04-commands`) | B02, B03 | Build |
-| B05 | Canonical identities, sessions, clocks, reservations | To Do | — | B04 | Build |
+| B05 | Canonical identities, sessions, clocks, reservations | Complete | Codex — B05 session chat (`codex/b05-sessions`) | B04 | Build |
 | B06 | Session action groups, conflict-aware undo/redo, completion | To Do | — | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | To Do | — | B04, A05 | Build |
 | B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
@@ -85,8 +85,8 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03 and S01.
-- **Complete on this branch:** B04, implementation commit `9c93d16`; verification and final review are recorded below. Main integration is pending.
-- **Next:** Integrating B04 makes B05 and B07 prerequisite-ready. E02 can proceed independently. E03/E06 retain their other prerequisites. S02 still needs B07; F04 still needs D01 and F02.
+- **Complete on this branch:** B04, implementation commit `9c93d16`. B05 is also complete, with verification recorded below. Main integration is pending.
+- **Next after B05 verification/integration:** B06, B07 and E01 are prerequisite-ready on this branch. E02 can proceed independently. C05 still needs B07; D02 still needs B07/C07; S02 still needs B07.
 
 ### Ready parallel work — November 9 handoff
 
@@ -97,7 +97,7 @@ The following lanes have completed task prerequisites. B04 is complete on this b
 | B04 | Atomic commands, idempotency, record revisions and query projections | Complete on `codex/b04-commands` in `9c93d16`; main integration pending. Consumers use the [B04 contract](docs/contracts/B04.md) |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Ready from main after A03/B03. Claim `packages/map-view/**`, specific background image/tile worker files and rendering tests. Coordinate asset/persistence access through the B03 contract; renderer code receives safe projections |
 
-B04 implementation and review are complete on this branch; E02 is the remaining prerequisite-ready lane. Keep native dependency changes, root status files and shared manifests under one integrator. Coordinate shared asset/persistence files before editing them.
+B04 implementation and review are complete on this branch; B05 is also complete here. B06, B07, E01 and E02 are prerequisite-ready lanes on this branch. Keep native dependency changes, root status files and shared manifests under one integrator. Coordinate shared asset/persistence files before editing them.
 
 A02A removes the content-planning blocker from S02, but S02 still requires B07. F04 still requires D01 and F02. F05 requires A02B. S03 retains its S02 dependency and baseline-completeness checks. B03 is integrated, so B04 and E02 are eligible in parallel. After B04, B05 and B07 become eligible in parallel. These later waves are conditional.
 
@@ -260,3 +260,9 @@ Future completion entry: `Task | Owner | Date | Commit/files | Behavioral/test e
 Codex — B04 chat owns `codex/b04-commands`. B02/B03 are integrated. Exact write scope: `packages/contracts/src/commands.ts`, `packages/contracts/src/index.ts`, `packages/persistence/src/repositories.ts`, `packages/persistence/src/commands.ts`, `packages/engine/src/commands.ts`, `packages/engine/src/index.ts`, `tests/integration/commands.test.ts`, schema-version assertions in `tests/integration/persistence.test.ts` and `tests/integration/assets.test.ts`, `docs/contracts/B04.md`, `IMPLEMENTATION_STATUS.md` and this board. Evidence: atomic state/history/assets, durable retries/conflicts, process-exit rollback/lost acknowledgement, revision-tagged projections and post-commit publication. Lifecycle policies remain B05/B06; checkpoints remain B07. Existing main deletions are preserved.
 
 Implementation and final review finished November 24, 2026 in commit `9c93d16`. TypeScript and all 52 tests pass, including ten B04 cases and pre/post-commit process exits. Windows packaging and the packaged two-window/native/privacy smoke test pass. [Consumer contract and limits](docs/contracts/B04.md). Status is **Complete** following the user's instruction to finish. Main integration remains pending; downstream tasks are not claimed. Dependency versions and packaging configuration are unchanged. Packaging verification used a fresh normal temporary directory: staging under the hidden worktree/cache directories prevents the existing native-unpack glob from matching.
+
+### B05 completed claim — December 24, 2026
+
+Owner: Codex — B05 session chat. Based on completed B04 commit d808a32; user requested B05. Isolated branch codex/b05-sessions preserves main checkout deletions. Exact write paths: packages/contracts/src/{lifecycle,index,envelopes,commands}.ts, packages/engine/src/{sessions,index}.ts, packages/persistence/src/{lifecycle,commands,repositories}.ts, tests/integration/sessions.test.ts, apps/desktop/main/ipc-boundary.ts (command-result correlation), docs/contracts/B05.md, WORK_BOARD.md, IMPLEMENTATION_STATUS.md. No competing claims in these paths on this branch. B06 history sealing, C02 backup orchestration, D02 placement commands and F02 full effect resolution remain downstream.
+
+Completion evidence: strict canonical graph/schema and relationship validation; atomic party/membership reservations; read-only manager ownership and owning-session edits; present-state Resume/Continue; all completed-session fields frozen; independent explicit clocks and preserved shared-effect duration with recorded turn handoff choices. TypeScript and all 62 tests (ten B05 cases), Windows packaging and the packaged two-window/native/privacy smoke test pass. Final regression suite ran independently after a concurrent-packaging asset-test timeout. Packaging used a normal temporary directory for the existing native-unpack glob. See [B05 contract](docs/contracts/B05.md). Status: **Complete** on this branch after implementation and final review; main integration remains pending. B06/B07/E01 are prerequisite-ready on this branch; C02/C05/D02/F01 retain their other dependencies. No downstream task is claimed. Existing main deletions and dependency versions are unchanged.

@@ -6,6 +6,7 @@ import type Database from 'better-sqlite3';
 import { OriginalAssetStore, assetHash, type OriginalAsset } from '@dnd/assets/originals';
 import { openWriter, type Migration } from './database';
 import { commandMigration, currentRevision, executeCommand, readerView } from './commands';
+import { validateLifecycle } from './lifecycle';
 import type { CommandHandler, CommandReader, WorldCommand } from '@dnd/contracts';
 import { checkStorageEntry, localDirectory } from './layout';
 
@@ -165,6 +166,11 @@ export class WorldRepository {
       .get(recordReferenceSchema.parse(reference)) as StoredRecord | undefined;
   }
 
+  list(kind: RecordReference['kind']): StoredRecord[] {
+    recordReferenceSchema.shape.kind.parse(kind);
+    return this.db.prepare('SELECT * FROM records WHERE kind = ? ORDER BY recordId').all(kind) as StoredRecord[];
+  }
+
   linksFrom(reference: RecordReference): RecordReference[] {
     return this.db.prepare(`
       SELECT targetKind AS kind, targetId AS recordId FROM record_links
@@ -197,7 +203,10 @@ export class WorldRepository {
   write(record: StoredRecord, links: readonly RecordReference[] = [], assets: readonly string[] = []): void {
     if (this.db.inTransaction) throw new Error('Bootstrap writes cannot run inside a command or query');
     if (this.db.prepare('SELECT 1 FROM command_outcomes LIMIT 1').get()) throw new Error('Use command execution after adopting the journal');
-    this.writeRecord(record, links, assets);
+    this.db.transaction(() => {
+      this.writeRecord(record, links, assets);
+      validateLifecycle(this);
+    })();
     // The first durable command outcome captures the legacy revision-zero baseline.
   }
 

@@ -1,4 +1,5 @@
 import type Database from 'better-sqlite3';
+import { guardLifecycleChanges, validateLifecycle } from './lifecycle';
 import { idSchema, revisionSchema, worldCommandSchema, type CommandExecution, type CommandHandler,
   type CommandReader, type IpcResponse, type RecordReference, type WorldCommand } from '@dnd/contracts';
 
@@ -40,7 +41,7 @@ export function currentRevision(db: Database.Database): number {
   return db.prepare('SELECT revision FROM world_revision WHERE singleton = 1').pluck().get() as number;
 }
 export function readerView(reader: CommandReader): CommandReader {
-  return Object.freeze({ get: reader.get.bind(reader), linksFrom: reader.linksFrom.bind(reader), assetsFor: reader.assetsFor.bind(reader) });
+  return Object.freeze({ list: reader.list.bind(reader), get: reader.get.bind(reader), linksFrom: reader.linksFrom.bind(reader), assetsFor: reader.assetsFor.bind(reader) });
 }
 function snapshot(reader: CommandReader, ref: RecordReference): unknown {
   const record = reader.get(ref);
@@ -81,6 +82,7 @@ export function executeCommand(db: Database.Database, reader: CommandReader, wor
     const plan = handler(readerView(reader), structuredClone(command));
     if (!plan || !Array.isArray(plan.changes) || plan.changes.length > 1024) throw new Error('Invalid synchronous command plan');
     const changes = structuredClone(plan.changes);
+    guardLifecycleChanges(reader, command, changes);
     const touched = new Set<string>();
     for (const change of changes) {
       const ref = change.reference;
@@ -113,6 +115,7 @@ export function executeCommand(db: Database.Database, reader: CommandReader, wor
         for (const target of change.links ?? []) insert.run(change.reference.kind, change.reference.recordId, target.kind, target.recordId);
       }
     });
+    validateLifecycle(reader);
     changes.forEach((change, i) => db.prepare('INSERT INTO record_revisions VALUES (?, ?, ?, ?, ?, ?)')
       .run(change.reference.kind, change.reference.recordId, versions[i], revision, JSON.stringify(before[i]), JSON.stringify(snapshot(reader, change.reference))));
     db.prepare('UPDATE world_revision SET revision = ? WHERE singleton = 1').run(revision);

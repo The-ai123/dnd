@@ -1,5 +1,13 @@
 # Architecture implementation handoff
 
+## B05 — canonical identities, sessions, clocks and reservations
+
+Completed December 24, 2026 on `codex/b05-sessions`, based on completed B04 (`d808a32`). Strict canonical documents, trusted lifecycle handlers and transactional final-graph guards enforce immediate party reservations, committed shared-record inclusion, owning-session edits, completed-session immutability and one current placement per canonical creature. Present-state Resume/Continue preserves canonical HP/inventory/effects. Manager inspection reports read-only ownership. Campaign clocks advance independently through explicit commands; shared-effect handoffs preserve duration and record required turn-trigger rulings, including an explicit choice to retain existing context before a new encounter exists.
+
+`npm run check` passes TypeScript and 62 tests, including ten B05 integration cases. Windows packaging and the final packaged two-window/native/privacy smoke test pass. The final suite ran independently after an existing asset test timed out during concurrent packaging. Packaging used a normal temporary directory, as required by the existing native-unpack glob behavior; no packaging/dependency changes were made. Main checkout's pre-existing package-file deletions remain untouched. Main integration is pending.
+
+[B05 consumer contract](docs/contracts/B05.md) documents APIs and downstream requirements. World/catalog database schema versions remain 4/1. Production session creation still requires a trusted C02 successful-backup admission; the desktop remains its existing fixture. B06 owns completion/history seals and undo/redo, D02/D04 own full layout/transfer/Start integration, B07 owns editor/draft versions, and F02 owns full effects/turn resolution. None of those tasks is claimed complete here.
+
 Integration verified November 9, 2026: `main` includes A02A, A04 and B02, with their completion records reconciled in `WORK_BOARD.md`. `npm run check` passes TypeScript and 34 tests; Windows packaging and the packaged desktop smoke test pass. Offline snapshot/catalog verification and all six snapshot audit tests pass. The work board has 52 unique task rows, valid statuses/dependencies and no cycles. A02B remains open.
 
 Updated November 6, 2026. The user authorized implementation in the architecture chat. Planning-only wording in older documents records prior scope; unresolved product decisions remain unresolved.

@@ -24,7 +24,7 @@ export async function handleIpcRequest(
     if (response.requestId !== parsed.data.requestId || (response.ok && (
       (parsed.data.operation === 'host.snapshot' || parsed.data.operation === 'world.snapshot')
         ? response.result.type !== (channelRole === 'storyteller' ? 'private-snapshot' : 'public-snapshot')
-        : parsed.data.operation.startsWith('session.') ? response.result.type !== 'committed' : response.result.type !== 'acknowledged'
+        : 'commandId' in parsed.data ? response.result.type !== 'committed' : response.result.type !== 'acknowledged'
     ))) throw new Error('Invalid authority response');
     if (response.ok && 'worldInstanceId' in parsed.data) {
       const result = response.result;

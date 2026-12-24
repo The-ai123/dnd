@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { expectedRecordVersionsSchema, idSchema, revisionSchema, versionConflictSchema } from './domain';
 import { playerSelectionSchema, privateSnapshotSchema, publicSceneSchema } from './projections';
+import { campaignDocumentSchema, entityDocumentSchema, locationDocumentSchema, memberSchema, clockHandoffSchema } from './lifecycle';
 
 const header = { protocolVersion: z.literal(1), requestId: idSchema };
 const worldBinding = { worldInstanceId: idSchema };
@@ -12,10 +13,27 @@ const commandHeader = {
 /** Only reviewed command shapes are admitted. New handlers must extend this union. */
 export const worldCommandSchema = z.discriminatedUnion('operation', [
   z.object({ ...commandHeader, operation: z.literal('session.create'), payload: z.object({
-    sessionId: idSchema, campaignId: idSchema, continuationOf: idSchema.optional(),
+    sessionId: idSchema, campaignId: idSchema, continuationOf: idSchema.optional(), handoffs: z.array(clockHandoffSchema).max(256).optional(),
   }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.complete'), sessionId: idSchema, payload: z.object({}).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('campaign.create'), payload: z.object({ campaignId: idSchema, document: campaignDocumentSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('entity.create'), payload: z.object({ entityId: idSchema, document: entityDocumentSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('location.create'), payload: z.object({ locationId: idSchema, document: locationDocumentSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('session.include'), sessionId: idSchema,
+    payload: z.object({ members: z.array(memberSchema).min(1).max(256), handoffs: z.array(clockHandoffSchema).max(256).optional() }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('session.update'), sessionId: idSchema,
+    payload: z.object({ title: z.string().trim().min(1).max(256), summary: z.string().max(1_000_000), tags: z.array(z.string().max(256)).max(256) }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('campaign.advance-clock'), sessionId: idSchema,
+    payload: z.object({ seconds: revisionSchema.min(1) }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('entity.interact'), sessionId: idSchema,
+    payload: z.object({ entityId: idSchema, hp: revisionSchema.optional(), handoffs: z.array(clockHandoffSchema.omit({ entityId: true })).max(256) }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('canonical.update'), sessionId: idSchema.optional(), payload: z.discriminatedUnion('kind', [
+    z.object({ kind: z.literal('entity'), recordId: idSchema, document: entityDocumentSchema }).strict(),
+    z.object({ kind: z.literal('location'), recordId: idSchema, document: locationDocumentSchema }).strict(),
+    z.object({ kind: z.literal('campaign'), recordId: idSchema, document: campaignDocumentSchema }).strict(),
+  ]) }).strict(),
 ]).superRefine((command, context) => {
+  if (command.operation !== 'session.create' && command.operation !== 'session.complete') return;
   const sessionId = command.operation === 'session.create' ? command.payload.sessionId : command.sessionId;
   const expectation = command.expectedRecordVersions.find(record => record.kind === 'session' && record.recordId === sessionId);
   if (!expectation || (command.operation === 'session.create' ? expectation.version !== null : expectation.version === null)) {
@@ -41,7 +59,7 @@ export const playerRequestSchema = z.discriminatedUnion('operation', [
 export const requestSchema = z.union([storytellerRequestSchema, playerRequestSchema]);
 
 export const failureSchema = z.discriminatedUnion('code', [
-  z.object({ code: z.enum(['INVALID_REQUEST', 'UNAUTHORIZED', 'WORLD_MISMATCH', 'UNSUPPORTED_OPERATION', 'INVALID_SELECTION', 'INTERNAL_ERROR']), message: z.string().max(512) }).strict(),
+  z.object({ code: z.enum(['INVALID_REQUEST', 'UNAUTHORIZED', 'WORLD_MISMATCH', 'UNSUPPORTED_OPERATION', 'INVALID_SELECTION', 'INTERNAL_ERROR', 'DOMAIN_REJECTED']), message: z.string().max(512) }).strict(),
   z.object({ code: z.literal('VERSION_CONFLICT'), message: z.string().max(512), conflicts: z.array(versionConflictSchema).min(1).max(1024) }).strict(),
 ]);
 export const responseSchema = z.discriminatedUnion('ok', [

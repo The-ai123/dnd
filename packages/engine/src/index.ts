@@ -1,4 +1,5 @@
 export { CommandAuthority } from './commands';
+export { sessionHandlers, inspectCanonical, resumeSession, type SessionStartAdmission } from './sessions';
 
 import type { PrivateSnapshot, PublicScene, PlayerSelection } from '@dnd/contracts';
 
