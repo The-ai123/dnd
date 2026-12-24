@@ -1,3 +1,4 @@
+export { createEditorHandler, type EditorServices, type EditorValidation } from './documents';
 export { CommandAuthority } from './commands';
 
 import type { PrivateSnapshot, PublicScene, PlayerSelection } from '@dnd/contracts';

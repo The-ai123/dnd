@@ -1,10 +1,11 @@
 import { randomUUID } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { idSchema, recordReferenceSchema, revisionSchema } from '@dnd/contracts';
+import { editorDocumentSchema, editorDraftSchema, idSchema, recordReferenceSchema, revisionSchema, type EditorMetadata } from '@dnd/contracts';
 import type Database from 'better-sqlite3';
 import { OriginalAssetStore, assetHash, type OriginalAsset } from '@dnd/assets/originals';
 import { openWriter, type Migration } from './database';
+import { checkpointMigration, reconstruct, saveCheckpoint, type WorldCheckpoint } from './checkpoints';
 import { commandMigration, currentRevision, executeCommand, readerView } from './commands';
 import type { CommandHandler, CommandReader, WorldCommand } from '@dnd/contracts';
 import { checkStorageEntry, localDirectory } from './layout';
@@ -75,6 +76,7 @@ const worldMigrations: readonly Migration[] = [
     INSERT INTO record_asset_versions SELECT kind, recordId, version FROM records;
   `),
   commandMigration,
+  checkpointMigration,
 ];
 
 function databasePath(folder: string, name: string): string {
@@ -191,6 +193,47 @@ export class WorldRepository {
   history(reference: RecordReference): { version: number; revision: number; beforeState: string; afterState: string }[] {
     return this.db.prepare('SELECT version, revision, beforeState, afterState FROM record_revisions WHERE kind = @kind AND recordId = @recordId ORDER BY version')
       .all(recordReferenceSchema.parse(reference)) as { version: number; revision: number; beforeState: string; afterState: string }[];
+  }
+
+  /** One newest-first list across valid commits and all private draft branches. */
+  editorHistory(reference: RecordReference): {
+    revision: number; version: number; state: 'valid' | 'draft'; metadata: EditorMetadata; reference: RecordReference;
+  }[] {
+    const target = recordReferenceSchema.parse(reference);
+    return this.db.transaction(() => {
+      const rows = this.db.prepare(`SELECT kind, recordId, version, revision, afterState FROM record_revisions
+        WHERE (kind = @kind AND recordId = @recordId) OR kind = 'draft' ORDER BY revision DESC, kind, recordId`)
+        .all(target) as { kind: RecordReference['kind']; recordId: string; version: number; revision: number; afterState: string }[];
+      const entries: { revision: number; version: number; state: 'valid' | 'draft'; metadata: EditorMetadata; reference: RecordReference }[] = [];
+      for (const row of rows) {
+        const snapshot = JSON.parse(row.afterState) as { record: StoredRecord } | null;
+        if (!snapshot) continue;
+        const value: unknown = JSON.parse(snapshot.record.json);
+        const document = editorDocumentSchema.safeParse(value);
+        const draft = editorDraftSchema.safeParse(value);
+        if (row.kind === target.kind && row.recordId === target.recordId && document.success) {
+          entries.push({ revision: row.revision, version: row.version, state: 'valid', metadata: document.data.metadata,
+            reference: { kind: row.kind, recordId: row.recordId } });
+        } else if (row.kind === 'draft' && draft.success && draft.data.state === 'draft' &&
+          draft.data.target.kind === target.kind && draft.data.target.recordId === target.recordId) {
+          entries.push({ revision: row.revision, version: row.version, state: 'draft', metadata: draft.data.metadata,
+            reference: { kind: row.kind, recordId: row.recordId } });
+        }
+      }
+      return entries;
+    })();
+  }
+
+  /** Authority-only full durable state, including private drafts and original references. */
+  historicalState(revision: number): WorldCheckpoint {
+    if (this.db.inTransaction) throw new Error('Nested historical query is forbidden');
+    return this.db.transaction(() => reconstruct(this.db, this.worldInstanceId, revision))();
+  }
+
+  /** Retained materialization of an already committed revision, not a new edit. */
+  checkpoint(): WorldCheckpoint {
+    if (this.db.inTransaction) throw new Error('Nested checkpoint is forbidden');
+    return this.db.transaction(() => saveCheckpoint(this.db, this.worldInstanceId))();
   }
 
   /** Legacy/bootstrap writes are permitted only before the first command outcome. */

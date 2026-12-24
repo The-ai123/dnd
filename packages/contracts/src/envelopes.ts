@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { editorCommitSchema } from './documents';
 import { expectedRecordVersionsSchema, idSchema, revisionSchema, versionConflictSchema } from './domain';
 import { playerSelectionSchema, privateSnapshotSchema, publicSceneSchema } from './projections';
 
@@ -11,11 +12,19 @@ const commandHeader = {
 
 /** Only reviewed command shapes are admitted. New handlers must extend this union. */
 export const worldCommandSchema = z.discriminatedUnion('operation', [
+  z.object({ ...commandHeader, operation: z.literal('editor.commit'), payload: editorCommitSchema }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.create'), payload: z.object({
     sessionId: idSchema, campaignId: idSchema, continuationOf: idSchema.optional(),
   }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.complete'), sessionId: idSchema, payload: z.object({}).strict() }).strict(),
 ]).superRefine((command, context) => {
+  if (command.operation === 'editor.commit') {
+    const refs = [{ kind: 'draft', recordId: command.payload.draftId }, command.payload.target];
+    if (refs.some(ref => !command.expectedRecordVersions.some(e => e.kind === ref.kind && e.recordId === ref.recordId))) {
+      context.addIssue({ code: 'custom', message: 'Draft and target expectations are required', path: ['expectedRecordVersions'] });
+    }
+    return;
+  }
   const sessionId = command.operation === 'session.create' ? command.payload.sessionId : command.sessionId;
   const expectation = command.expectedRecordVersions.find(record => record.kind === 'session' && record.recordId === sessionId);
   if (!expectation || (command.operation === 'session.create' ? expectation.version !== null : expectation.version === null)) {

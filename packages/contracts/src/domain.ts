@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 export const idSchema = z.uuid();
 export const revisionSchema = z.number().int().min(0).max(Number.MAX_SAFE_INTEGER);
-export const recordKindSchema = z.enum(['campaign', 'session', 'entity', 'location', 'area-template', 'encounter', 'placement', 'draft', 'definition', 'asset', 'shop']);
+export const recordKindSchema = z.enum(['campaign', 'session', 'entity', 'location', 'area-template', 'encounter', 'placement', 'draft', 'definition', 'document', 'asset', 'shop']);
 export const recordReferenceSchema = z.object({ kind: recordKindSchema, recordId: idSchema }).strict();
 export const qualifiedRecordReferenceSchema = recordReferenceSchema.extend({ worldInstanceId: idSchema }).strict();
 export const recordVersionSchema = recordReferenceSchema.extend({ version: revisionSchema.nullable() }).strict();

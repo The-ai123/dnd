@@ -22,3 +22,5 @@ export async function proveSqliteBackup(databasePath: string, backupPath: string
     return (db.prepare('SELECT sqlite_version() AS version').get() as { version: string }).version;
   } finally { db.close(); }
 }
+
+export type { HistoricalRecord, WorldCheckpoint } from './checkpoints';
