@@ -1,6 +1,6 @@
 # Architecture implementation handoff
 
-Integration verified November 9, 2026: `main` includes A02A, A04 and B02, with their completion records reconciled in `WORK_BOARD.md`. `npm run check` passes TypeScript and 34 tests; Windows packaging and the packaged desktop smoke test pass. Offline snapshot/catalog verification and all six snapshot audit tests pass. The work board has 52 unique task rows, valid statuses/dependencies and no cycles. A02B remains open.
+Integration updated December 24, 2026: `main` includes completed B04 and B07 (`192b8df`), in addition to the previously integrated A02A/A02B, A04, B01-B03 and S01 work. TypeScript and all 64 tests pass; Windows packaging and the packaged two-window/native/privacy smoke test pass. The final editor-history query additionally passes all twelve B07 cases. The work board has 52 valid task rows; B05 is Active in a separate worktree and S02 is prerequisite-ready. Existing main-checkout package deletions remain local and are excluded from publication.
 
 Updated November 6, 2026. The user authorized implementation in the architecture chat. Planning-only wording in older documents records prior scope; unresolved product decisions remain unresolved.
 
@@ -63,7 +63,7 @@ Final verification, November 24, 2026: `npm run check` passes TypeScript and all
 
 ## B07 - durable editor/document/draft revisions and checkpoints
 
-Completed December 24, 2026 on `codex/b07-document-revisions`, based on completed B04 (`d808a32`) and approved A05. Main integration of B04/B07 is pending. The original main checkout and its pre-existing package deletions are preserved.
+Completed December 24, 2026 in `192b8df` on `codex/b07-document-revisions`, based on completed B04 (`d808a32`) and approved A05. B04/B07 are now integrated into main at the user's request. The original main checkout and its pre-existing package deletions are preserved.
 
 `packages/contracts/src/documents.ts` defines strict versioned raw draft/valid document envelopes and `editor.commit`. `packages/engine/src/documents.ts` supplies a trusted aggregate-validation/ownership handler: invalid input and unavailable links remain durable private drafts; valid application and its draft commit atomically. Selected links, original references, errors, timestamp/actor/source, changed fields and session ownership survive restart. Conflicts preserve existing documents/draft branches, retries use B04 outcomes, completed owners block both save modes, and restoring historical raw values creates a new revision after current validation.
 
@@ -71,4 +71,4 @@ World schema 5 adds immutable retained checkpoints through `packages/persistence
 
 Verification: `npm run check` passes TypeScript and all 64 tests, including twelve B07 cases. A checkpoint child exits after insertion before COMMIT; reopening/retry preserves acknowledged state. Existing B04 command crash tests, migration tests and B03 original-reference tests pass. `npm run package` and `npm run test:e2e` pass for the Windows x64 package, including two windows, native storage/image probes and privacy boundaries. Dependencies and package configuration are unchanged; native rebuilds use a worktree-local SQLite copy. [Consumer API, acceptance evidence and limits](docs/contracts/B07.md).
 
-B07 supplies persistence primitives and explicitly synthetic validation fixtures. D01/D03/D05 implement concrete editor/setup/rich-text schemas and UI triggers; B05/B06 supply lifecycle/reservation policy integration, B08 handles operation recovery, C03 creates separate restored worlds/history prefixes, and G01 creates replay/public projections. The desktop remains the development fixture without installed production editor/session handlers. After B04/B07 integration, S02 and B05 are prerequisite-ready; B08 still requires B06 and C05 still requires B05.
+B07 supplies persistence primitives and explicitly synthetic validation fixtures. D01/D03/D05 implement concrete editor/setup/rich-text schemas and UI triggers; B05/B06 supply lifecycle/reservation policy integration, B08 handles operation recovery, C03 creates separate restored worlds/history prefixes, and G01 creates replay/public projections. The desktop remains the development fixture without installed production editor/session handlers. S02 is prerequisite-ready; B05 is already Active in its separate worktree and must reconcile the B07 schema-5 migration before integration. B08 still requires B06 and C05 still requires B05.
