@@ -217,6 +217,26 @@ it('keeps location facts canonical while allowing multiple templates for the sam
   expect(templates.map(recordId => world.get(reference('area-template', recordId)))).toEqual(layouts);
 });
 
+it('reconstructs B05 reservation and clock state through B07 checkpoints without changing live ownership', async () => {
+  await start(); expect((await include(sessionA, npc)).ok).toBe(true);
+  const active = world.checkpoint();
+  expect(world.schemaVersion).toBe(5);
+  expect((await authority.execute(command({ operation: 'campaign.advance-clock', sessionId: sessionA, payload: { seconds: 11 } }))).ok).toBe(true);
+  finish(sessionA);
+  const historical = world.historicalState(active.revision);
+  expect(historical).toEqual(active);
+  const savedSession = historical.records.find(r => r.record.kind === 'session' && r.record.recordId === sessionA)!;
+  const savedEntity = historical.records.find(r => r.record.kind === 'entity' && r.record.recordId === npc)!;
+  expect(JSON.parse(savedSession.record.json)).toMatchObject({ status: 'in-progress', members: expect.arrayContaining([reference('entity', npc)]) });
+  expect(JSON.parse(savedEntity.record.json).effects[0].remainingSeconds).toBe(60);
+  expect(document('entity', npc).effects[0].remainingSeconds).toBe(49);
+  expect(world.project(r => inspectCanonical(r, reference('entity', npc))).value.readOnly).toBe(false);
+  const worldId = world.worldInstanceId;
+  world.close(); world = WorldRepository.open(join(root, 'world'), worldId);
+  expect(world.historicalState(active.revision)).toEqual(active);
+  expect(document('session', sessionA).status).toBe('complete');
+});
+
 it('rejects missing relationships, duplicate party IDs, invalid clocks and conflicting current placements', async () => {
   const missing = id();
   expect(await authority.execute(command({ operation: 'campaign.create', payload: { campaignId: missing,

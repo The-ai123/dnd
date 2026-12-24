@@ -9,7 +9,7 @@ export interface SceneIdentity {
   readonly context: PresentationContext;
 }
 
-export type RecordKind = 'campaign' | 'session' | 'entity' | 'location' | 'area-template' | 'encounter' | 'placement' | 'draft' | 'definition' | 'asset' | 'shop';
+export type RecordKind = 'campaign' | 'session' | 'entity' | 'location' | 'area-template' | 'encounter' | 'placement' | 'draft' | 'definition' | 'document' | 'asset' | 'shop';
 export type SessionStatus = 'in-progress' | 'complete';
 export interface RecordVersion {
   readonly kind: RecordKind;

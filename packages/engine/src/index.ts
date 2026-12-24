@@ -1,3 +1,4 @@
+export { createEditorHandler, type EditorServices, type EditorValidation } from './documents';
 export { CommandAuthority } from './commands';
 export { sessionHandlers, inspectCanonical, resumeSession, type SessionStartAdmission } from './sessions';
 
