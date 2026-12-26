@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 26, 2026 (UTC), C05 branch. C05 is Complete and verified on `codex/c05-workspace`; main integration is pending. The base contains integrated B04/B05/B07. Main-checkout deletions and other concurrent work remain untouched.
+Updated: December 26, 2026 (UTC), C05 main integration. C05 is Complete, verified and integrated with B04/B05/B07. Main-checkout deletions and unpublished S02 work are preserved separately from this publication. B06/E01/E02 retain their separate branch handoffs.
 
 ## 1. Status rules
 
@@ -86,7 +86,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 - **To Do:** remaining tasks in the table above.
 - **Active:** none claimed on this branch. Consult main for concurrent claims.
 - **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07 and S01.
-- **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. Main-checkout local deletions are excluded from publication.
+- **Latest integration:** C05 `2f18706` on the integrated B05/B07 base. Main-checkout local deletions and unpublished S02 implementation remain excluded from this publication.
 - **C05 branch completion:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
 - **Next on this branch:** C07 is prerequisite-ready. B06, S02 and E01 retain their readiness; consult main for current ownership. E02 has a separate completed branch awaiting its own integration. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
 
@@ -302,3 +302,7 @@ C05 freeze integration also owns `apps/desktop/{preload/player.ts,player/main.ts
 C05 packaging scope extension: `forge.config.ts` explicitly unpacks `.node` as well as `.dll` files. The fresh isolated install exposed Sharp failing to load when automatic native detection left its binary inside ASAR; the explicit pattern keeps it beside its already-unpacked runtime DLLs, with non-hidden TEMP/TMP staging (the glob skips hidden staging paths).
 
 C05 completion evidence: `npm run check` passes TypeScript and all **83 tests** in 11 files (eight C05 cases). `npm run package` succeeds with a non-hidden temporary staging folder; verified Sharp and SQLite binaries outside ASAR. `npm run test:e2e` passes the packaged two-window test, including actual Home/tool controls, reload restoration, one Play tab, retained player canvas, frozen context/selection rejection and denied unregistered workspace access. The unauthorized-handler error in the test log is the expected negative case. Screenshot reviewed at 1280×800 logical window size; this is not the deferred G03 mixed-DPI/accessibility sign-off. `git diff --check` passes. Dependencies/lockfile versions are unchanged; an independent install and Node SQLite build isolate this checkout from changes to shared dependencies. No backup admission, editor, library, archive or production scene-publication handler is bypassed. Status: **Complete on this branch; main integration remains pending.** C07 is unlocked on this branch; C06 still requires C02/C04. No downstream task is claimed.
+
+### C05 main/GitHub integration — December 26, 2026
+
+User explicitly requested merging C05 into main and pushing to GitHub. Main and origin/main both started at 2f8da87; C05 implementation 2f18706 passes TypeScript, all 83 tests, Windows packaging and the extended packaged two-window/privacy smoke test. Integrate only C05 and this handoff. Preserve the eighteen existing tracked deletions and all unpublished S02 source/content/dependency/planning changes; do not publish or stage them. B06/E01/E02 remain separate integrations. No new task is claimed.
