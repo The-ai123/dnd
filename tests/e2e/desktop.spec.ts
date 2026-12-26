@@ -27,10 +27,13 @@ test('packaged offline windows, native probes and public authority boundary', as
     expect(security.hasNode).toBe(false);
     expect(security.hasPrivateBridge).toBe(false);
     expect(security.staleRejected).toBe(true);
-    expect(JSON.stringify(security.scene)).not.toMatch(/Hidden creature|Secret tactics|privateNotes|maxHp|catalogSchemaVersion/);
+    expect(JSON.stringify(security.scene)).not.toMatch(/Hidden creature|Private creature identity|Secret tactics|privateNotes|maxHp|catalogSchemaVersion/);
     expect(security.scene.tokens).toHaveLength(2);
+    expect(security.scene.tokens.some(token => token.name === 'unknown')).toBe(true);
     const contracts = await storyteller.evaluate(async () => {
       const snapshot = await window.storyteller.snapshot();
+      if (snapshot.privateScene?.tokens.length !== 3) throw new Error('Missing private scene');
+      if (JSON.stringify(snapshot.privateScene.identity) !== JSON.stringify(snapshot.publicScene.identity)) throw new Error('Scene identities differ');
       const base = { protocolVersion: 1 as const, requestId: crypto.randomUUID(), actorWindowRole: 'storyteller' as const };
       const foreign = await window.storyteller.request({ ...base, operation: 'world.snapshot', worldInstanceId: crypto.randomUUID() });
       const current = await window.storyteller.request({ ...base, operation: 'world.snapshot', worldInstanceId: snapshot.publicScene.identity.worldInstanceId });

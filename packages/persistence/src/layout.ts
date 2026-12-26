@@ -22,7 +22,7 @@ export function localDirectory(path: string, create: boolean): string {
     try {
       driveType = execFileSync('powershell.exe', [
         '-NoProfile', '-NonInteractive', '-Command', '[int]([System.IO.DriveInfo]::new($env:DND_STORAGE_DRIVE).DriveType)',
-      ], { env: { ...process.env, DND_STORAGE_DRIVE: root }, encoding: 'utf8', timeout: 5000, windowsHide: true }).trim();
+      ], { env: { ...process.env, DND_STORAGE_DRIVE: root }, encoding: 'utf8', timeout: 15000, windowsHide: true }).trim();
     } catch (error) {
       throw new Error(`Could not verify the local storage drive for ${path}`, { cause: error });
     }
