@@ -96,7 +96,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`d6678f1`, integrated) | B05 | Build |
+| B08 / F01 | Recovery intents / initiative and resources | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
 | C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Private/public scene projections and epochs | B04/B05 are integrated; preserve public privacy and reject stale/world-mismatched input |
