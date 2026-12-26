@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 24, 2026. B04, B05 and B07 are complete and integrated into `main` at the user's request; existing main-checkout local deletions remain preserved. Completion evidence and current prerequisites are recorded below.
+Updated: December 26, 2026. B06 is implemented on `codex/b06-history`, based on integrated B04/B05/B07. Main integration remains pending alongside concurrent S02/E01 work; existing main-checkout local deletions are preserved. Completion evidence and current prerequisites are recorded below.
 
 ## 1. Status rules
 
@@ -44,10 +44,10 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B03 | Immutable original-asset ingestion/references | Complete | Codex — B03 chat (`codex/b03-assets`) | B02 | Build |
 | B04 | Atomic commands, idempotency, revisions/projections | Complete | Codex — B04 chat (`codex/b04-commands`) | B02, B03 | Build |
 | B05 | Canonical identities, sessions, clocks, reservations | Complete | Codex — B05 session chat (`codex/b05-sessions`) | B04 | Build |
-| B06 | Session action groups, conflict-aware undo/redo, completion | To Do | — | B05 | Build |
+| B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`codex/b06-history`; main integration pending) | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | Complete | Codex - B07 chat (`codex/b07-document-revisions`) | B04, A05 | Build |
 | B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
-| S02 | Open5e adapter, corrections and normalized content schemas | To Do | — | S01, A02A, A05, B01, B07 | Build |
+| S02 | Open5e adapter, corrections and normalized content schemas | Active | Codex — S02 chat (main checkout) | S01, A02A, A05, B01, B07 | Build |
 | S03 | Reproducible offline bundle, attribution and data regression | To Do | — | S02 | Build |
 | C01 | Consistent snapshot/asset-manifest backups | To Do | — | B03, B04, B08 | Build |
 | C02 | Backup-gated New Session/Restore | To Do | — | C01, B05 | Build |
@@ -62,7 +62,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | D04 | Atomic Start/cancel/conflict/capacity/reservation checks | To Do | — | D03, B06, C05 | Build |
 | D05 | Notes/quests/lore with rich text and record links | To Do | — | D01, C06 | Build |
 | D06 | Tiered loot/shop generation drafts/finalized stock | To Do | — | D01, B07 | Build |
-| E01 | Private/public scene projections and epochs | To Do | — | B04, B05 | Build |
+| E01 | Private/public scene projections and epochs | Active | Codex — E01 chat (`codex/e01-scenes`, isolated worktree) | B04, B05 | Build |
 | E02 | Tile-image jobs, GPU cache and viewport renderer | To Do | — | A03, B03 | Build |
 | E03 | Geometry editor/grid/scale/cameras | To Do | — | A04, E02, D02 | Build |
 | E04 | Square tokens/stacks/health/conditions/selection/targets | To Do | — | E01, E03, A05 | Build |
@@ -84,10 +84,10 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** none claimed on this integrated board.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07 and S01.
-- **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. Main-checkout local deletions are excluded from publication.
-- **Next:** B06, S02, C05 and E01 are prerequisite-ready and unclaimed. E02 has a separate completed branch awaiting its own integration. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
+- **Active:** main has concurrent S02 and E01 claims; consult its live board before claiming their paths. Their implementation remains outside this branch.
+- **Complete on this branch:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07 and S01.
+- **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. B06 is complete on this isolated branch, pending main integration. Main-checkout local deletions and concurrent content/dependency changes are untouched.
+- **Next:** B08 and F01 are prerequisite-ready on this branch after B06; main must integrate B06 before claiming those consumers. C05 remains ready. E02 has a separate completed branch awaiting integration. C02 still needs C01; D02 still needs C07. No downstream task is claimed.
 
 ### Ready work - December 24 integration handoff
 
@@ -95,7 +95,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B06 | Session action groups, conflict-aware undo/redo and completion seals | Consume [B05](docs/contracts/B05.md) ownership and clock rules, B04 transactions and B07 schema-5 checkpoints; unlocks B08 and F01 |
+| B08 / F01 | Recovery intents / initiative and resources, after B06 main integration | Consume [B06](docs/contracts/B06.md); pending action phases must retain recorded outcomes and whole-action grouping |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
 | C05 | Chooser/Home/world-campaign switching and tabs | B05/B07/A05 are integrated; navigation must preserve reservations and game time; unlocks C07 |
 | E01 | Private/public scene projections and epochs | B04/B05 are integrated; preserve public privacy and reject stale/world-mismatched input |
@@ -286,3 +286,9 @@ B05's existing claim was read from `C:/stuff/dnd/.cache/b05/WORK_BOARD.md`: owne
 The user requested finishing B05, updating GitHub and the TODO board. Integrated B05 implementation ce71829 with current main, preserving B07 implementation 192b8df and schema-5 checkpoints. Reconciled both strict command unions, exports and editor dependency-reader capabilities. Added a combined checkpoint/reopen regression proving historical reservation/clock state does not overwrite present ownership. The 52-task board is refreshed: B05 is Complete; B06, S02, C05 and E01 are ready; E02's separate branch still requires its own integration. Main's eighteen pre-existing tracked-file deletions are preserved locally and excluded from GitHub. Final verification and publication are recorded below.
 
 Final combined verification passes TypeScript, all 75 tests (eleven B05 cases plus twelve B07 cases), Windows packaging and the packaged two-window/native/privacy smoke test. The 52-task board has unique IDs, valid statuses/references, satisfied completed prerequisites and no dependency cycles. B05 is ready for the user-authorized main/GitHub publication; no new task is claimed.
+
+### B06 claim — December 26, 2026
+
+Completion evidence: TypeScript and all 88 tests pass, including thirteen B06 cases covering linked multi-record reversal, durable phases/cursor, bounds, external/ABA/dependent-reference conflicts, redo invalidation, exact asset/link creation/deletion, campaign timers and completion seals/retries/checkpoint prefixes. Full verification used Windows process/junction access and an untracked preload extending only the real drive probe's startup timeout from 5 to 30 seconds, inherited by child processes; no skipped tests, mocked storage checks, shipped timeout changes or dependency changes. Schema versions remain 5/1. See `docs/contracts/B06.md` for consumer limits. B06 is Complete on this branch after implementation review; main integration is pending and must preserve concurrent S02/E01 work plus the original eighteen deletions. B08/F01 are unlocked only where B06 is integrated. The desktop fixture and all downstream tasks remain unchanged.
+
+Owner: Codex — B06 history chat. User requested B06. Branch codex/b06-history, isolated worktree .cache/b06, based on 2f8da87. Write scope: packages/contracts/src/envelopes.ts; packages/engine/src/{session-history,index}.ts; packages/persistence/src/{session-history,commands,repositories,lifecycle,index}.ts; tests/integration/session-history.test.ts; docs/contracts/B06.md; WORK_BOARD.md; IMPLEMENTATION_STATUS.md; IMPLEMENTATION_PLAN.md. Existing main-checkout deletions remain untouched. No downstream task is claimed.

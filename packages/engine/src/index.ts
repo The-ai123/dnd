@@ -49,3 +49,4 @@ export class SerialQueue {
 }
 
 export type EngineSnapshot = PrivateSnapshot;
+export * from './session-history';

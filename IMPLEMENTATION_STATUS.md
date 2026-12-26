@@ -1,6 +1,14 @@
 # Architecture implementation handoff
 
-Integration updated December 24, 2026: `main` combines completed B05 (`ce71829`) with B04 and B07 (`192b8df`). TypeScript and the combined 75-test suite pass, including eleven B05 cases and a reservation/clock checkpoint-and-reopen regression. World/catalog schemas are 5/1. Current prerequisite-ready unclaimed work is B06, S02, C05 and E01; E02 remains on its separate branch. Main-checkout local deletions are preserved and excluded from publication.
+Updated December 26, 2026: B06 is implemented on isolated branch `codex/b06-history`, based on `2f8da87` with integrated B04/B05/B07. Main integration is pending; concurrent S02/E01 work and main's existing deletions are preserved. World/catalog schemas remain 5/1. B08 and F01 become prerequisite-ready when B06 is integrated; C05 remains ready. Consult the live main board for other active claims.
+
+## B06 — action groups, undo/redo and completion
+
+Session commands record atomic or explicitly phased whole-action groups. Storage combines linked consequences and appends exact reversal/reapplication transactions, preserving recorded outcomes, links, assets and fresh monotonic record versions. A durable journal-derived cursor supports ordered undo/redo, future invalidation, a 100-group reversal horizon and restart recovery. External revision provenance, current snapshots and newer incoming references block conflicting reversals. Session inclusion remains a reservation boundary. Completion seals the immutable action history, freezes every field and releases reservations without advancing clocks or changing canonical gameplay state. Open actions must finish before completion.
+
+The [B06 consumer contract](docs/contracts/B06.md) documents installation, command shapes, phase/record limits, dependency declarations and downstream boundaries. The desktop remains its existing fixture; C02 backup admission, D04 Start, F01/F02 rules, B08 recovery orchestration and G01 replay remain separate work. B07 checkpoints retain exact historical prefixes with no database migration.
+
+Validation: TypeScript passes and all 88 tests pass, including thirteen B06 integration cases. The full suite ran outside the sandbox for the existing Windows junction-protection test, serially with a local untracked NODE_OPTIONS preload extending the real PowerShell drive probe from 5 to 30 seconds (also inherited by child processes). No tests were skipped or storage checks mocked, and no timeout/dependency changes are shipped. Ordinary runs encountered existing Windows startup timeouts; the sandbox run passed 87 tests and lacked junction-creation privileges for the remaining asset case. A transient shared Pixi declaration removal during concurrent installation resolved before the final typecheck. No packaging or playable UI claim is made.
 
 ## B05 — canonical identities, sessions, clocks and reservations
 
@@ -8,7 +16,7 @@ Completed December 24, 2026 on `codex/b05-sessions`, based on completed B04 (`d8
 
 `npm run check` passes TypeScript and 75 tests, including eleven B05 integration cases. Windows packaging and the final packaged two-window/native/privacy smoke test pass. The final suite ran independently after an existing asset test timed out during concurrent packaging. Packaging used a normal temporary directory, as required by the existing native-unpack glob behavior; no packaging/dependency changes were made. Main checkout's pre-existing package-file deletions remain untouched. B05 is integrated with B07 on main.
 
-[B05 consumer contract](docs/contracts/B05.md) documents APIs and downstream requirements. World/catalog database schema versions are 5/1. Production session creation still requires a trusted C02 successful-backup admission; the desktop remains its existing fixture. B06 owns completion/history seals and undo/redo, D02/D04 own full layout/transfer/Start integration, B07 provides editor/draft versions and checkpoints, and F02 owns full effects/turn resolution. Other downstream tasks remain incomplete.
+[B05 consumer contract](docs/contracts/B05.md) documents APIs and downstream requirements. World/catalog database schema versions are 5/1. Production session creation still requires a trusted C02 successful-backup admission; the desktop remains its existing fixture. B06 now supplies completion/history seals and undo/redo on this branch; D02/D04 own full layout/transfer/Start integration, B07 provides editor/draft versions and checkpoints, and F02 owns full effects/turn resolution. Other downstream tasks remain incomplete.
 
 Updated November 6, 2026. The user authorized implementation in the architecture chat. Planning-only wording in older documents records prior scope; unresolved product decisions remain unresolved.
 

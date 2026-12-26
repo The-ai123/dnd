@@ -1,5 +1,6 @@
 import type Database from 'better-sqlite3';
 import { guardLifecycleChanges, validateLifecycle } from './lifecycle';
+import { guardActionSize, historyPlan } from './session-history';
 import { idSchema, revisionSchema, worldCommandSchema, type CommandExecution, type CommandHandler,
   type CommandReader, type IpcResponse, type RecordReference, type WorldCommand } from '@dnd/contracts';
 
@@ -79,9 +80,11 @@ export function executeCommand(db: Database.Database, reader: CommandReader, wor
     if (conflicts.length) return remember({ protocolVersion: 1, requestId: command.requestId, ok: false,
       error: { code: 'VERSION_CONFLICT', message: 'Records changed; reload before retrying', conflicts } });
     // Handlers are synchronous and receive read capabilities only. No promises cross the transaction.
-    const plan = handler(readerView(reader), structuredClone(command));
+    const reversal = historyPlan(db, reader, command);
+    const plan = reversal ? { changes: reversal } : handler(readerView(reader), structuredClone(command));
     if (!plan || !Array.isArray(plan.changes) || plan.changes.length > 1024) throw new Error('Invalid synchronous command plan');
     const changes = structuredClone(plan.changes);
+    guardActionSize(db, command, changes);
     guardLifecycleChanges(reader, command, changes);
     const touched = new Set<string>();
     for (const change of changes) {
