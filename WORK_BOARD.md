@@ -62,7 +62,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | D04 | Atomic Start/cancel/conflict/capacity/reservation checks | To Do | — | D03, B06, C05 | Build |
 | D05 | Notes/quests/lore with rich text and record links | To Do | — | D01, C06 | Build |
 | D06 | Tiered loot/shop generation drafts/finalized stock | To Do | — | D01, B07 | Build |
-| E01 | Private/public scene projections and epochs | To Do | — | B04, B05 | Build |
+| E01 | Private/public scene projections and epochs | Complete | Codex — E01 chat (`codex/e01-scenes`) | B04, B05 | Build |
 | E02 | Tile-image jobs, GPU cache and viewport renderer | To Do | — | A03, B03 | Build |
 | E03 | Geometry editor/grid/scale/cameras | To Do | — | A04, E02, D02 | Build |
 | E04 | Square tokens/stacks/health/conditions/selection/targets | To Do | — | E01, E03, A05 | Build |
@@ -85,9 +85,9 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Active:** none claimed on this integrated board.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07 and S01.
+- **Complete on this branch:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07, E01 and S01.
 - **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. Main-checkout local deletions are excluded from publication.
-- **Next:** B06, S02, C05 and E01 are prerequisite-ready and unclaimed. E02 has a separate completed branch awaiting its own integration. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
+- **Next:** B06, S02 and C05 have satisfied prerequisites on this base. E01 is Complete on this branch, pending main integration; E02 has its own completed branch awaiting integration. E04/E07/E08 retain their other dependencies. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
 
 ### Ready work - December 24 integration handoff
 
@@ -98,7 +98,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | B06 | Session action groups, conflict-aware undo/redo and completion seals | Consume [B05](docs/contracts/B05.md) ownership and clock rules, B04 transactions and B07 schema-5 checkpoints; unlocks B08 and F01 |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
 | C05 | Chooser/Home/world-campaign switching and tabs | B05/B07/A05 are integrated; navigation must preserve reservations and game time; unlocks C07 |
-| E01 | Private/public scene projections and epochs | B04/B05 are integrated; preserve public privacy and reject stale/world-mismatched input |
+| E01 | Complete on `codex/e01-scenes` | Canonical projections, privacy filtering and epochs verified; main integration must preserve local deletions and concurrent S02 work |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
 
 Keep shared persistence, contracts, migrations, native dependencies and root status files under one integrator when scopes overlap. No downstream task is claimed by this integration.
@@ -286,3 +286,9 @@ B05's existing claim was read from `C:/stuff/dnd/.cache/b05/WORK_BOARD.md`: owne
 The user requested finishing B05, updating GitHub and the TODO board. Integrated B05 implementation ce71829 with current main, preserving B07 implementation 192b8df and schema-5 checkpoints. Reconciled both strict command unions, exports and editor dependency-reader capabilities. Added a combined checkpoint/reopen regression proving historical reservation/clock state does not overwrite present ownership. The 52-task board is refreshed: B05 is Complete; B06, S02, C05 and E01 are ready; E02's separate branch still requires its own integration. Main's eighteen pre-existing tracked-file deletions are preserved locally and excluded from GitHub. Final verification and publication are recorded below.
 
 Final combined verification passes TypeScript, all 75 tests (eleven B05 cases plus twelve B07 cases), Windows packaging and the packaged two-window/native/privacy smoke test. The 52-task board has unique IDs, valid statuses/references, satisfied completed prerequisites and no dependency cycles. B05 is ready for the user-authorized main/GitHub publication; no new task is claimed.
+
+### E01 completed claim — December 26, 2026
+
+Codex — this chat owns E01 on codex/e01-scenes in .worktrees/e01. B04/B05 prerequisites are complete. Exact write scope: packages/contracts/src/projections.ts, packages/engine/src/index.ts and scenes.ts, apps/desktop/main/engine-process.ts and ipc-boundary.ts, tests/integration/scenes.test.ts and ipc-boundary.test.ts, tests/e2e/desktop.spec.ts, docs/contracts/E01.md, README.md, IMPLEMENTATION_STATUS.md, IMPLEMENTATION_PLAN.md and WORK_BOARD.md. Evidence: consistent canonical scene queries, separate allowlisted private/public DTOs, fail-closed disclosure, monotonic scene epochs and stale/world input rejection, unit/integration and packaged checks. Existing main-checkout deletions remain untouched. E07 geometry and E08 lifecycle stay out of scope. Supporting scope amendment: packages/persistence/src/layout.ts permits 15 seconds for the existing real Windows fixed-drive probe; repeated host PowerShell startup above five seconds blocked verification even with one worker. The fixed-drive validation and fail-closed result are unchanged.
+
+Completion evidence: TypeScript passes; all 81 tests verified (79 in the full run, with two pre-existing 30-second storage timeouts passing isolated rerun), including six new E01 cases. Windows packaging and the packaged two-window/native/privacy smoke test pass. Packaging must use a plain temporary path outside hidden directories; the first hidden-temp build retained native files inside the archive, and the plain-path rebuild passed without dependency/build configuration changes. Failed projections retain the last good scene; visible unknown identities and party-only HP are filtered in both direct and IPC snapshots; stale world/epoch/revision/context and hidden IDs are rejected. World/catalog schemas remain 5/1. See [E01 contract](docs/contracts/E01.md) and [implementation evidence](IMPLEMENTATION_STATUS.md). E01 is Complete on this branch; main integration is pending and no downstream task is claimed.

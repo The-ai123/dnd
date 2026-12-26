@@ -1,12 +1,14 @@
 import { mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
-import { buildPublicScene, SerialQueue, validatePlayerSelection } from '@dnd/engine';
+import { ScenePublisher, SerialQueue } from '@dnd/engine';
 import { type PrivateSnapshot, type IpcResponse } from '@dnd/contracts';
 import { failure, validateWorldRequest } from './ipc-boundary';
 import { CatalogRepository, proveSqliteBackup } from '@dnd/persistence';
 
 const queue = new SerialQueue();
+// Fresh host incarnation invalidates prior renderer messages; durable reopening is E08's responsibility.
+const scenes = new ScenePublisher(Date.now());
 let snapshot: PrivateSnapshot | undefined;
 let catalog: CatalogRepository | undefined;
 process.parentPort?.on('message', ({ data }: { data: { id: number; method: string; input?: unknown } }) => {
@@ -27,13 +29,15 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
           throw error;
         }
         catalog = storage;
-        const identity = { worldInstanceId: randomUUID(), sceneEpoch: 1, revision: 0, context: 'live' as const };
-        snapshot = {
-          publicScene: buildPublicScene(identity, [
+        const worldInstanceId = randomUUID();
+        const projection = scenes.publish(worldInstanceId, 0,
+          { sessionId: randomUUID(), encounterId: randomUUID(), context: 'live' }, [
             { id: randomUUID(), publicName: 'Party adventurer', visible: true, party: true, hp: 18, maxHp: 24, x: 150, y: 150, privateNotes: 'Private character note' },
-            { id: randomUUID(), publicName: 'Visible creature', visible: true, party: false, hp: 9, maxHp: 12, x: 350, y: 240, privateNotes: 'Secret tactics' },
+            { id: randomUUID(), name: 'Private creature identity', publicName: null, visible: true, party: false, hp: 9, maxHp: 12, x: 350, y: 240, privateNotes: 'Secret tactics' },
             { id: randomUUID(), publicName: 'Hidden creature', visible: false, party: false, hp: 30, maxHp: 30, x: 450, y: 350, privateNotes: 'Never transmitted to players' },
-          ]),
+          ], 'Architecture test scene', 'Architecture test scene');
+        snapshot = {
+          ...projection,
           diagnostics: { engine: 'ready', sqlite, backupVerified: true, imageTilesVerified: false, catalogSchemaVersion: catalog.schemaVersion },
           privateNotes: 'Development fixture. No campaign is open.',
         };
@@ -47,10 +51,10 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
           let response: IpcResponse;
           if (request.operation === 'host.snapshot' || request.operation === 'world.snapshot') {
             response = { protocolVersion: 1, requestId: request.requestId, ok: true, result: request.actorWindowRole === 'storyteller'
-              ? { type: 'private-snapshot', snapshot } : { type: 'public-snapshot', snapshot: snapshot.publicScene } };
+              ? { type: 'private-snapshot', snapshot } : { type: 'public-snapshot', snapshot: scenes.snapshot() } };
           } else if (request.operation === 'scene.select') {
             try {
-              validatePlayerSelection(snapshot.publicScene, request.payload);
+              scenes.validateSelection(request.payload);
               response = { protocolVersion: 1, requestId: request.requestId, ok: true, result: { type: 'acknowledged' } };
             } catch { response = failure(request.requestId, 'INVALID_SELECTION', 'Selection does not belong to the current public scene'); }
           } else response = failure(request.requestId, 'UNSUPPORTED_OPERATION', 'Command handler is not installed');

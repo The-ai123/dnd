@@ -35,6 +35,11 @@ export async function handleIpcRequest(
         !('commandId' in parsed.data) || result.commandId !== parsed.data.commandId
       ))) throw new Error('Mismatched authority binding');
     }
+    // Errors are public payloads too. Authority conflict rows/messages may contain private identities.
+    if (!response.ok && channelRole === 'player') {
+      return failure(parsed.data.requestId, response.error.code === 'VERSION_CONFLICT' ? 'INTERNAL_ERROR' : response.error.code,
+        'Player request could not be completed');
+    }
     return response;
   } catch {
     return failure(parsed.data.requestId, 'INTERNAL_ERROR', 'IPC operation failed');

@@ -28,8 +28,21 @@ export const publicSceneSchema = z.object({
   tokens: z.array(publicTokenSchema),
 }).strict();
 
+export const privateSceneSchema = z.object({
+  identity: sceneIdentitySchema,
+  title: z.string(),
+  tokens: z.array(z.object({
+    id: z.uuid(), name: z.string(), publicName: z.string().nullable(),
+    visible: z.boolean(), party: z.boolean(),
+    x: z.number().finite(), y: z.number().finite(),
+    hp: z.number().finite().nonnegative(), maxHp: z.number().finite().positive(),
+    privateNotes: z.string(),
+  }).strict()),
+}).strict();
+
 export const privateSnapshotSchema = z.object({
   publicScene: publicSceneSchema,
+  privateScene: privateSceneSchema.optional(),
   diagnostics: z.object({
     engine: z.literal('ready'),
     sqlite: z.string(),
@@ -46,6 +59,7 @@ export const playerSelectionSchema = z.object({
 }).strict();
 
 export type PublicScene = z.infer<typeof publicSceneSchema>;
+export type PrivateScene = z.infer<typeof privateSceneSchema>;
 export type PrivateSnapshot = z.infer<typeof privateSnapshotSchema>;
 export type PlayerSelection = z.infer<typeof playerSelectionSchema>;
 export interface StorytellerBridge {
