@@ -63,11 +63,15 @@ export type PrivateScene = z.infer<typeof privateSceneSchema>;
 export type PrivateSnapshot = z.infer<typeof privateSnapshotSchema>;
 export type PlayerSelection = z.infer<typeof playerSelectionSchema>;
 export interface StorytellerBridge {
+  workspace(input: import('./workspace').WorkspaceAction): Promise<import('./workspace').WorkspaceView>;
+  chooseFolder(): Promise<string | null>;
+  chooseImage(): Promise<string | null>;
   request(input: StorytellerRequest): Promise<IpcResponse>;
   snapshot(): Promise<PrivateSnapshot>;
   openPlayer(): Promise<void>;
 }
 export interface PlayerBridge {
+  onFrozen(listener: () => void): () => void;
   snapshot(): Promise<PublicScene>;
   select(input: PlayerSelection): Promise<void>;
 }

@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 26, 2026. E01 (`5acd0e6`) is Complete and integrated into `main` with B04/B05/B07. Main-checkout local changes and eighteen existing tracked deletions are preserved outside this publication.
+Updated: December 26, 2026. E01 and C05 are Complete and integrated with B04/B05/B07. Existing local content work and eighteen tracked deletions are preserved outside publication.
 
 ## 1. Status rules
 
@@ -53,7 +53,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | C02 | Backup-gated New Session/Restore | To Do | — | C01, B05 | Build |
 | C03 | World archives/import/historical restore into separate worlds | To Do | — | C01, B07, C02 | Build |
 | C04 | World Trash/restore/confirmed empty/cross-volume recovery | To Do | — | C03 | Build |
-| C05 | Chooser/Home/world-campaign switch/tab shell | To Do | — | B05, B07, A05 | Build |
+| C05 | Chooser/Home/world-campaign switch/tab shell | Complete | Codex — C05 chat (`codex/c05-workspace`) | B05, B07, A05 | Build |
 | C06 | World Manager/session controls/Settings/Data views | To Do | — | C02, C04, C05 | Build |
 | C07 | Global library/campaign-copy/update workflows | To Do | — | B03, B07, C05 | Build |
 | D01 | Content/entity/preset/variant editors and bundled data integration | To Do | — | C07, S03, A05 | Build |
@@ -84,10 +84,11 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** none claimed on this integrated board.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07, E01 and S01.
-- **Latest integration:** E01 `5acd0e6` merged with main, retaining B05/B07 and schema-5 checkpoints. Local S02 changes and existing deletions are excluded from this publication.
-- **Next:** B06, S02 and C05 have satisfied prerequisites on this committed base. E01 is Complete on main; E02 retains its separate integration gate. E04/E07/E08 retain their other prerequisites. B08/F01 still need B06, C02 still needs C01, and D02 still needs C07.
+- **Active:** none claimed on this branch. Consult main for concurrent claims.
+- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07, C05, E01 and S01.
+- **Latest integration:** E01 `5acd0e6` reconciled with published C05 `2f18706`. Existing content work and tracked deletions are excluded from publication.
+- **C05 branch completion:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
+- **Next:** C07 is prerequisite-ready. B06 and S02 retain their existing gates/claims; E02 awaits separate integration. E04/E07/E08 retain their other prerequisites. B08/F01 still need B06, C02 still needs C01, and D02 still needs C07.
 
 ### Ready work - December 24 integration handoff
 
@@ -97,8 +98,8 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | --- | --- | --- |
 | B06 | Session action groups, conflict-aware undo/redo and completion seals | Consume [B05](docs/contracts/B05.md) ownership and clock rules, B04 transactions and B07 schema-5 checkpoints; unlocks B08 and F01 |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
-| C05 | Chooser/Home/world-campaign switching and tabs | B05/B07/A05 are integrated; navigation must preserve reservations and game time; unlocks C07 |
-| E01 | Complete and integrated into `main` | Canonical projections, privacy filtering and epochs verified; E04/E07/E08 retain their other prerequisites |
+| C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
+| E01 | Complete and integrated into main | Canonical projections, privacy filtering and epochs verified; E04/E07/E08 retain other prerequisites |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
 
 Keep shared persistence, contracts, migrations, native dependencies and root status files under one integrator when scopes overlap. No downstream task is claimed by this integration.
@@ -287,6 +288,25 @@ The user requested finishing B05, updating GitHub and the TODO board. Integrated
 
 Final combined verification passes TypeScript, all 75 tests (eleven B05 cases plus twelve B07 cases), Windows packaging and the packaged two-window/native/privacy smoke test. The 52-task board has unique IDs, valid statuses/references, satisfied completed prerequisites and no dependency cycles. B05 is ready for the user-authorized main/GitHub publication; no new task is claimed.
 
+### C05 completed claim — December 26, 2026
+
+Owner: Codex — C05 workspace chat. User requested C05; B05/B07/A05 are complete. Isolated worktree `.cache/c05`, branch `codex/c05-workspace` preserves main deletions. Exact write scope: `packages/contracts/src/{workspace,index,projections}.ts`, `packages/persistence/src/{workspace,repositories}.ts`, `apps/desktop/main/{workspace,engine-process,index}.ts`, `apps/desktop/preload/storyteller.ts`, `apps/desktop/storyteller/{main.tsx,workspace.css}`, `tests/integration/workspace.test.ts`, `tests/e2e/desktop.spec.ts`, `docs/contracts/C05.md`, `WORK_BOARD.md`, `IMPLEMENTATION_STATUS.md`, `README.md`. Navigation does not create sessions, release reservations or advance clocks; C02/C06/C07/D01/E08 remain downstream.
+
+
+C05 scope extension: `packages/contracts/src/lifecycle.ts`, `packages/engine/src/sessions.ts` for optional campaign description/cover and explicit SRD default; `packages/persistence/src/layout.ts` to allow the existing fail-closed fixed-drive probe 30 seconds under measured Windows process-start load. No bypass or permissive default is added.
+
+The drive-probe scope also includes a five-second cache keyed by canonical root and mounted-volume device identity; failures are never cached, and a changed device during verification is rejected. This avoids repeated child-process launches during a single navigation burst.
+
+C05 freeze integration also owns `apps/desktop/{preload/player.ts,player/main.tsx}`: a public-only freeze notification suppresses renderer selection without remounting the held map; the engine remains the independent rejection boundary. Production publication/unfreeze remains E08.
+
+C05 packaging scope extension: `forge.config.ts` explicitly unpacks `.node` as well as `.dll` files. The fresh isolated install exposed Sharp failing to load when automatic native detection left its binary inside ASAR; the explicit pattern keeps it beside its already-unpacked runtime DLLs, with non-hidden TEMP/TMP staging (the glob skips hidden staging paths).
+
+C05 completion evidence: `npm run check` passes TypeScript and all **83 tests** in 11 files (eight C05 cases). `npm run package` succeeds with a non-hidden temporary staging folder; verified Sharp and SQLite binaries outside ASAR. `npm run test:e2e` passes the packaged two-window test, including actual Home/tool controls, reload restoration, one Play tab, retained player canvas, frozen context/selection rejection and denied unregistered workspace access. The unauthorized-handler error in the test log is the expected negative case. Screenshot reviewed at 1280×800 logical window size; this is not the deferred G03 mixed-DPI/accessibility sign-off. `git diff --check` passes. Dependencies/lockfile versions are unchanged; an independent install and Node SQLite build isolate this checkout from changes to shared dependencies. No backup admission, editor, library, archive or production scene-publication handler is bypassed. Status: **Complete on this branch; main integration remains pending.** C07 is unlocked on this branch; C06 still requires C02/C04. No downstream task is claimed.
+
+### C05 main/GitHub integration — December 26, 2026
+
+User explicitly requested merging C05 into main and pushing to GitHub. Main and origin/main both started at 2f8da87; C05 implementation 2f18706 passes TypeScript, all 83 tests, Windows packaging and the extended packaged two-window/privacy smoke test. Integrate only C05 and this handoff. Preserve the eighteen existing tracked deletions and all unpublished S02 source/content/dependency/planning changes; do not publish or stage them. B06/E01/E02 remain separate integrations. No new task is claimed.
+
 ### E01 completed claim — December 26, 2026
 
 Codex — this chat owns E01 on codex/e01-scenes in .worktrees/e01. B04/B05 prerequisites are complete. Exact write scope: packages/contracts/src/projections.ts, packages/engine/src/index.ts and scenes.ts, apps/desktop/main/engine-process.ts and ipc-boundary.ts, tests/integration/scenes.test.ts and ipc-boundary.test.ts, tests/e2e/desktop.spec.ts, docs/contracts/E01.md, README.md, IMPLEMENTATION_STATUS.md, IMPLEMENTATION_PLAN.md and WORK_BOARD.md. Evidence: consistent canonical scene queries, separate allowlisted private/public DTOs, fail-closed disclosure, monotonic scene epochs and stale/world input rejection, unit/integration and packaged checks. Existing main-checkout deletions remain untouched. E07 geometry and E08 lifecycle stay out of scope. Supporting scope amendment: packages/persistence/src/layout.ts permits 15 seconds for the existing real Windows fixed-drive probe; repeated host PowerShell startup above five seconds blocked verification even with one worker. The fixed-drive validation and fail-closed result are unchanged.
@@ -295,4 +315,6 @@ Completion evidence: TypeScript passes; all 81 tests verified (79 in the full ru
 
 ### E01 main integration — December 26, 2026
 
-User requested merging E01 into main, pushing GitHub and updating this board while preserving existing changes. Implementation `5acd0e6` is merged with the existing main base. E01 is Complete; public/private canonical projections, fail-closed filtering, sanitized player errors and authority-owned epochs retain the verified implementation. TypeScript, all 81 cases across the full run and two targeted baseline-timeout reruns, Windows packaging and the packaged two-window/native/privacy smoke passed before integration. Integration changes only completion/status documentation beyond the reviewed implementation. Existing local S02 files, local planning edits and eighteen tracked deletions are preserved separately and excluded from publication. E04/E07/E08 retain their other prerequisites; no unrelated implementation is merged.
+User requested merging E01 into main, pushing GitHub and updating this board while preserving existing changes. Implementation `5acd0e6` is reconciled with the concurrently published C05 integration `d29cf55`. Both implementations are retained. Workspace switches now freeze E01’s retained filtered scene through the same authority, advance its epoch and synchronize private/public identities; old live and current frozen selection are rejected. C05’s thirty-second fixed-drive verification and device-bound cache are retained. TypeScript and all **90 tests** pass on the combined checkout, including seven E01 cases and eight C05 cases. Existing local S02/S03 content work, planning edits and eighteen tracked deletions are preserved separately and excluded from publication. E04/E07/E08 retain their other prerequisites. No unrelated task is claimed.
+
+Final combined verification: TypeScript and all 90 tests pass; Windows packaging and the extended packaged two-window/native/privacy test pass (5.8 seconds). The expected denied-workspace-sender message is the negative authorization case.

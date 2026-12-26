@@ -6,7 +6,7 @@ import { MakerZIP } from '@electron-forge/maker-zip';
 const config: ForgeConfig = {
   packagerConfig: {
     // sharp's adjacent libvips DLLs must stay beside its unpacked .node binary.
-    asar: { unpack: '**/*.dll' },
+    asar: { unpack: '**/*.{node,dll}' },
     executableName: 'storyteller',
     // Vite's default filter drops node_modules, including external native adapters.
     // Packager prunes dev dependencies; keep production modules and their binaries.

@@ -116,6 +116,17 @@ export class ScenePublisher {
     return structuredClone(this.current);
   }
 
+  /** Retain the filtered scene while invalidating all live input after a workspace switch. */
+  freeze(): PublicScene {
+    const current = this.snapshot();
+    if (current.identity.context === 'frozen') return current;
+    const identity = sceneIdentitySchema.parse({ ...current.identity, context: 'frozen', sceneEpoch: this.epoch + 1 });
+    this.epoch = identity.sceneEpoch;
+    this.binding = undefined;
+    this.current = { ...current, identity };
+    return this.snapshot();
+  }
+
   validateSelection(input: unknown): void { validatePlayerSelection(this.snapshot(), input); }
 }
 

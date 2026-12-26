@@ -111,6 +111,17 @@ it('holds the last good scene on invalid replacement and owns detached snapshots
   expect(publicSceneSchema.safeParse({ ...good, privateScene: pair.privateScene }).success).toBe(false);
 });
 
+it('freezes the retained public scene with a new epoch and rejects both prior and current selection', () => {
+  const live = projectCanonicalScene(world, publisher, scope, disclosure()).publicScene;
+  const frozen = publisher.freeze();
+  expect(frozen.tokens).toEqual(live.tokens);
+  expect(frozen.identity).toEqual({ ...live.identity, context: 'frozen', sceneEpoch: live.identity.sceneEpoch + 1 });
+  expect(publisher.snapshot()).toEqual(frozen);
+  expect(publisher.freeze()).toEqual(frozen);
+  expect(() => publisher.validateSelection({ identity: live.identity, tokenId: hero })).toThrow();
+  expect(() => publisher.validateSelection({ identity: frozen.identity, tokenId: hero })).toThrow();
+});
+
 it('delivers filtered full snapshots over player IPC and rejects private snapshots and private error details', async () => {
   const pair = projectCanonicalScene(world, publisher, scope, disclosure());
   const query = { protocolVersion: 1, requestId: randomUUID(), actorWindowRole: 'player', operation: 'world.snapshot', worldInstanceId: world.worldInstanceId };

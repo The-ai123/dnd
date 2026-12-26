@@ -31,9 +31,9 @@ npm run test:e2e
 | `packages/assets` | sharp tile-generation compatibility adapter |
 | `packages/map-view` | PixiJS WebGL public-scene adapter |
 
-The SQLite engine and image jobs run in separate Electron utility processes. Neither renderer has Node/filesystem/database access. Player messages are checked against the registered sender and current public scene identity. E01 provides separate private/public builders over canonical session records, explicit fail-closed disclosure, and authority-owned scene epochs. Tests guard module imports and reject hidden/stale selection input. See the [E01 contract](docs/contracts/E01.md) for integration boundaries.
+The SQLite engine and image jobs run in separate Electron utility processes. Neither renderer has Node/filesystem/database access. Player messages are checked against the registered sender and current public scene identity. E01 provides canonical private/public scene builders, fail-closed disclosure and authority-owned epochs. Tests guard module imports and reject hidden/stale selection input. See [E01 contract](docs/contracts/E01.md).
 
-Desktop startup remains the architecture compatibility fixture, with E01 role-scoped scenes and epochs. Startup uses synthetic entities and a disposable probe database/backup under the application data `compatibility` directory. It does not open or modify real worlds. The fixture does not prove fog geometry, production world backup orchestration, history, migrations, or game rules. These remain later tasks in `IMPLEMENTATION_PLAN.md`.
+The private desktop includes the C05 world chooser, campaign Home and saved workspace tabs. Dedicated tools and production Play remain later milestones. Startup uses synthetic entities and a disposable probe database/backup under the application data `compatibility` directory. World and campaign creation are explicit private actions; the public compatibility scene stays synthetic until production projection integration. The fixture does not prove fog geometry, production world backup orchestration, history, migrations, or game rules. These remain later tasks in `IMPLEMENTATION_PLAN.md`.
 
 Rules, geometry, recovery, content, and shared UI packages will be introduced when their dependency gates and contracts are ready. Tiptap will be pinned with the document-editor milestone rather than installed unused.
 

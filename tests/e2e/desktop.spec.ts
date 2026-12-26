@@ -2,6 +2,7 @@ import { test, expect, _electron } from '@playwright/test';
 import { resolve } from 'node:path';
 
 test('packaged offline windows, native probes and public authority boundary', async ({}, testInfo) => {
+  test.setTimeout(120_000);
   const application = await _electron.launch({
     executablePath: resolve('out/Storyteller-win32-x64/storyteller.exe'),
     env: { ...process.env, DND_SMOKE_DATA: testInfo.outputPath('app-data') },
@@ -61,10 +62,48 @@ test('packaged offline windows, native probes and public authority boundary', as
       } });
       try {
         await unregistered.loadURL('data:text/html,<title>Unregistered sender test</title>');
-        return await unregistered.webContents.executeJavaScript(`window.storyteller.request({ protocolVersion: 1, requestId: '11111111-1111-4111-8111-111111111111', actorWindowRole: 'storyteller', operation: 'host.snapshot' }).then(response => !response.ok && response.error.code === 'UNAUTHORIZED')`) as boolean;
+        return await unregistered.webContents.executeJavaScript(`Promise.all([window.storyteller.request({ protocolVersion: 1, requestId: '11111111-1111-4111-8111-111111111111', actorWindowRole: 'storyteller', operation: 'host.snapshot' }).then(response => !response.ok && response.error.code === 'UNAUTHORIZED'), window.storyteller.workspace({ operation: 'load' }).then(() => false, () => true)]).then(results => results.every(Boolean))`) as boolean;
       } finally { unregistered.destroy(); }
     });
     expect(unregisteredRejected).toBe(true);
+    await player.locator('canvas').evaluate(canvas => canvas.setAttribute('data-retained', 'c05'));
+    const workspace = await storyteller.evaluate(async folder => {
+      const worldInstanceId = crypto.randomUUID(), campaignId = crypto.randomUUID();
+      await window.storyteller.workspace({ operation: 'create-world', worldInstanceId, name: 'Smoke world', folder });
+      await window.storyteller.workspace({ operation: 'create-campaign', worldInstanceId, campaignId, commandId: crypto.randomUUID(), name: 'Smoke campaign' });
+      for (let i = 0; i < 2; i++) await window.storyteller.workspace({ operation: 'open-tab', worldInstanceId, campaignId, tab: { type: 'tool', tool: 'Play' } });
+      return window.storyteller.workspace({ operation: 'load' });
+    }, testInfo.outputPath('world'));
+    expect(workspace.layout.tabs).toHaveLength(2);
+    const frozen = await player.evaluate(async () => {
+      const scene = await window.player.snapshot();
+      try { await window.player.select({ identity: scene.identity, tokenId: scene.tokens[0]!.id }); return false; } catch { return true; }
+    });
+    expect(frozen).toBe(true);
+    await expect(player.getByText('Frozen presentation', { exact: true })).toBeVisible();
+    expect(await player.evaluate(async () => (await window.player.snapshot()).identity.context)).toBe('frozen');
+    const frozenIdentities = await storyteller.evaluate(async () => {
+      const current = await window.storyteller.snapshot();
+      return { privateIdentity: current.privateScene?.identity, publicIdentity: current.publicScene.identity };
+    });
+    expect(frozenIdentities.privateIdentity).toEqual(frozenIdentities.publicIdentity);
+    expect(frozenIdentities.publicIdentity.sceneEpoch).toBeGreaterThan(security.scene.identity.sceneEpoch);
+    await expect(player.locator('canvas[data-retained=c05]')).toBeVisible();
+    // Refresh renderer from durable authority, then exercise actual shell controls.
+    await storyteller.reload();
+    await expect(storyteller.getByRole('heading', { name: 'Play', exact: true })).toBeVisible();
+    await storyteller.getByRole('button', { name: 'Home', exact: true }).click();
+    await expect(storyteller.getByRole('heading', { name: 'Smoke campaign', exact: true })).toBeVisible();
+    await storyteller.getByRole('button', { name: 'Library', exact: true }).click();
+    await expect(storyteller.getByRole('heading', { name: 'Library', exact: true })).toBeVisible();
+    await storyteller.reload();
+    await expect(storyteller.getByRole('heading', { name: 'Library', exact: true })).toBeVisible();
+    await expect(player.locator('[data-renderer="webgl"] canvas')).toBeVisible();
+    await storyteller.getByRole('button', { name: 'Home', exact: true }).click();
+    await storyteller.getByRole('button', { name: 'Play', exact: true }).last().click();
+    await expect(storyteller.getByRole('navigation', { name: 'Workspace tabs' }).getByRole('button', { name: 'Play', exact: true })).toHaveCount(1);
+    await storyteller.getByRole('button', { name: 'Home', exact: true }).click();
+    await expect(storyteller.getByRole('heading', { name: 'Smoke campaign', exact: true })).toBeVisible();
     await storyteller.screenshot({ path: testInfo.outputPath('storyteller.png') });
     await player.screenshot({ path: testInfo.outputPath('player.png') });
     await player.close();

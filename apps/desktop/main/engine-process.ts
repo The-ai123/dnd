@@ -1,3 +1,4 @@
+import { WorkspaceHost } from './workspace';
 import { mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
@@ -11,6 +12,8 @@ const queue = new SerialQueue();
 const scenes = new ScenePublisher(Date.now());
 let snapshot: PrivateSnapshot | undefined;
 let catalog: CatalogRepository | undefined;
+let workspace: WorkspaceHost;
+let frozen = false;
 process.parentPort?.on('message', ({ data }: { data: { id: number; method: string; input?: unknown } }) => {
   void queue.run(async () => {
     try {
@@ -29,9 +32,11 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
           throw error;
         }
         catalog = storage;
+        workspace = new WorkspaceHost(catalog);
+        frozen = workspace.active !== null;
         const worldInstanceId = randomUUID();
         const projection = scenes.publish(worldInstanceId, 0,
-          { sessionId: randomUUID(), encounterId: randomUUID(), context: 'live' }, [
+          { sessionId: randomUUID(), encounterId: randomUUID(), context: frozen ? 'frozen' : 'live' }, [
             { id: randomUUID(), publicName: 'Party adventurer', visible: true, party: true, hp: 18, maxHp: 24, x: 150, y: 150, privateNotes: 'Private character note' },
             { id: randomUUID(), name: 'Private creature identity', publicName: null, visible: true, party: false, hp: 9, maxHp: 12, x: 350, y: 240, privateNotes: 'Secret tactics' },
             { id: randomUUID(), publicName: 'Hidden creature', visible: false, party: false, hp: 30, maxHp: 30, x: 450, y: 350, privateNotes: 'Never transmitted to players' },
@@ -39,9 +44,18 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
         snapshot = {
           ...projection,
           diagnostics: { engine: 'ready', sqlite, backupVerified: true, imageTilesVerified: false, catalogSchemaVersion: catalog.schemaVersion },
-          privateNotes: 'Development fixture. No campaign is open.',
+          privateNotes: 'Synthetic compatibility scene. Workspace navigation uses the private workspace bridge.',
         };
         result = snapshot;
+      } else if (data.method === 'workspace') {
+        const before = JSON.stringify(workspace.active);
+        result = workspace.run(data.input as Parameters<WorkspaceHost['run']>[0]);
+        if (JSON.stringify(workspace.active) !== before) frozen = true;
+        if (frozen && snapshot && snapshot.publicScene.identity.context !== 'frozen') {
+          const publicScene = scenes.freeze();
+          snapshot = { ...snapshot, publicScene,
+            ...(snapshot.privateScene ? { privateScene: { ...snapshot.privateScene, identity: { ...publicScene.identity } } } : {}) };
+        }
       } else {
         if (!snapshot) throw new Error('Engine is not ready');
         if (data.method !== 'request') throw new Error('Unknown engine method');
@@ -53,6 +67,7 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
             response = { protocolVersion: 1, requestId: request.requestId, ok: true, result: request.actorWindowRole === 'storyteller'
               ? { type: 'private-snapshot', snapshot } : { type: 'public-snapshot', snapshot: scenes.snapshot() } };
           } else if (request.operation === 'scene.select') {
+            if (frozen) { result = failure(request.requestId, 'INVALID_SELECTION', 'Presentation is frozen after workspace switch'); process.parentPort?.postMessage({ id: data.id, result }); return; }
             try {
               scenes.validateSelection(request.payload);
               response = { protocolVersion: 1, requestId: request.requestId, ok: true, result: { type: 'acknowledged' } };

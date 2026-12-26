@@ -34,7 +34,7 @@ function links(document: LifecycleDocument): RecordReference[] {
 }
 function replace(reader: CommandReader, reference: RecordReference, document: LifecycleDocument): RecordChange {
   reference = ref(reference.kind, reference.recordId);
-  return { reference, value: { documentVersion: 1, json: JSON.stringify(document) }, links: links(document), assets: reader.assetsFor(reference) };
+  return { reference, value: { documentVersion: 1, json: JSON.stringify(document) }, links: links(document), assets: document.schema === 'campaign.v1' && document.image ? [document.image] : reader.assetsFor(reference) };
 }
 function dependOnLinks(reader: CommandReader, command: WorldCommand, document: LifecycleDocument): void {
   for (const target of links(document)) read(reader, command, target);
