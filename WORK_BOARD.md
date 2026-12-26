@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 24, 2026. B04, B05 and B07 are complete and integrated into `main` at the user's request; existing main-checkout local deletions remain preserved. Completion evidence and current prerequisites are recorded below.
+Updated: December 26, 2026. E01 (`5acd0e6`) is Complete and integrated into `main` with B04/B05/B07. Main-checkout local changes and eighteen existing tracked deletions are preserved outside this publication.
 
 ## 1. Status rules
 
@@ -85,9 +85,9 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Active:** none claimed on this integrated board.
-- **Complete on this branch:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07, E01 and S01.
-- **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. Main-checkout local deletions are excluded from publication.
-- **Next:** B06, S02 and C05 have satisfied prerequisites on this base. E01 is Complete on this branch, pending main integration; E02 has its own completed branch awaiting integration. E04/E07/E08 retain their other dependencies. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
+- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07, E01 and S01.
+- **Latest integration:** E01 `5acd0e6` merged with main, retaining B05/B07 and schema-5 checkpoints. Local S02 changes and existing deletions are excluded from this publication.
+- **Next:** B06, S02 and C05 have satisfied prerequisites on this committed base. E01 is Complete on main; E02 retains its separate integration gate. E04/E07/E08 retain their other prerequisites. B08/F01 still need B06, C02 still needs C01, and D02 still needs C07.
 
 ### Ready work - December 24 integration handoff
 
@@ -98,7 +98,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | B06 | Session action groups, conflict-aware undo/redo and completion seals | Consume [B05](docs/contracts/B05.md) ownership and clock rules, B04 transactions and B07 schema-5 checkpoints; unlocks B08 and F01 |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
 | C05 | Chooser/Home/world-campaign switching and tabs | B05/B07/A05 are integrated; navigation must preserve reservations and game time; unlocks C07 |
-| E01 | Complete on `codex/e01-scenes` | Canonical projections, privacy filtering and epochs verified; main integration must preserve local deletions and concurrent S02 work |
+| E01 | Complete and integrated into `main` | Canonical projections, privacy filtering and epochs verified; E04/E07/E08 retain their other prerequisites |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
 
 Keep shared persistence, contracts, migrations, native dependencies and root status files under one integrator when scopes overlap. No downstream task is claimed by this integration.
@@ -291,4 +291,8 @@ Final combined verification passes TypeScript, all 75 tests (eleven B05 cases pl
 
 Codex — this chat owns E01 on codex/e01-scenes in .worktrees/e01. B04/B05 prerequisites are complete. Exact write scope: packages/contracts/src/projections.ts, packages/engine/src/index.ts and scenes.ts, apps/desktop/main/engine-process.ts and ipc-boundary.ts, tests/integration/scenes.test.ts and ipc-boundary.test.ts, tests/e2e/desktop.spec.ts, docs/contracts/E01.md, README.md, IMPLEMENTATION_STATUS.md, IMPLEMENTATION_PLAN.md and WORK_BOARD.md. Evidence: consistent canonical scene queries, separate allowlisted private/public DTOs, fail-closed disclosure, monotonic scene epochs and stale/world input rejection, unit/integration and packaged checks. Existing main-checkout deletions remain untouched. E07 geometry and E08 lifecycle stay out of scope. Supporting scope amendment: packages/persistence/src/layout.ts permits 15 seconds for the existing real Windows fixed-drive probe; repeated host PowerShell startup above five seconds blocked verification even with one worker. The fixed-drive validation and fail-closed result are unchanged.
 
-Completion evidence: TypeScript passes; all 81 tests verified (79 in the full run, with two pre-existing 30-second storage timeouts passing isolated rerun), including six new E01 cases. Windows packaging and the packaged two-window/native/privacy smoke test pass. Packaging must use a plain temporary path outside hidden directories; the first hidden-temp build retained native files inside the archive, and the plain-path rebuild passed without dependency/build configuration changes. Failed projections retain the last good scene; visible unknown identities and party-only HP are filtered in both direct and IPC snapshots; stale world/epoch/revision/context and hidden IDs are rejected. World/catalog schemas remain 5/1. See [E01 contract](docs/contracts/E01.md) and [implementation evidence](IMPLEMENTATION_STATUS.md). E01 is Complete on this branch; main integration is pending and no downstream task is claimed.
+Completion evidence: TypeScript passes; all 81 tests verified (79 in the full run, with two pre-existing 30-second storage timeouts passing isolated rerun), including six new E01 cases. Windows packaging and the packaged two-window/native/privacy smoke test pass. Packaging must use a plain temporary path outside hidden directories; the first hidden-temp build retained native files inside the archive, and the plain-path rebuild passed without dependency/build configuration changes. Failed projections retain the last good scene; visible unknown identities and party-only HP are filtered in both direct and IPC snapshots; stale world/epoch/revision/context and hidden IDs are rejected. World/catalog schemas remain 5/1. See [E01 contract](docs/contracts/E01.md) and [implementation evidence](IMPLEMENTATION_STATUS.md). E01 is Complete and integrated into main; no downstream task is claimed.
+
+### E01 main integration — December 26, 2026
+
+User requested merging E01 into main, pushing GitHub and updating this board while preserving existing changes. Implementation `5acd0e6` is merged with the existing main base. E01 is Complete; public/private canonical projections, fail-closed filtering, sanitized player errors and authority-owned epochs retain the verified implementation. TypeScript, all 81 cases across the full run and two targeted baseline-timeout reruns, Windows packaging and the packaged two-window/native/privacy smoke passed before integration. Integration changes only completion/status documentation beyond the reviewed implementation. Existing local S02 files, local planning edits and eighteen tracked deletions are preserved separately and excluded from publication. E04/E07/E08 retain their other prerequisites; no unrelated implementation is merged.
