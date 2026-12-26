@@ -1,0 +1,27 @@
+
+.shell { height: 100vh; display:flex; flex-direction:column; font-size:14px; background:#202020; color:#eeeeec; }
+.shell .topbar { min-height:44px; padding:4px 16px; gap:8px; flex-wrap:wrap; }
+.shell button,.shell input,.shell select { min-height:36px; padding:6px 12px; font:inherit; color:inherit; background:#282828; border:1px solid #4c4c49; border-radius:4px; }
+.shell button:disabled { opacity:.5; cursor:default; }
+.shell button:focus-visible,.shell input:focus-visible,.shell select:focus-visible { outline:2px solid #87adff; outline-offset:2px; }
+.shell section { margin:24px; max-width:none; }
+.shell > section,.workspace-content { flex:1; overflow:auto; min-height:0; }
+.shell label { display:block; margin:16px 0; }
+.shell input,.shell textarea { display:block; width:min(100%,560px); margin-top:6px; }
+.shell textarea { min-height:100px; font:inherit; color:inherit; background:#282828; border:1px solid #4c4c49; }
+.actions { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+.shell table { border-collapse:collapse; width:100%; }
+.shell td,.shell th { padding:12px; text-align:left; border-bottom:1px solid #4c4c49; overflow-wrap:anywhere; }
+.shell .tabs { display:flex; overflow:auto; padding:0 16px; min-height:36px; flex-shrink:0; }
+.tabs > div { display:flex; flex-shrink:0; }
+.tabs button[aria-current=page] { border-bottom:2px solid #87adff; }
+.tool-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; container-type:inline-size; }
+.tool-grid button { min-height:64px; text-align:left; }
+.shell footer { padding:4px 16px; min-height:24px; border-top:1px solid #4c4c49; }
+.diagnostics { padding:8px 24px; }
+@media(min-width:848px) { .tool-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(min-width:1248px) { .tool-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+@media(max-width:468px) { .tool-grid { grid-template-columns:1fr; } }
+@media(prefers-color-scheme:light) { .shell { background:#f5f5f4; color:#202020; } .shell button,.shell input,.shell select,.shell textarea { background:white; border-color:#d5d5d2; } }
+
+@media(prefers-color-scheme:light) { .shell button:focus-visible,.shell input:focus-visible,.shell select:focus-visible { outline-color:#245bce; } }

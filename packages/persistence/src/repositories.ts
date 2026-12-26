@@ -324,6 +324,17 @@ export class CatalogRepository {
     if (result.changes !== 1) throw new Error('World identity is already registered at another folder');
   }
 
+  removeRecent(worldInstanceId: string): void {
+    this.db.prepare('DELETE FROM worlds WHERE worldInstanceId = ?').run(idSchema.parse(worldInstanceId));
+  }
+
+  relocateWorld(world: WorldRepository): void {
+    const folderKey = process.platform === 'win32' ? world.folder.toLowerCase() : world.folder;
+    const result = this.db.prepare('UPDATE worlds SET folder = ?, folderKey = ? WHERE worldInstanceId = ?')
+      .run(world.folder, folderKey, world.worldInstanceId);
+    if (result.changes !== 1) throw new Error('World is not registered');
+  }
+
   openWorld(worldInstanceId: string): WorldRepository {
     const folder = this.db.prepare('SELECT folder FROM worlds WHERE worldInstanceId = ?').pluck()
       .get(idSchema.parse(worldInstanceId)) as string | undefined;
