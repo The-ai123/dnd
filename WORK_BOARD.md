@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 24, 2026. B04, B05 and B07 are complete and integrated into `main` at the user's request; existing main-checkout local deletions remain preserved. Completion evidence and current prerequisites are recorded below.
+Updated: December 26, 2026 (UTC), C05 branch. C05 is Complete and verified on `codex/c05-workspace`; main integration is pending. The base contains integrated B04/B05/B07. Main-checkout deletions and other concurrent work remain untouched.
 
 ## 1. Status rules
 
@@ -53,7 +53,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | C02 | Backup-gated New Session/Restore | To Do | — | C01, B05 | Build |
 | C03 | World archives/import/historical restore into separate worlds | To Do | — | C01, B07, C02 | Build |
 | C04 | World Trash/restore/confirmed empty/cross-volume recovery | To Do | — | C03 | Build |
-| C05 | Chooser/Home/world-campaign switch/tab shell | To Do | — | B05, B07, A05 | Build |
+| C05 | Chooser/Home/world-campaign switch/tab shell | Complete | Codex — C05 chat (`codex/c05-workspace`) | B05, B07, A05 | Build |
 | C06 | World Manager/session controls/Settings/Data views | To Do | — | C02, C04, C05 | Build |
 | C07 | Global library/campaign-copy/update workflows | To Do | — | B03, B07, C05 | Build |
 | D01 | Content/entity/preset/variant editors and bundled data integration | To Do | — | C07, S03, A05 | Build |
@@ -84,10 +84,11 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** none claimed on this integrated board.
+- **Active:** none claimed on this branch. Consult main for concurrent claims.
 - **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B07 and S01.
 - **Latest integration:** B05 `ce71829` combined with B07 `192b8df` and its schema-5 checkpoints. Main-checkout local deletions are excluded from publication.
-- **Next:** B06, S02, C05 and E01 are prerequisite-ready and unclaimed. E02 has a separate completed branch awaiting its own integration. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
+- **C05 branch completion:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
+- **Next on this branch:** C07 is prerequisite-ready. B06, S02 and E01 retain their readiness; consult main for current ownership. E02 has a separate completed branch awaiting its own integration. B08 still needs B06; C02 still needs C01; D02 still needs C07; F01 still needs B06.
 
 ### Ready work - December 24 integration handoff
 
@@ -97,7 +98,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | --- | --- | --- |
 | B06 | Session action groups, conflict-aware undo/redo and completion seals | Consume [B05](docs/contracts/B05.md) ownership and clock rules, B04 transactions and B07 schema-5 checkpoints; unlocks B08 and F01 |
 | S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
-| C05 | Chooser/Home/world-campaign switching and tabs | B05/B07/A05 are integrated; navigation must preserve reservations and game time; unlocks C07 |
+| C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Private/public scene projections and epochs | B04/B05 are integrated; preserve public privacy and reject stale/world-mismatched input |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
 
@@ -286,3 +287,18 @@ B05's existing claim was read from `C:/stuff/dnd/.cache/b05/WORK_BOARD.md`: owne
 The user requested finishing B05, updating GitHub and the TODO board. Integrated B05 implementation ce71829 with current main, preserving B07 implementation 192b8df and schema-5 checkpoints. Reconciled both strict command unions, exports and editor dependency-reader capabilities. Added a combined checkpoint/reopen regression proving historical reservation/clock state does not overwrite present ownership. The 52-task board is refreshed: B05 is Complete; B06, S02, C05 and E01 are ready; E02's separate branch still requires its own integration. Main's eighteen pre-existing tracked-file deletions are preserved locally and excluded from GitHub. Final verification and publication are recorded below.
 
 Final combined verification passes TypeScript, all 75 tests (eleven B05 cases plus twelve B07 cases), Windows packaging and the packaged two-window/native/privacy smoke test. The 52-task board has unique IDs, valid statuses/references, satisfied completed prerequisites and no dependency cycles. B05 is ready for the user-authorized main/GitHub publication; no new task is claimed.
+
+### C05 completed claim — December 26, 2026
+
+Owner: Codex — C05 workspace chat. User requested C05; B05/B07/A05 are complete. Isolated worktree `.cache/c05`, branch `codex/c05-workspace` preserves main deletions. Exact write scope: `packages/contracts/src/{workspace,index,projections}.ts`, `packages/persistence/src/{workspace,repositories}.ts`, `apps/desktop/main/{workspace,engine-process,index}.ts`, `apps/desktop/preload/storyteller.ts`, `apps/desktop/storyteller/{main.tsx,workspace.css}`, `tests/integration/workspace.test.ts`, `tests/e2e/desktop.spec.ts`, `docs/contracts/C05.md`, `WORK_BOARD.md`, `IMPLEMENTATION_STATUS.md`, `README.md`. Navigation does not create sessions, release reservations or advance clocks; C02/C06/C07/D01/E08 remain downstream.
+
+
+C05 scope extension: `packages/contracts/src/lifecycle.ts`, `packages/engine/src/sessions.ts` for optional campaign description/cover and explicit SRD default; `packages/persistence/src/layout.ts` to allow the existing fail-closed fixed-drive probe 30 seconds under measured Windows process-start load. No bypass or permissive default is added.
+
+The drive-probe scope also includes a five-second cache keyed by canonical root and mounted-volume device identity; failures are never cached, and a changed device during verification is rejected. This avoids repeated child-process launches during a single navigation burst.
+
+C05 freeze integration also owns `apps/desktop/{preload/player.ts,player/main.tsx}`: a public-only freeze notification suppresses renderer selection without remounting the held map; the engine remains the independent rejection boundary. Production publication/unfreeze remains E08.
+
+C05 packaging scope extension: `forge.config.ts` explicitly unpacks `.node` as well as `.dll` files. The fresh isolated install exposed Sharp failing to load when automatic native detection left its binary inside ASAR; the explicit pattern keeps it beside its already-unpacked runtime DLLs, with non-hidden TEMP/TMP staging (the glob skips hidden staging paths).
+
+C05 completion evidence: `npm run check` passes TypeScript and all **83 tests** in 11 files (eight C05 cases). `npm run package` succeeds with a non-hidden temporary staging folder; verified Sharp and SQLite binaries outside ASAR. `npm run test:e2e` passes the packaged two-window test, including actual Home/tool controls, reload restoration, one Play tab, retained player canvas, frozen context/selection rejection and denied unregistered workspace access. The unauthorized-handler error in the test log is the expected negative case. Screenshot reviewed at 1280×800 logical window size; this is not the deferred G03 mixed-DPI/accessibility sign-off. `git diff --check` passes. Dependencies/lockfile versions are unchanged; an independent install and Node SQLite build isolate this checkout from changes to shared dependencies. No backup admission, editor, library, archive or production scene-publication handler is bypassed. Status: **Complete on this branch; main integration remains pending.** C07 is unlocked on this branch; C06 still requires C02/C04. No downstream task is claimed.

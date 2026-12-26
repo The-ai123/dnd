@@ -12,6 +12,7 @@ export const clockHandoffSchema = z.object({ entityId: idSchema, effectId: idSch
 export const sharedEffectSchema = z.object({ id: idSchema, name,
   remainingSeconds: revisionSchema, clockCampaignId: idSchema, turnTrigger: turnTriggerSchema.optional() }).strict();
 export const campaignDocumentSchema = z.object({ schema: z.literal('campaign.v1'), name,
+  image: z.string().regex(/^[a-f0-9]{64}$/).optional(), description: z.string().max(100000).optional(), ruleset: z.literal('SRD 5.2.1').optional(),
   party: uniqueIds, elapsedSeconds: revisionSchema }).strict();
 export const entityDocumentSchema = z.object({ schema: z.literal('entity.v1'), name,
   hp: z.number().int().min(0).max(Number.MAX_SAFE_INTEGER), maxHp: z.number().int().min(1).max(Number.MAX_SAFE_INTEGER),

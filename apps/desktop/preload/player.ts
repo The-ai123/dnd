@@ -10,6 +10,11 @@ async function request(input: IpcRequest) {
 }
 
 const bridge: PlayerBridge = Object.freeze({
+  onFrozen: (listener: () => void) => {
+    const receive = () => listener();
+    ipcRenderer.on('player:frozen', receive);
+    return () => { ipcRenderer.removeListener('player:frozen', receive); };
+  },
   snapshot: async () => {
     const result = await request({ protocolVersion: 1, requestId: crypto.randomUUID(), actorWindowRole: 'player', operation: 'host.snapshot' });
     if (result.type !== 'public-snapshot') throw new Error('Invalid snapshot response');

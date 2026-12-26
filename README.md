@@ -33,7 +33,7 @@ npm run test:e2e
 
 The SQLite engine and image jobs run in separate Electron utility processes. Neither renderer has Node/filesystem/database access. Player messages are checked against the registered sender and current public scene identity. Tests guard module imports and reject hidden/stale selection input.
 
-This is the A03 architecture compatibility milestone, not a playable application. Startup uses synthetic entities and a disposable probe database/backup under the application data `compatibility` directory. It does not open or modify real worlds. The fixture does not prove fog geometry, production world backup orchestration, history, migrations, or game rules. These remain later tasks in `IMPLEMENTATION_PLAN.md`.
+The private desktop includes the C05 world chooser, campaign Home and saved workspace tabs. Dedicated tools and production Play remain later milestones. Startup uses synthetic entities and a disposable probe database/backup under the application data `compatibility` directory. World and campaign creation are explicit private actions; the public compatibility scene stays synthetic until production projection integration. The fixture does not prove fog geometry, production world backup orchestration, history, migrations, or game rules. These remain later tasks in `IMPLEMENTATION_PLAN.md`.
 
 Rules, geometry, recovery, content, and shared UI packages will be introduced when their dependency gates and contracts are ready. Tiptap will be pinned with the document-editor milestone rather than installed unused.
 

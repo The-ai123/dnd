@@ -1,6 +1,6 @@
 import { app, BrowserWindow, ipcMain, dialog } from 'electron';
 import { join } from 'node:path';
-import { channels, privateSnapshotSchema, type IpcResponse } from '@dnd/contracts';
+import { channels, privateSnapshotSchema, workspaceActionSchema, workspaceViewSchema, type IpcResponse } from '@dnd/contracts';
 import type { WindowRole } from '@dnd/domain';
 import { WorkerClient } from './worker-client';
 import { handleIpcRequest } from './ipc-boundary';
@@ -15,6 +15,7 @@ let engine: WorkerClient;
 let assets: WorkerClient;
 let playerWindow: BrowserWindow | undefined;
 let imageTilesVerified = false;
+let workspaceContext: string | null = null;
 
 async function createWindow(role: WindowRole): Promise<BrowserWindow> {
   const window = new BrowserWindow({
@@ -28,6 +29,10 @@ async function createWindow(role: WindowRole): Promise<BrowserWindow> {
   roles.set(window.webContents.id, role);
   const senderId = window.webContents.id;
   window.on('closed', () => { roles.delete(senderId); });
+  if (role === 'storyteller') window.webContents.on('will-prevent-unload', event => {
+    const choice = dialog.showMessageBoxSync(window, { type: 'warning', buttons: ['Keep editing', 'Leave without unsaved edits'], defaultId: 0, cancelId: 0, message: 'Unsaved work remains', detail: 'Resolve pending saves or explicitly abandon the unsaved text before leaving.' });
+    if (choice === 1) event.preventDefault();
+  });
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   window.webContents.on('will-navigate', event => event.preventDefault());
   window.webContents.session.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
@@ -66,6 +71,24 @@ void app.whenReady().then(async () => {
         return response;
       }));
   }
+  ipcMain.handle('storyteller:workspace', async (event, input: unknown) => {
+    if (roles.get(event.sender.id) !== 'storyteller' || event.senderFrame !== event.sender.mainFrame) throw new Error('Unauthorized workspace sender');
+    const view = workspaceViewSchema.parse(await engine.call('workspace', workspaceActionSchema.parse(input)));
+    const nextContext = view.active ? `${view.active.worldInstanceId}:${view.active.campaignId ?? ''}` : null;
+    if (nextContext !== workspaceContext) playerWindow?.webContents.send('player:frozen');
+    workspaceContext = nextContext;
+    return view;
+  });
+  ipcMain.handle('storyteller:choose-image', async event => {
+    if (roles.get(event.sender.id) !== 'storyteller' || event.senderFrame !== event.sender.mainFrame) throw new Error('Unauthorized image sender');
+    const selected = await dialog.showOpenDialog({ properties: ['openFile'], filters: [{ name: 'Images', extensions: ['png', 'jpg', 'jpeg', 'webp', 'gif', 'tif', 'tiff'] }] });
+    return selected.canceled ? null : selected.filePaths[0] ?? null;
+  });
+  ipcMain.handle('storyteller:choose-folder', async event => {
+    if (roles.get(event.sender.id) !== 'storyteller' || event.senderFrame !== event.sender.mainFrame) throw new Error('Unauthorized folder sender');
+    const selected = await dialog.showOpenDialog({ properties: ['openDirectory', 'createDirectory'] });
+    return selected.canceled ? null : selected.filePaths[0] ?? null;
+  });
   await createWindow('storyteller');
   await openPlayer();
 }).catch(error => {

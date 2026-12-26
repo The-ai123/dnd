@@ -5,3 +5,5 @@ export * from './commands';
 export * from './lifecycle';
 
 export * from './documents';
+
+export * from './workspace';

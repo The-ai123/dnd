@@ -1,5 +1,9 @@
 # Architecture implementation handoff
 
+C05 branch update, December 26, 2026 (UTC): **Complete on `codex/c05-workspace`; main integration pending.** The desktop now has a private chooser, explicit world/campaign creation with SRD defaults and optional retained covers, Home, world/campaign switching and durable per-campaign tabs/focus. Missing paths offer Locate/Remove from Recents without deleting files. Navigation preserves exact B05 reservation/clock/history state. Public freeze notifications suppress selection without replacing the held canvas; authority independently rejects frozen input. World/catalog schemas remain 5/1; local workspace preferences use separate schema 1. See [C05 contract](docs/contracts/C05.md).
+
+C05 validation: TypeScript and **83 tests** pass, including eight C05 integration cases; Windows package and the extended packaged two-window/privacy smoke test pass. Sharp/SQLite native binaries are explicitly unpacked. Hidden worktree packaging uses a normal TEMP/TMP directory because the native-unpack glob skips hidden staging paths. The isolated worktree preserves the original main checkout and concurrent work. C07 becomes ready on this branch; C06 remains blocked by C02/C04. Dedicated tools, backup-gated sessions, archive recovery and production public-scene publication remain their downstream tasks.
+
 Integration updated December 24, 2026: `main` combines completed B05 (`ce71829`) with B04 and B07 (`192b8df`). TypeScript and the combined 75-test suite pass, including eleven B05 cases and a reservation/clock checkpoint-and-reopen regression. World/catalog schemas are 5/1. Current prerequisite-ready unclaimed work is B06, S02, C05 and E01; E02 remains on its separate branch. Main-checkout local deletions are preserved and excluded from publication.
 
 ## B05 — canonical identities, sessions, clocks and reservations
