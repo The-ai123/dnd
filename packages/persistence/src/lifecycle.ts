@@ -95,6 +95,8 @@ export function guardLifecycleChanges(reader: CommandReader, command: WorldComma
     const parsed = sessionDocumentSchema.safeParse(JSON.parse(record.json));
     return parsed.success ? [{ id: record.recordId, ...parsed.data }] : [];
   });
+  const reversing = command.operation === 'session.undo' || command.operation === 'session.redo';
+  if ('sessionId' in command && command.sessionId && sessions.find(s => s.id === command.sessionId)?.status === 'complete') reject('Every completed-session field is frozen');
   for (const change of changes) {
     const old = reader.get(change.reference);
     if (!old || !marked(old.json)) continue;
@@ -106,6 +108,12 @@ export function guardLifecycleChanges(reader: CommandReader, command: WorldComma
       if (!entityOwner || !('sessionId' in command) || command.sessionId !== entityOwner.id) reject('Placement changes require owning session');
       if (change.value === null) continue;
       if (JSON.parse(change.value.json).entityId !== doc.entityId) reject('Placement creature identity is immutable');
+    }
+    if (reversing && change.value === null) {
+      const owner = sessions.find(s => s.status === 'in-progress' && s.members.some(m => key(m) === key(change.reference)));
+      if (owner && (!('sessionId' in command) || command.sessionId !== owner.id)) reject(`Record reserved by session ${owner.id}`);
+      // Storage supplies only exact recorded snapshots. Final graph validation still protects memberships and references.
+      continue;
     }
     if (!change.value || !marked(change.value.json)) reject('Canonical identities cannot be deleted or downgraded');
     if (JSON.parse(change.value.json).schema !== doc.schema) reject('Canonical record type cannot change');
@@ -120,14 +128,14 @@ export function guardLifecycleChanges(reader: CommandReader, command: WorldComma
     }
     if (doc.schema === 'campaign.v1') {
       const next = JSON.parse(change.value.json);
-      if (next.elapsedSeconds !== doc.elapsedSeconds && command.operation !== 'campaign.advance-clock') reject('Clock changes require explicit clock advancement');
+      if (next.elapsedSeconds !== doc.elapsedSeconds && command.operation !== 'campaign.advance-clock' && !reversing) reject('Clock changes require explicit clock advancement');
     }
     if (doc.schema === 'entity.v1') {
       const next = JSON.parse(change.value.json);
       for (const effect of doc.effects) {
         const updated = next.effects.find((e: { id: string }) => e.id === effect.id);
-        if (updated && updated.clockCampaignId !== effect.clockCampaignId && !['entity.interact', 'session.include', 'session.create'].includes(command.operation)) reject('Clock handoff requires committed gameplay interaction');
-        if (updated && JSON.stringify(updated.turnTrigger) !== JSON.stringify(effect.turnTrigger) && !['entity.interact', 'session.include', 'session.create'].includes(command.operation)) reject('Turn-trigger changes require explicit gameplay handoff');
+        if (updated && updated.clockCampaignId !== effect.clockCampaignId && !reversing && !['entity.interact', 'session.include', 'session.create'].includes(command.operation)) reject('Clock handoff requires committed gameplay interaction');
+        if (updated && JSON.stringify(updated.turnTrigger) !== JSON.stringify(effect.turnTrigger) && !reversing && !['entity.interact', 'session.include', 'session.create'].includes(command.operation)) reject('Turn-trigger changes require explicit gameplay handoff');
       }
     }
   }

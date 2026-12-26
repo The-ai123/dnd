@@ -8,6 +8,7 @@ import { openWriter, type Migration } from './database';
 import { checkpointMigration, reconstruct, saveCheckpoint, type WorldCheckpoint } from './checkpoints';
 import { commandMigration, currentRevision, executeCommand, readerView } from './commands';
 import { validateLifecycle } from './lifecycle';
+import { sessionHistory } from './session-history';
 import type { CommandHandler, CommandReader, WorldCommand } from '@dnd/contracts';
 import { checkStorageEntry, localDirectory } from './layout';
 
@@ -181,6 +182,11 @@ export class WorldRepository {
   }
 
   get revision(): number { return currentRevision(this.db); }
+
+  sessionHistory(sessionId: string) {
+    idSchema.parse(sessionId);
+    return this.db.transaction(() => sessionHistory(this.db, sessionId))();
+  }
 
   execute(command: WorldCommand, handler: CommandHandler) {
     if (this.db.inTransaction) throw new Error('Nested command execution is forbidden');

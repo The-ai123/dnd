@@ -9,10 +9,13 @@ const worldBinding = { worldInstanceId: idSchema };
 const commandHeader = {
   ...header, ...worldBinding, actorWindowRole: z.literal('storyteller'),
   commandId: idSchema, expectedRecordVersions: expectedRecordVersionsSchema,
+  action: z.object({ groupId: idSchema, final: z.boolean() }).strict().optional(),
 };
 
 /** Only reviewed command shapes are admitted. New handlers must extend this union. */
 export const worldCommandSchema = z.discriminatedUnion('operation', [
+  z.object({ ...commandHeader, operation: z.literal('session.undo'), sessionId: idSchema, payload: z.object({ groupId: idSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('session.redo'), sessionId: idSchema, payload: z.object({ groupId: idSchema }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('editor.commit'), payload: editorCommitSchema }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.create'), payload: z.object({
     sessionId: idSchema, campaignId: idSchema, continuationOf: idSchema.optional(), handoffs: z.array(clockHandoffSchema).max(256).optional(),
@@ -35,6 +38,10 @@ export const worldCommandSchema = z.discriminatedUnion('operation', [
     z.object({ kind: z.literal('campaign'), recordId: idSchema, document: campaignDocumentSchema }).strict(),
   ]) }).strict(),
 ]).superRefine((command, context) => {
+  if (command.action && (!('sessionId' in command) || !command.sessionId ||
+      ['session.complete', 'session.undo', 'session.redo', 'session.include'].includes(command.operation))) {
+    context.addIssue({ code: 'custom', message: 'Action phases require an undoable session command', path: ['action'] });
+  }
   if (command.operation === 'editor.commit') {
     const refs = [{ kind: 'draft', recordId: command.payload.draftId }, command.payload.target];
     if (refs.some(ref => !command.expectedRecordVersions.some(e => e.kind === ref.kind && e.recordId === ref.recordId))) {

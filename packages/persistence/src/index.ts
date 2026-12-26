@@ -24,3 +24,4 @@ export async function proveSqliteBackup(databasePath: string, backupPath: string
 }
 
 export type { HistoricalRecord, WorldCheckpoint } from './checkpoints';
+export { SESSION_UNDO_LIMIT, type SessionHistory, type SessionActionGroup } from './session-history';
