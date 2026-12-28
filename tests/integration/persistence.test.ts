@@ -71,11 +71,11 @@ it('upgrades a version-one world in place and refuses a future schema', () => {
   world.close();
   const path = join(root, 'world.sqlite');
   const legacy = new Database(path);
-  legacy.exec('DROP TABLE world_checkpoints; DROP TABLE record_revisions; DROP TABLE command_journal; DROP TABLE command_outcomes; DROP TABLE world_revision; DROP TABLE record_asset_references; DROP TABLE record_asset_versions; DROP TABLE original_assets; DROP TABLE record_links; PRAGMA user_version = 1');
+  legacy.exec('DROP TRIGGER immutable_recovery_update; DROP TRIGGER immutable_recovery_delete; DROP TABLE recovery_events; DROP TABLE world_checkpoints; DROP TABLE record_revisions; DROP TABLE command_journal; DROP TABLE command_outcomes; DROP TABLE world_revision; DROP TABLE record_asset_references; DROP TABLE record_asset_versions; DROP TABLE original_assets; DROP TABLE record_links; PRAGMA user_version = 1');
   legacy.close();
   const upgraded = WorldRepository.open(root, id);
   try {
-    expect(upgraded.schemaVersion).toBe(5);
+    expect(upgraded.schemaVersion).toBe(6);
     expect(upgraded.get({ kind: record.kind, recordId: record.recordId })).toEqual(record);
   } finally { upgraded.close(); }
   const future = new Database(path);

@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { editorDocumentSchema, editorDraftSchema, idSchema, recordReferenceSchema, revisionSchema, type EditorMetadata } from '@dnd/contracts';
 import type Database from 'better-sqlite3';
 import { OriginalAssetStore, assetHash, type OriginalAsset } from '@dnd/assets/originals';
@@ -8,6 +8,7 @@ import { openWriter, type Migration } from './database';
 import { checkpointMigration, reconstruct, saveCheckpoint, type WorldCheckpoint } from './checkpoints';
 import { commandMigration, currentRevision, executeCommand, readerView } from './commands';
 import { validateLifecycle } from './lifecycle';
+import { recoveryMigration, WorldRecovery } from './recovery';
 import { sessionHistory } from './session-history';
 import type { CommandHandler, CommandReader, WorldCommand } from '@dnd/contracts';
 import { checkStorageEntry, localDirectory } from './layout';
@@ -79,6 +80,7 @@ const worldMigrations: readonly Migration[] = [
   `),
   commandMigration,
   checkpointMigration,
+  recoveryMigration,
 ];
 
 function databasePath(folder: string, name: string): string {
@@ -135,6 +137,8 @@ export class WorldRepository {
     }
   }
 
+  get recovery(): WorldRecovery { return new WorldRecovery(this.db, this.worldInstanceId, this.folder); }
+
   get schemaVersion(): number { return Number(this.db.pragma('user_version', { simple: true })); }
 
   /** Publish bytes before registering metadata; an interrupted registration leaves only an orphan. */
@@ -144,6 +148,35 @@ export class WorldRepository {
     return asset;
   }
 
+  /** Expected content identity comes from trusted intake; source paths never become cleanup targets. */
+  beginAssetImport(operationId: string, source: string, expected: OriginalAsset) {
+    assetHash(expected.hash); revisionSchema.parse(expected.byteLength);
+    return this.recovery.begin({ operationId, kind: 'import', phase: 'copy-original',
+      data: { format: 'asset-import.v1', source: resolve(source), hash: expected.hash, byteLength: expected.byteLength } });
+  }
+
+  /** Verify an already-published original first, so restart works even if the source disappeared. */
+  resumeAssetImport(operationId: string, sequence: number): OriginalAsset {
+    if (this.db.inTransaction) throw new Error('Nested asset recovery is forbidden');
+    const state = this.recovery.get(operationId);
+    if (!state || state.sequence !== sequence || state.kind !== 'import' || state.phase !== 'copy-original' || state.status !== 'ready') throw new Error('No matching asset import intent');
+    const data = state.data as { format?: unknown; source?: unknown; hash?: unknown; byteLength?: unknown } | null;
+    if (!data || data.format !== 'asset-import.v1' || typeof data.source !== 'string' || typeof data.hash !== 'string') throw new Error('Invalid asset import intent');
+    const hash = assetHash(data.hash), byteLength = revisionSchema.parse(data.byteLength);
+    const store = new OriginalAssetStore(this.folder);
+    let asset: OriginalAsset;
+    try { asset = store.verify(hash); }
+    catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
+      asset = store.ingest(data.source);
+    }
+    if (asset.hash !== hash || asset.byteLength !== byteLength) throw new Error('Import source changed; expected original identity does not match');
+    const registered = this.originalAsset(hash);
+    if (registered && registered.byteLength !== byteLength) throw new Error('Original asset metadata mismatch');
+    this.db.prepare('INSERT INTO original_assets VALUES (@hash, @byteLength) ON CONFLICT DO NOTHING').run(asset);
+    this.recovery.advance(operationId, sequence, { status: 'complete', phase: 'original-registered', data: state.data });
+    return asset;
+  }
   originalAsset(hash: string): OriginalAsset | undefined {
     return this.db.prepare('SELECT * FROM original_assets WHERE hash = ?').get(assetHash(hash)) as OriginalAsset | undefined;
   }
@@ -192,6 +225,13 @@ export class WorldRepository {
     if (this.db.inTransaction) throw new Error('Nested command execution is forbidden');
     return executeCommand(this.db, this, this.worldInstanceId, command, handler,
       (record, links, assets) => this.writeRecord(record, links, assets));
+  }
+
+  /** Execute only the exact command saved before the effect; acknowledgement can be settled after restart. */
+  executeRecoveryCommand(operationId: string, sequence: number, handler: CommandHandler) {
+    const state = this.recovery.get(operationId);
+    if (!state || state.sequence !== sequence || state.status !== 'command' || !state.command) throw new Error('No matching prepared recovery command');
+    return this.execute(state.command, handler);
   }
 
   project<T>(builder: (reader: CommandReader) => T): { worldInstanceId: string; revision: number; value: T } {

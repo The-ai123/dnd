@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 28, 2026. C07 is Complete and included in the authorized Git publication with combined regression and packaged acceptance. B06, B08, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. Eighteen original local deletions remain preserved.
+Updated: December 28, 2026. C07 is Complete and included in the authorized Git publication with combined regression and packaged acceptance. B06, B08, C05, E01, E02 and F01 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. Eighteen original local deletions remain preserved.
 
 ## 1. Status rules
 
@@ -86,9 +86,9 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 - **To Do:** remaining tasks in the table above.
 - **Active:** no task remains active in this chat. C07 acceptance/publication, E02 integration and S03 acceptance are complete.
 - **Complete on main:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, B08, S01, S02, S03, C05, C07, E01, E02 and F01. C07 publication is included in this update.
-- **Latest integration:** B08 `0055280` retains C07 `375630a`, integrated E02 `981e775`, S02/S03, B06, C05 and E01. World/catalog schemas are 6/1; existing deletions remain excluded.
+- **Latest integration:** F01 `e100f0b` retains B08 main `26caf87`, C07 `375630a`, integrated E02 `981e775`, S02/S03, B06, C05 and E01. World/catalog schemas are 6/1; existing deletions remain excluded.
 - **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** D01 (typed editors and reviewed seed installation) and D02 (saved location/area templates) are prerequisite-ready on main. C01 backups and F01 rules are also ready; F03 still needs F02. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites. No downstream task is claimed.
+- **Next:** D01 (typed editors and reviewed seed installation) and D02 (saved location/area templates) are prerequisite-ready on main. C01 backups and F02 effects are also ready; F03 still needs F02. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites. No downstream task is claimed.
 
 ### Current ready work after S03 acceptance
 
@@ -96,7 +96,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B08 / C01 / F01 | B08 Complete; C01 backups and F01 rules ready | Consume [B08](docs/contracts/B08.md) and [B06](docs/contracts/B06.md); F03 still needs F02 |
+| B08 / C01 | B08 Complete; C01 backups ready | Consume [B08](docs/contracts/B08.md) and [B06](docs/contracts/B06.md); F03 still needs F02 |
 | F02 | Effects and turn triggers | Consume [F01](docs/contracts/F01.md); preserve explicit clocks, transitions and grouped consequences |
 | S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 can now consume it with published C07 |
 | C07 / D01 / D02 | C07 Complete; D01/D02 ready | [C07 contract](docs/contracts/C07.md) defines durable installation, merge and editor integration boundaries. No downstream task is claimed. |
@@ -497,6 +497,6 @@ TypeScript and all **168 integration/geometry tests in sixteen files** are verif
 
 ### F01 main integration — December 28, 2026
 
-The user authorized merging F01 into main and pushing GitHub while preserving C07 and existing deletions. Source `e100f0b` is merged with E02 main `981e775`; the concurrently published C07 commit `375630a` is retained as a merge parent. All code merges cleanly; shared status documents retain both tasks' acceptance evidence. F01 is Complete and integrated; prior local-only/pending statements are historical. F02 is prerequisite-ready. B08 integration remains separately owned.
+The user authorized merging F01 into main and pushing GitHub while preserving C07 and existing deletions. Source `e100f0b` is merged with E02 main `981e775`, published C07 `375630a` and concurrently published B08 main `26caf87`. All code merges cleanly; shared status documents retain each task's acceptance evidence. F01 is Complete and integrated; earlier local-only/pending statements are historical. F02 is prerequisite-ready. Existing C07 source and B08 world-schema-6 recovery are retained.
 
-TypeScript and all **179 tests in seventeen files** pass on the E02/F01 merge with a 30-second CLI allowance and normal Windows junction access. The combined C07/F01 verification copy passes TypeScript and **59 rules/library/tile/workspace tests**, including all 21 F01 and 19 C07 cases. No production defaults, dependencies, content or database schemas change. C07's source/history and all eighteen original main-checkout deletions remain preserved; deleted paths remain unstaged local deletions and are excluded from publication. No deployment or downstream task is included.
+TypeScript and all **179 E02/F01 tests in seventeen files** pass with normal Windows access and a 30-second CLI allowance. The exact C07/E02/F01 merge passes TypeScript and **59 rules/library/tile/workspace cases**, including all 21 F01 and 19 C07 cases. The exact final B08/C07/E02/F01 tree passes TypeScript and all **108 rules/library/tiles/workspace/recovery/commands/sessions/history cases in eight files**, including all 21 F01, 19 C07 and 15 B08 cases, with a 60-second runner-only allowance. C07/B08 code remains identical to published main. No production defaults, dependencies or content change; F01 adds no migration and retains B08's schema 6. All eighteen original main-checkout deletions remain unstaged local deletions, excluded from publication. No deployment or downstream task is included.

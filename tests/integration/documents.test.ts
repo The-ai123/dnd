@@ -190,9 +190,9 @@ it('upgrades schema four without losing history and makes retained checkpoint ro
   const folder = world.folder; const id = world.worldInstanceId;
   world.close();
   const db = new Database(join(folder, 'world.sqlite'));
-  db.exec('DROP TRIGGER immutable_checkpoints_update; DROP TRIGGER immutable_checkpoints_delete; DROP TABLE world_checkpoints; PRAGMA user_version = 4;'); db.close();
+  db.exec('DROP TRIGGER immutable_recovery_update; DROP TRIGGER immutable_recovery_delete; DROP TABLE recovery_events; DROP TRIGGER immutable_checkpoints_update; DROP TRIGGER immutable_checkpoints_delete; DROP TABLE world_checkpoints; PRAGMA user_version = 4;'); db.close();
   world = WorldRepository.open(folder, id);
-  expect(world.schemaVersion).toBe(5); expect(world.historicalState(1)).toEqual(before);
+  expect(world.schemaVersion).toBe(6); expect(world.historicalState(1)).toEqual(before);
   world.checkpoint(); world.close();
   const inspection = new Database(join(folder, 'world.sqlite'));
   try {
