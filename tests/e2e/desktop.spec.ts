@@ -102,7 +102,7 @@ test('packaged offline windows, native probes and public authority boundary', as
       } });
       try {
         await unregistered.loadURL('data:text/html,<title>Unregistered sender test</title>');
-        return await unregistered.webContents.executeJavaScript(`Promise.all([window.storyteller.request({ protocolVersion: 1, requestId: '11111111-1111-4111-8111-111111111111', actorWindowRole: 'storyteller', operation: 'host.snapshot' }).then(response => !response.ok && response.error.code === 'UNAUTHORIZED'), window.storyteller.workspace({ operation: 'load' }).then(() => false, () => true)]).then(results => results.every(Boolean))`) as boolean;
+        return await unregistered.webContents.executeJavaScript(`Promise.all([window.storyteller.request({ protocolVersion: 1, requestId: '11111111-1111-4111-8111-111111111111', actorWindowRole: 'storyteller', operation: 'host.snapshot' }).then(response => !response.ok && response.error.code === 'UNAUTHORIZED'), window.storyteller.workspace({ operation: 'load' }).then(() => false, () => true), window.storyteller.library({ operation: 'list' }).then(() => false, () => true)]).then(results => results.every(Boolean))`) as boolean;
       } finally { unregistered.destroy(); }
     });
     expect(unregisteredRejected).toBe(true);
