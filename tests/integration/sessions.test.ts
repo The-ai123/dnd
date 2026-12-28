@@ -220,7 +220,7 @@ it('keeps location facts canonical while allowing multiple templates for the sam
 it('reconstructs B05 reservation and clock state through B07 checkpoints without changing live ownership', async () => {
   await start(); expect((await include(sessionA, npc)).ok).toBe(true);
   const active = world.checkpoint();
-  expect(world.schemaVersion).toBe(5);
+  expect(world.schemaVersion).toBe(6);
   expect((await authority.execute(command({ operation: 'campaign.advance-clock', sessionId: sessionA, payload: { seconds: 11 } }))).ok).toBe(true);
   finish(sessionA);
   const historical = world.historicalState(active.revision);

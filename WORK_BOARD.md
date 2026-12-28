@@ -46,7 +46,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B05 | Canonical identities, sessions, clocks, reservations | Complete | Codex — B05 session chat (`codex/b05-sessions`) | B04 | Build |
 | B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`d6678f1`, integrated) | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | Complete | Codex - B07 chat (`codex/b07-document-revisions`) | B04, A05 | Build |
-| B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
+| B08 | In-flight job/action and filesystem-intent recovery | Complete | Codex — B08 recovery chat (`codex/b08-recovery`) | B06, B07 | Build |
 | S02 | Open5e adapter, corrections and normalized content schemas | Complete | Codex — S02 chat | S01, A02A, A05, B01, B07 | Build |
 | S03 | Reproducible offline bundle, attribution and data regression | Complete | Codex — S03 completion | S02 | Build |
 | C01 | Consistent snapshot/asset-manifest backups | To Do | — | B03, B04, B08 | Build |
@@ -435,3 +435,15 @@ All earlier S03 To Do/pending/review-only handoffs above are historical and supe
 The user requested “update git and TODO and list what is next”. Publish the completed S02/S03 implementation, reviewed production seed, source/correction evidence, regression fixtures and current status documents on main. Preserve all eighteen original tracked deletions and `.worktrees/`; exclude Python caches and temporary verification output. The earlier no-publication statements describe the implementation scope before this new authorization.
 
 Recommended next: **C07**, global library/campaign-copy/update workflows (B03/B07/C05 complete), then **D01**, editors and bundled-data integration, and **D02**, saved location/area templates. Independent ready work is **B08**, recovery of in-flight work, and **F01**, initiative/actions/resources. **E02** already has a separate completed branch; integrate and verify it before changing its main-board status. No downstream implementation is claimed by this publication.
+
+### B08 completed implementation — December 28, 2026
+
+Codex — B08 recovery chat owns branch codex/b08-recovery in .cache/b08. Prerequisites B06/B07 are integrated. Write scope: packages/persistence/src/recovery.ts, commands.ts, repositories.ts and index.ts; packages/engine/src/commands.ts; tests/integration/recovery.test.ts and schema-version migration fixtures; docs/contracts/B08.md; WORK_BOARD.md, IMPLEMENTATION_PLAN.md and IMPLEMENTATION_STATUS.md. Existing main deletions and other worktrees remain untouched. Recovery APIs run on the authority queue and retain acknowledged phases and saved outcomes; downstream import/backup/rules UI is not claimed.
+
+
+
+B08 is Complete on this isolated branch after implementation review. World/catalog schemas are 6/1. Append-only recovery events retain versioned operation phases and choices; exact prepared commands reconcile against fingerprint-checked durable outcomes, retaining acknowledged action groups and cursor behavior. Trusted maintenance runs on the command queue without a transaction during storyteller input. Resumable original imports verify expected content and recover publication before metadata/acknowledgement; orphan cleanup accepts only recognized safe leaf files and preserves originals and unknown files. See [B08 consumer contract](docs/contracts/B08.md).
+
+Validation: TypeScript passes. All 15 B08 cases pass, including actual child-process exits before/after command COMMIT and original publication, restart choices, stale/durable conflicts, schema-5 upgrade, immutable recovery history, source disappearance and linked-directory/hard-link cleanup protection. The complete regression run passed 161 of 162 tests in sixteen files; its sole failure was the existing default seed load exceeding its 5-second test deadline. That case passed on targeted retry with a 60-second CLI timeout (10.055 seconds), without modifying production or test defaults; all 162 distinct cases are verified. No source/content/dependency changes or packaging claim is included.
+
+This completion applies to codex/b08-recovery, based on dadaa74. Main integration/publication is separate because main retains eighteen original deletions and other chats own concurrent C07/E02 work. C01 can consume B08 once this branch is integrated; F03 still requires F02. No downstream task is claimed.
