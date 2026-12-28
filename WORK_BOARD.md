@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 28, 2026. B06, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
+Updated: December 28, 2026. C07 is Complete and included in the authorized Git publication with combined regression and packaged acceptance. B06, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. Eighteen original local deletions remain preserved.
 
 ## 1. Status rules
 
@@ -46,7 +46,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B05 | Canonical identities, sessions, clocks, reservations | Complete | Codex — B05 session chat (`codex/b05-sessions`) | B04 | Build |
 | B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`d6678f1`, integrated) | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | Complete | Codex - B07 chat (`codex/b07-document-revisions`) | B04, A05 | Build |
-| B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
+| B08 | In-flight job/action and filesystem-intent recovery | To Do | Codex — B08 branch `0055280`, integration pending | B06, B07 | Build |
 | S02 | Open5e adapter, corrections and normalized content schemas | Complete | Codex — S02 chat | S01, A02A, A05, B01, B07 | Build |
 | S03 | Reproducible offline bundle, attribution and data regression | Complete | Codex — S03 completion | S02 | Build |
 | C01 | Consistent snapshot/asset-manifest backups | To Do | — | B03, B04, B08 | Build |
@@ -55,7 +55,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | C04 | World Trash/restore/confirmed empty/cross-volume recovery | To Do | — | C03 | Build |
 | C05 | Chooser/Home/world-campaign switch/tab shell | Complete | Codex — C05 chat (`codex/c05-workspace`) | B05, B07, A05 | Build |
 | C06 | World Manager/session controls/Settings/Data views | To Do | — | C02, C04, C05 | Build |
-| C07 | Global library/campaign-copy/update workflows | To Do | — | B03, B07, C05 | Build |
+| C07 | Global library/campaign-copy/update workflows | Complete | Codex — C07 implementation chat | B03, B07, C05 | Build |
 | D01 | Content/entity/preset/variant editors and bundled data integration | To Do | — | C07, S03, A05 | Build |
 | D02 | Saved location/area templates and instances | To Do | — | B05, B07, C07, A05 | Build |
 | D03 | Isolated autosaved setup draft/player-camera preview | To Do | — | D02, B07 | Build |
@@ -84,11 +84,11 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** no live S03 owner remains; S03 acceptance is complete. E02 integration and acceptance are complete.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, E01 and E02.
-- **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. S02/S03 content is included in the authorized content publication; existing deletions remain excluded.
+- **Active:** no task remains active in this chat. C07 acceptance/publication, E02 integration and S03 acceptance are complete.
+- **Complete on main:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, C07, E01 and E02. C07 publication is included in this update.
+- **Latest integration:** C07 publication retains integrated E02 main `981e775`, S02/S03, B06, C05 and E01. Existing deletions remain excluded.
 - **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites.
+- **Next:** D01 (typed editors and reviewed seed installation) and D02 (saved location/area templates) are prerequisite-ready on main. Integrate the completed B08 branch separately; F01 is also ready. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites. No downstream task is claimed.
 
 ### Current ready work after S03 acceptance
 
@@ -97,12 +97,16 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
 | B08 / F01 | Recovery intents / initiative and resources | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
-| S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 still requires C07 |
-| C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
+| S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 can now consume it with published C07 |
+| C07 / D01 / D02 | C07 Complete; D01/D02 ready | [C07 contract](docs/contracts/C07.md) defines durable installation, merge and editor integration boundaries. No downstream task is claimed. |
 | E01 | Complete and integrated into main | Public/private projections and epochs verified; E04/E07/E08 retain other prerequisites |
 | E02 | Complete and integrated from `codex/e02-image-tiles` (`2aac527`) | TypeScript, 158 tests and packaged native/tile/privacy/workspace smoke pass; E03 still needs D02 |
 
 Keep shared persistence, contracts, migrations, native dependencies and root status files under one integrator when scopes overlap. No downstream task is claimed by this integration.
+
+### C07 claim — December 28, 2026
+
+Codex — this chat owns C07. Prerequisites B03/B07/C05 are Complete. Write scope: new `packages/contracts/src/library.ts`, `packages/engine/src/library.ts`, `packages/persistence/src/library.ts`, `apps/desktop/main/library.ts`, `apps/desktop/storyteller/library.tsx`; integration in desktop engine/main/preload/storyteller files; `tests/integration/library.test.ts`, `tests/e2e/library.spec.ts`, the existing `tests/e2e/desktop.spec.ts` sender regression, `docs/contracts/C07.md`, and task status documents. Preserve eighteen pre-existing tracked deletions and unrelated untracked files. Verify against an isolated complete source tree. No commit, push, downstream editor implementation or archive implementation is included.
 
 ### B03 completed claim — November 9, 2026
 
@@ -437,6 +441,9 @@ The user requested “update git and TODO and list what is next”. Publish the 
 Recommended next: **C07**, global library/campaign-copy/update workflows (B03/B07/C05 complete), then **D01**, editors and bundled-data integration, and **D02**, saved location/area templates. Independent ready work is **B08**, recovery of in-flight work, and **F01**, initiative/actions/resources. **E02** already has a separate completed branch; integrate and verify it before changing its main-board status. No downstream implementation is claimed by this publication.
 
 
+### E02 integration coordination — December 28, 2026
+
+User requested “integrate E02”. Codex — E02 integration owns `.cache/e02-integration` on `codex/e02-main-integration`, based on published main `dadaa74`. Merge `codex/e02-image-tiles` (`2aac527`) and validate combined TypeScript, all 158 tests, Windows packaging and packaged smoke. Main C07 changes and its Active claim appeared during validation; they must remain unpublished and intact. Shared `apps/desktop/main/index.ts` and task-status edits will be reconciled with those live changes at integration. Preserve all eighteen original tracked deletions. No C07 implementation is claimed by E02.
 ## E02 integration claim (completed below)
 
 User requested integration of completed `codex/e02-image-tiles` (`2aac527`, implementation `8981a63`) into current main, retaining S02/S03 and B06/C05/E01. Codex owns this isolated integration checkout, E02 conflict resolution and combined verification/status updates. Preserve all eighteen original main-checkout deletions and existing worktrees. E02 remains pending main acceptance until combined TypeScript, source tests, Windows packaging and packaged smoke checks pass.
@@ -449,3 +456,26 @@ E02 is **Complete and integrated** from `codex/e02-image-tiles` (`2aac527`, impl
 Combined validation passes TypeScript, **all 158 tests in sixteen files**, Windows packaging and the packaged two-window/native/tile/privacy/workspace smoke test (10.8 seconds; runner 12.7 seconds). The expected unauthorized-workspace-sender message is a negative test. The final package uses a plain temporary directory so sharp/libvips native libraries are unpacked; the initial hidden-temp build was replaced. No dependency, database-schema or production timeout changes are needed. G03 retains physical mixed-monitor/4K performance certification.
 
 Main's eighteen original tracked deletions remain deleted. Concurrent C07 implementation and its Active claim remain unpublished and preserved, including shared host/board edits. C07 is separately owned; D01/D02 remain gated on C07, and E03 remains gated on D02. B08 and F01 remain prerequisite-ready. See [E02 contract](docs/contracts/E02.md).
+
+### B08 completed branch handoff — December 28, 2026
+
+B08 implementation is complete and reviewed on clean branch `codex/b08-recovery` at `0055280`, based on `dadaa74`, in `C:/stuff/dnd/.cache/b08`. Main's row remains To Do for integration; B08-dependent tasks are not unlocked on main yet. This handoff records no active implementation owner and does not claim downstream work.
+
+World schema 6 adds append-only recovery phases/choices, fingerprint-checked pending-command reconciliation, journal-backed open-action discovery, resumable hash-verified original imports and explicit safe orphan-leaf cleanup. Catalog schema remains 1. Trusted synchronous maintenance shares command ordering. See [.cache/b08/docs/contracts/B08.md](.cache/b08/docs/contracts/B08.md) for the consumer contract and exact scope.
+
+TypeScript passes. All 15 recovery cases pass, including four child-process exits at command/publication boundaries and Windows junction/hard-link protection. Full regression passed 161/162; the existing default seed load exceeded its 5-second test deadline, then passed the targeted retry with a 60-second CLI timeout (10.055 seconds). All 162 distinct cases are verified; no test/production defaults or dependencies changed. Branch diff checks pass and its worktree is clean. Main's eighteen original deletions and concurrent C07/E02 changes remain preserved. Integrate the world-schema migration with other persistence consumers before publication.
+
+### C07 final local acceptance — December 28, 2026
+
+C07 is **Complete locally**, validated with integrated E02 main `981e775`. The durable private Library provides six categories, immutable reusable versions, explicit campaign copies with transitive dependency/original previews, Update Available with nested three-way merge and individual Keep Local/Use Incoming conflicts, and previewed Publish Back. Source/campaign expectations and frozen retry commands prevent stale or duplicate writes. Built-in publication creates a custom identity; old versions/assets/provenance remain retained. Generated creatures, encounters, placements, clocks and historical states are untouched. World-owned snapshots/originals survive loss of the global library and independent full-world directory copying.
+
+TypeScript, the combined **177 tests in seventeen files**, final **19 C07 cases**, Windows packaging and **both packaged two-window/native/tile/privacy/workspace/library smoke tests** pass (23.2 seconds; 11.6/7.3 seconds individually). Tests include process-exit rollback, dependency cycles/version pinning, local/incoming conflicts, missing/unsupported/corrupt sources/assets, concurrent publication, retry replay and immutable baseline/provenance enforcement. Packaged reload testing caught and fixed an unsaved-work guard incorrectly covering read-only library loading; only pending Apply operations now block unloading. The final Library screenshot was inspected. Serial full regression uses a 30-second CLI allowance and normal junction access after the parallel sandbox run encountered existing timeouts/junction restrictions; no default timeout or dependency changes were made.
+
+See [C07 contract](docs/contracts/C07.md) and [implementation status](IMPLEMENTATION_STATUS.md). `.cache/c07/verification` reconstructs the current integrated base plus C07 while preserving all eighteen original tracked deletions and unrelated concurrent E02/B08 work. No commit, push, deployment, archive implementation or downstream task is included. D01/D02 are ready on this local working base; D01 owns typed authoring and reviewed S03 seed integration. Production libraries remain empty until that integration; fixtures are test-only. Earlier C07-next and D01/D02-gated notes are superseded by this local acceptance.
+
+
+### C07 Git publication and next tasks — December 28, 2026
+
+The user requested “update git and todo and tell me whats next”, authorizing publication of the completed C07 implementation and status documents to main/GitHub. Local main and origin/main both started at `981e775`. Publish only the sixteen C07 code/test/contract/status paths; preserve eighteen existing tracked deletions, `.worktrees/`, Python caches and all unrelated local work. Code/test content matches final acceptance, apart from EOF whitespace normalization. Existing acceptance remains TypeScript, 177 combined tests in seventeen files, nineteen final C07 cases, Windows packaging and two packaged smoke tests (23.2 seconds). No new implementation, dependency change or deployment is included. This publication supersedes the earlier local-only/no-publication C07 statements.
+
+Recommended next: **D01**, typed images/items/entities/presets/variants/spells/options editors with reviewed S03 seed integration. **D02**, saved location/area templates, is also ready and unlocks D03/E03. Independently, integrate completed **B08** branch `0055280` with the current base to unlock **C01** backups; **F01** initiative/actions/resources is ready. B08 remains To Do on main until its separate integration and migration checks pass. No downstream task is claimed.

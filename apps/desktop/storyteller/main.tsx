@@ -2,8 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { homeTools, tabKey, type WorkspaceView, type WorkspaceAction, type WorkspaceTab, type StorytellerBridge, type PrivateSnapshot } from '@dnd/contracts';
 import '../styles.css';
+import { Library } from './library';
+import type { LibraryBridge } from '../../../packages/contracts/src/library';
 import './workspace.css';
-declare global { interface Window { storyteller: StorytellerBridge } }
+declare global { interface Window { storyteller: StorytellerBridge & LibraryBridge } }
 function App() {
   const [view, setView] = useState<WorkspaceView>();
   const [snapshot, setSnapshot] = useState<PrivateSnapshot>();
@@ -65,7 +67,7 @@ function App() {
         <h2>Party</h2>{view.home.party.map(p => <p key={p.id}><button onClick={() => open({ type: 'record', reference: { kind: 'entity', recordId: p.id } })}>{p.name}</button> · HP {p.hp}/{p.maxHp}</p>)}{!view.home.party.length && <><p>No characters yet.</p><button onClick={() => open({ type: 'tool', tool: 'Party & Characters' })}>Add Character</button></>}
         <h2>Prepared areas</h2>{view.home.areas.map(a => <p key={a.id}><button onClick={() => open({ type: 'record', reference: { kind: 'area-template', recordId: a.id } })}>{a.name}</button> · {a.kind}</p>)}{!view.home.areas.length && <button onClick={() => open({ type: 'tool', tool: 'Areas' })}>Create Area</button>}
         <h2>Recent activity</h2>{view.home.activity.map((a,i) => <p key={i}>{a.name} · {a.change} · revision {a.revision}{a.timestamp ? ` · ${a.timestamp}` : ''}</p>)}
-      </section> : <section><h1>{current?.type === 'tool' ? current.tool : record?.name}</h1>{record && !record.available ? <><p>This record is unavailable. Its saved tab has been retained.</p><button onClick={() => open({ type: 'tool', tool: 'World & Locations' })}>Locate record</button><button onClick={() => close(record.key)}>Remove shortcut</button></> : record?.ownerSessionId ? <><p>Read only · reserved by session {record.ownerSessionId}</p><button onClick={() => open({ type: 'record', reference: { kind: 'session', recordId: record.ownerSessionId! } })}>Open Session</button></> : <p>This workspace is ready for its dedicated editor. Opening or closing it leaves game time and the player presentation unchanged.</p>}</section>}</div>
+      </section> : current?.type === 'tool' && current.tool === 'Library' ? <Library key={`${active.worldInstanceId}:${active.campaignId}`} /> : <section><h1>{current?.type === 'tool' ? current.tool : record?.name}</h1>{record && !record.available ? <><p>This record is unavailable. Its saved tab has been retained.</p><button onClick={() => open({ type: 'tool', tool: 'World & Locations' })}>Locate record</button><button onClick={() => close(record.key)}>Remove shortcut</button></> : record?.ownerSessionId ? <><p>Read only · reserved by session {record.ownerSessionId}</p><button onClick={() => open({ type: 'record', reference: { kind: 'session', recordId: record.ownerSessionId! } })}>Open Session</button></> : <p>This workspace is ready for its dedicated editor. Opening or closing it leaves game time and the player presentation unchanged.</p>}</section>}</div>
     </>}
     {!active && snapshot && <details className="diagnostics" open><summary>System checks</summary><p>{snapshot.diagnostics.backupVerified ? 'Backup verified' : 'Pending'}</p><p>Catalog schema {snapshot.diagnostics.catalogSchemaVersion} ready</p><p>{snapshot.diagnostics.imageTilesVerified ? 'Tile generation verified' : 'Pending'}</p></details>}
     <footer role="status">{busy ? 'Saving…' : error ? 'Not saved' : creating && (name || description || folder || imagePath) ? 'Editing · Not saved' : !view ? 'Loading…' : 'Saved'} · Offline · Navigation does not advance game time</footer>

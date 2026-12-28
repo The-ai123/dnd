@@ -1,4 +1,5 @@
 import { contextBridge, ipcRenderer } from 'electron';
+import { libraryActionSchema, libraryViewSchema, type LibraryBridge, type LibraryAction } from '../../../packages/contracts/src/library';
 import { workspaceActionSchema, workspaceViewSchema, channels, responseSchema, storytellerRequestSchema, type StorytellerBridge, type StorytellerRequest } from '@dnd/contracts';
 
 async function request(input: StorytellerRequest) {
@@ -8,8 +9,9 @@ async function request(input: StorytellerRequest) {
   return response;
 }
 
-const bridge: StorytellerBridge = Object.freeze({
+const bridge: StorytellerBridge & LibraryBridge = Object.freeze({
   request,
+  library: async (input: LibraryAction) => libraryViewSchema.parse(await ipcRenderer.invoke('storyteller:library', libraryActionSchema.parse(input))),
   workspace: async (input: import('@dnd/contracts').WorkspaceAction) => workspaceViewSchema.parse(await ipcRenderer.invoke('storyteller:workspace', workspaceActionSchema.parse(input))),
   chooseImage: async () => { const path: unknown = await ipcRenderer.invoke('storyteller:choose-image'); if (path !== null && typeof path !== 'string') throw new Error('Invalid image response'); return path; },
   chooseFolder: async () => { const folder: unknown = await ipcRenderer.invoke('storyteller:choose-folder'); if (folder !== null && typeof folder !== 'string') throw new Error('Invalid folder response'); return folder; },
