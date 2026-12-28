@@ -1,0 +1,2287 @@
+{
+  "api_v2.ability": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "short_desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.abilitydescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.alignment": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.alignmentdescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.armor": {
+    "ac_add_dexmod": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "ac_base": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ac_cap_dexmod": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "grants_stealth_disadvantage": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "strength_score_required": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.background": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.backgroundbenefit": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.characterclass": {
+    "caster_type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": false
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "hit_dice": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "primary_abilities": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "saving_throws": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "subclass_of": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.classfeature": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "feature_type": {
+      "types": [
+        "string"
+      ],
+      "required": false
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.classfeatureitem": {
+    "column_value": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "level": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.condition": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "icon": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.conditiondescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creature": {
+    "ability_score_charisma": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ability_score_constitution": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ability_score_dexterity": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ability_score_intelligence": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ability_score_strength": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "ability_score_wisdom": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "alignment": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "armor_class": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "armor_detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "blindsight_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "burrow": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "category": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "challenge_rating": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "climb": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "condition_immunities": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "condition_immunities_display": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "damage_immunities": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_immunities_display": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "damage_resistances": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_resistances_display": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "damage_vulnerabilities": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_vulnerabilities_display": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "darkvision_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "environments": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "experience_points_integer": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "fly": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "hit_dice": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "hit_points": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "hover": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "illustration": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "initiative_bonus": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "languages": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "languages_desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_immunity": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_resistance": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "normal_sight_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "passive_perception": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "proficiency_bonus": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "saving_throw_charisma": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "saving_throw_constitution": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "saving_throw_dexterity": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "saving_throw_intelligence": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "saving_throw_strength": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "saving_throw_wisdom": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "size": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "skill_bonus_acrobatics": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_animal_handling": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_arcana": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_athletics": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_deception": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_history": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_insight": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_intimidation": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_investigation": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_medicine": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_nature": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_perception": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_performance": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_persuasion": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_religion": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_sleight_of_hand": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_stealth": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "skill_bonus_survival": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "subcategory": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "swim": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "telepathy_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "tremorsense_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "truesight_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "unit": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "walk": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "weight": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creatureaction": {
+    "action_type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "legendary_action_cost": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": false
+    },
+    "limited_to_form": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "order_in_statblock": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "uses_param": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "uses_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creatureactionattack": {
+    "attack_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "damage_bonus": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "damage_die_count": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "damage_die_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "damage_type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "distance_unit": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "extra_damage_bonus": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "extra_damage_die_count": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "extra_damage_die_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "extra_damage_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "long_range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "range": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "reach": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "target_creature_only": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "to_hit_mod": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creaturetrait": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creaturetype": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.creaturetypedescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.crossreference": {
+    "anchor": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "reference_content_type": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "reference_object_key": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "source_content_type": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "source_object_key": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.damagetype": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.damagetypedescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.document": {
+    "author": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "display_name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "distance_unit": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "gamesystem": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "licenses": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "permalink": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "publication_date": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "publisher": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "string"
+      ],
+      "required": false
+    },
+    "weight_unit": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.feat": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "prerequisite": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.featbenefit": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.gamesystem": {
+    "content_prefix": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.item": {
+    "armor": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "armor_class": {
+      "types": [
+        "null",
+        "integer"
+      ],
+      "required": true
+    },
+    "armor_detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "category": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "cost": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "damage_immunities": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_resistances": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_vulnerabilities": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "hit_dice": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "hit_points": {
+      "types": [
+        "null",
+        "integer"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_immunity": {
+      "types": [
+        "null",
+        "boolean"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_resistance": {
+      "types": [
+        "null",
+        "boolean"
+      ],
+      "required": true
+    },
+    "size": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "weapon": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "weight": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.itemcategory": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.itemrarity": {
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "rank": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.language": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "is_exotic": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "is_secret": {
+      "types": [
+        "null",
+        "boolean"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "script_language": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.license": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.magicitem": {
+    "armor": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "armor_class": {
+      "types": [
+        "null",
+        "integer"
+      ],
+      "required": true
+    },
+    "armor_detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "attunement_detail": {
+      "types": [
+        "string"
+      ],
+      "required": false
+    },
+    "category": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "cost": {
+      "types": [
+        "null",
+        "number",
+        "string"
+      ],
+      "required": true
+    },
+    "damage_immunities": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_resistances": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "damage_vulnerabilities": {
+      "types": [
+        "null",
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "hit_dice": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "hit_points": {
+      "types": [
+        "null",
+        "integer"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_immunity": {
+      "types": [
+        "null",
+        "boolean"
+      ],
+      "required": true
+    },
+    "nonmagical_attack_resistance": {
+      "types": [
+        "null",
+        "boolean"
+      ],
+      "required": true
+    },
+    "rarity": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "requires_attunement": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "size": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "weapon": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "weight": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.publisher": {
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.rule": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "index": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "initialHeaderLevel": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "ruleset": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.ruleset": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.service": {
+    "cost": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.size": {
+    "distance_unit": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "rank": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "space_diameter": {
+      "types": [
+        "number"
+      ],
+      "required": true
+    },
+    "suggested_hit_dice": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.skill": {
+    "ability": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.skilldescription": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "describes": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.species": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "subspecies_of": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.speciestrait": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "order": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.spell": {
+    "attack_roll": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "casting_time": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "classes": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "concentration": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "damage_roll": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "damage_types": {
+      "types": [
+        "array"
+      ],
+      "required": true,
+      "items": [
+        "string"
+      ]
+    },
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "duration": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "higher_level": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "level": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "material": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "material_consumed": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "material_cost": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "material_specified": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "range": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "range_text": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "range_unit": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "reaction_condition": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "ritual": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "saving_throw_ability": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "school": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "shape_size": {
+      "types": [
+        "integer",
+        "null",
+        "number"
+      ],
+      "required": true
+    },
+    "shape_size_unit": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "shape_type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "somatic": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "target_count": {
+      "types": [
+        "null",
+        "integer"
+      ],
+      "required": true
+    },
+    "target_type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "verbal": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.spellcastingoption": {
+    "concentration": {
+      "types": [
+        "boolean",
+        "null"
+      ],
+      "required": true
+    },
+    "damage_roll": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "desc": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "duration": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "parent": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "range": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "shape_size": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "target_count": {
+      "types": [
+        "integer",
+        "null"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.spellschool": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.weapon": {
+    "damage_dice": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "damage_type": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "distance_unit": {
+      "types": [
+        "null"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "is_improvised": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "is_simple": {
+      "types": [
+        "boolean"
+      ],
+      "required": true
+    },
+    "long_range": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "range": {
+      "types": [
+        "integer"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.weaponproperty": {
+    "desc": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "name": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "type": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    }
+  },
+  "api_v2.weaponpropertyassignment": {
+    "detail": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "required": true
+    },
+    "document": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "property": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    },
+    "weapon": {
+      "types": [
+        "string"
+      ],
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,2668 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "e69ac13b49dae6a9d84abf38fc674fe1db5b392b",
+  "pdfSha256": "8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87",
+  "correctionFileSha256": "47713952c16a4dfe579934b4f03a9f036bc8dac22dc45d43e4f0538cacf894c0",
+  "scope": "Complete 4 background, 9 species and 17 feat definitions and all mapped child descriptions/names, including physically reconstructed lineage/ancestry tables; all feat type/prerequisite fields. Full parent definitions preserve unprojected creature-type and header prose. Does not certify character-creation or class rules.",
+  "checkCount": 269,
+  "checks": [
+    {
+      "entry": "srd-2024_acolyte",
+      "model": "api_v2.background",
+      "field": "$description",
+      "observed": "Ability Scores:\nIntelligence, Wisdom, Charisma\nFeat:\nMagic Initiate (Cleric) (see “Feats”)\nSkill Proficiencies:\nInsight and Religion\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Calligrapher’s Supplies,\nBook (prayers), Holy Symbol, Parchment (10 sheets),\nRobe, 8 GP; or (B) 50 GP",
+      "expected": "Ability Scores:\nIntelligence, Wisdom, Charisma\nFeat:\nMagic Initiate (Cleric) (see “Feats”)\nSkill Proficiencies:\nInsight and Religion\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Calligrapher’s Supplies,\nBook (prayers), Holy Symbol, Parchment (10 sheets),\nRobe, 8 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Ability Scores",
+      "expected": "Ability Scores",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Intelligence, Wisdom, Charisma",
+      "expected": "Intelligence, Wisdom, Charisma",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Skill Proficiencies",
+      "expected": "Skill Proficiencies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Insight and Religion",
+      "expected": "Insight and Religion",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Tool Proficiency",
+      "expected": "Tool Proficiency",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Calligrapher's Supplies",
+      "expected": "Calligrapher’s Supplies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Equipment",
+      "expected": "Equipment",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "*Choose A or B:* (A) Calligrapher's Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+      "expected": "Choose A or B:\n(A) Calligrapher’s Supplies,\nBook (prayers), Holy Symbol, Parchment (10 sheets),\nRobe, 8 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Feat",
+      "expected": "Feat",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acolyte_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Magic Initiate (Cleric) (see “Feats”)",
+      "expected": "Magic Initiate (Cleric) (see “Feats”)",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal",
+      "model": "api_v2.background",
+      "field": "$description",
+      "observed": "Ability Scores:\nDexterity, Constitution, Intelligence\nFeat:\nAlert (see “Feats”)\nSkill Proficiencies:\nSleight of Hand and Stealth\nTool Proficiency:\nThieves’ Tools\nEquipment:\nChoose A or B:\n(A) 2 Daggers, Thieves’\nTools, Crowbar, 2 Pouches, Traveler’s Clothes,\n16 GP; or (B) 50 GP",
+      "expected": "Ability Scores:\nDexterity, Constitution, Intelligence\nFeat:\nAlert (see “Feats”)\nSkill Proficiencies:\nSleight of Hand and Stealth\nTool Proficiency:\nThieves’ Tools\nEquipment:\nChoose A or B:\n(A) 2 Daggers, Thieves’\nTools, Crowbar, 2 Pouches, Traveler’s Clothes,\n16 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Ability Scores",
+      "expected": "Ability Scores",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Dexterity, Constitution, Intelligence",
+      "expected": "Dexterity, Constitution, Intelligence",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Skill Proficiencies",
+      "expected": "Skill Proficiencies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Sleight of Hand and Stealth",
+      "expected": "Sleight of Hand and Stealth",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Tool Proficiency",
+      "expected": "Tool Proficiency",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Thieves' Tools",
+      "expected": "Thieves’ Tools",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Equipment",
+      "expected": "Equipment",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "*Choose A or B:* (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP",
+      "expected": "Choose A or B:\n(A) 2 Daggers, Thieves’\nTools, Crowbar, 2 Pouches, Traveler’s Clothes,\n16 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Feat",
+      "expected": "Feat",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_criminal_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Alert (see “Feats”)",
+      "expected": "Alert (see “Feats”)",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage",
+      "model": "api_v2.background",
+      "field": "$description",
+      "observed": "Ability Scores:\nConstitution, Intelligence, Wisdom\nFeat:\nMagic Initiate (Wizard) (see “Feats”)\nSkill Proficiencies:\nArcana and History\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8\nsheets), Robe, 8 GP; or (B) 50 GP",
+      "expected": "Ability Scores:\nConstitution, Intelligence, Wisdom\nFeat:\nMagic Initiate (Wizard) (see “Feats”)\nSkill Proficiencies:\nArcana and History\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8\nsheets), Robe, 8 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Ability Scores",
+      "expected": "Ability Scores",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Constitution, Intelligence, Wisdom",
+      "expected": "Constitution, Intelligence, Wisdom",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Skill Proficiencies",
+      "expected": "Skill Proficiencies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Arcana and History",
+      "expected": "Arcana and History",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Tool Proficiency",
+      "expected": "Tool Proficiency",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Calligrapher's Supplies",
+      "expected": "Calligrapher’s Supplies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Equipment",
+      "expected": "Equipment",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "*Choose A or B:* (A) Quarterstaff, Calligrapher's Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP",
+      "expected": "Choose A or B:\n(A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8\nsheets), Robe, 8 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Feat",
+      "expected": "Feat",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sage_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Magic Initiate (Wizard) (see “Feats”)",
+      "expected": "Magic Initiate (Wizard) (see “Feats”)",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier",
+      "model": "api_v2.background",
+      "field": "$description",
+      "observed": "Ability Scores:\nStrength, Dexterity, Constitution\nFeat:\nSavage Attacker (see “Feats”)\nSkill Proficiencies:\nAthletics and Intimidation\nTool Proficiency:\nChoose one kind of\nGaming Set\n(see\n“Equipment”)\nEquipment:\nChoose A or B:\n(A) Spear, Shortbow, 20\nArrows, Gaming Set (same as above), Healer’s Kit,\nQuiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+      "expected": "Ability Scores:\nStrength, Dexterity, Constitution\nFeat:\nSavage Attacker (see “Feats”)\nSkill Proficiencies:\nAthletics and Intimidation\nTool Proficiency:\nChoose one kind of\nGaming Set\n(see\n“Equipment”)\nEquipment:\nChoose A or B:\n(A) Spear, Shortbow, 20\nArrows, Gaming Set (same as above), Healer’s Kit,\nQuiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Ability Scores",
+      "expected": "Ability Scores",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_ability-scores",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Strength, Dexterity, Constitution",
+      "expected": "Strength, Dexterity, Constitution",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Skill Proficiencies",
+      "expected": "Skill Proficiencies",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_skill-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Athletics and Intimidation",
+      "expected": "Athletics and Intimidation",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Tool Proficiency",
+      "expected": "Tool Proficiency",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_tool-proficiencies",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Choose one kind of\nGaming Set\n(see\n“Equipment”)",
+      "expected": "Choose one kind of\nGaming Set\n(see\n“Equipment”)",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Equipment",
+      "expected": "Equipment",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_equipment",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "*Choose A or B:* (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler's Clothes, 14 GP; or (B) 50 GP",
+      "expected": "Choose A or B:\n(A) Spear, Shortbow, 20\nArrows, Gaming Set (same as above), Healer’s Kit,\nQuiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "name",
+      "observed": "Feat",
+      "expected": "Feat",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_soldier_feat",
+      "model": "api_v2.backgroundbenefit",
+      "field": "desc",
+      "observed": "Savage Attacker (see “Feats”)",
+      "expected": "Savage Attacker (see “Feats”)",
+      "page": 83,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–7 feet tall)\nSpeed:\n30 feet\nAs a Dragonborn, you have these special traits.\nDraconic Ancestry.\nYour lineage stems from a\ndragon progenitor. Choose the kind of dragon from\nthe Draconic Ancestors table. Your choice affects\nyour Breath Weapon and Damage Resistance traits\nas well as your appearance.\nDraconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |\nBreath Weapon.\nWhen you take the Attack action\non your turn, you can replace one of your attacks\nwith an exhalation of magical energy in either a\n15-foot Cone or a 30-foot Line that is 5 feet wide\n(choose the shape each time). Each creature in that\narea must make a Dexterity saving throw (DC 8 plus\nyour Constitution modifier and Proficiency Bonus).\nOn a failed save, a creature takes 1d10 damage of\nthe type determined by your Draconic Ancestry\ntrait. On a successful save, a creature takes half as\nmuch damage. This damage increases by 1d10 when\nyou reach character levels 5 (2d10), 11 (3d10), and\n17 (4d10).\nYou can use this Breath Weapon a number of\ntimes equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.\nDamage Resistance.\nYou have Resistance to the\ndamage type determined by your Draconic Ancestry trait.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nDraconic Flight.\nWhen you reach character level\n5, you can channel draconic magic to give yourself\ntemporary flight. As a Bonus Action, you sprout\nspectral wings on your back that last for 10 minutes\nor until you retract the wings (no action required)\nor have the Incapacitated condition. During that\ntime, you have a Fly Speed equal to your Speed. Your\nwings appear to be made of the same energy as your\nBreath Weapon. Once you use this trait, you can’t\nuse it again until you finish a Long Rest.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–7 feet tall)\nSpeed:\n30 feet\nAs a Dragonborn, you have these special traits.\nDraconic Ancestry.\nYour lineage stems from a\ndragon progenitor. Choose the kind of dragon from\nthe Draconic Ancestors table. Your choice affects\nyour Breath Weapon and Damage Resistance traits\nas well as your appearance.\nDraconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |\nBreath Weapon.\nWhen you take the Attack action\non your turn, you can replace one of your attacks\nwith an exhalation of magical energy in either a\n15-foot Cone or a 30-foot Line that is 5 feet wide\n(choose the shape each time). Each creature in that\narea must make a Dexterity saving throw (DC 8 plus\nyour Constitution modifier and Proficiency Bonus).\nOn a failed save, a creature takes 1d10 damage of\nthe type determined by your Draconic Ancestry\ntrait. On a successful save, a creature takes half as\nmuch damage. This damage increases by 1d10 when\nyou reach character levels 5 (2d10), 11 (3d10), and\n17 (4d10).\nYou can use this Breath Weapon a number of\ntimes equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.\nDamage Resistance.\nYou have Resistance to the\ndamage type determined by your Draconic Ancestry trait.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nDraconic Flight.\nWhen you reach character level\n5, you can channel draconic magic to give yourself\ntemporary flight. As a Bonus Action, you sprout\nspectral wings on your back that last for 10 minutes\nor until you retract the wings (no action required)\nor have the Incapacitated condition. During that\ntime, you have a Fly Speed equal to your Speed. Your\nwings appear to be made of the same energy as your\nBreath Weapon. Once you use this trait, you can’t\nuse it again until you finish a Long Rest.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 5–7 feet tall)",
+      "expected": "Medium (about 5–7 feet tall)",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_draconic-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Draconic Ancestry",
+      "expected": "Draconic Ancestry",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_draconic-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Your lineage stems from a\ndragon progenitor. Choose the kind of dragon from\nthe Draconic Ancestors table. Your choice affects\nyour Breath Weapon and Damage Resistance traits\nas well as your appearance.\nDraconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |",
+      "expected": "Your lineage stems from a\ndragon progenitor. Choose the kind of dragon from\nthe Draconic Ancestors table. Your choice affects\nyour Breath Weapon and Damage Resistance traits\nas well as your appearance.\nDraconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_breath-weapon",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Breath Weapon",
+      "expected": "Breath Weapon",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_breath-weapon",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\n\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.",
+      "expected": "When you take the Attack action\non your turn, you can replace one of your attacks\nwith an exhalation of magical energy in either a\n15-foot Cone or a 30-foot Line that is 5 feet wide\n(choose the shape each time). Each creature in that\narea must make a Dexterity saving throw (DC 8 plus\nyour Constitution modifier and Proficiency Bonus).\nOn a failed save, a creature takes 1d10 damage of\nthe type determined by your Draconic Ancestry\ntrait. On a successful save, a creature takes half as\nmuch damage. This damage increases by 1d10 when\nyou reach character levels 5 (2d10), 11 (3d10), and\n17 (4d10).\nYou can use this Breath Weapon a number of\ntimes equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_damage-resistance",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Damage Resistance",
+      "expected": "Damage Resistance",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_damage-resistance",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Resistance to the damage type determined by your Draconic Ancestry trait.",
+      "expected": "You have Resistance to the\ndamage type determined by your Draconic Ancestry trait.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 60 feet",
+      "expected": "You have Darkvision with a range of\n60 feet.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_draconic-flight",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Draconic Flight",
+      "expected": "Draconic Flight",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dragonborn_draconic-flight",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can't use it again until you finish a Long Rest.",
+      "expected": "When you reach character level\n5, you can channel draconic magic to give yourself\ntemporary flight. As a Bonus Action, you sprout\nspectral wings on your back that last for 10 minutes\nor until you retract the wings (no action required)\nor have the Incapacitated condition. During that\ntime, you have a Fly Speed equal to your Speed. Your\nwings appear to be made of the same energy as your\nBreath Weapon. Once you use this trait, you can’t\nuse it again until you finish a Long Rest.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–5 feet tall)\nSpeed:\n30 feet\nAs a Dwarf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nDwarven Resilience.\nYou have Resistance to\nPoison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned\ncondition.\nDwarven Toughness.\nYour Hit Point maximum\nincreases by 1, and it increases by 1 again whenever\nyou gain a level.\nStonecunning.\nAs a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You\nmust be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\nYou can use this Bonus Action a number of times\nequal to your Proficiency Bonus, and you regain all\nexpended uses when you finish a Long Rest.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–5 feet tall)\nSpeed:\n30 feet\nAs a Dwarf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nDwarven Resilience.\nYou have Resistance to\nPoison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned\ncondition.\nDwarven Toughness.\nYour Hit Point maximum\nincreases by 1, and it increases by 1 again whenever\nyou gain a level.\nStonecunning.\nAs a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You\nmust be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\nYou can use this Bonus Action a number of times\nequal to your Proficiency Bonus, and you regain all\nexpended uses when you finish a Long Rest.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 4–5 feet tall) ",
+      "expected": "Medium (about 4–5 feet tall)",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 120 feet.",
+      "expected": "You have Darkvision with a range of\n120 feet.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_dwarven-resilience",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Dwarven Resilience",
+      "expected": "Dwarven Resilience",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_dwarven-resilience",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.",
+      "expected": "You have Resistance to\nPoison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned\ncondition.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_dwarven-toughness",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Dwarven Toughness",
+      "expected": "Dwarven Toughness",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_dwarven-toughness",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.",
+      "expected": "Your Hit Point maximum\nincreases by 1, and it increases by 1 again whenever\nyou gain a level.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_stonecunning",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Stonecunning",
+      "expected": "Stonecunning",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dwarf_stonecunning",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\n\nYou can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.",
+      "expected": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You\nmust be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\nYou can use this Bonus Action a number of times\nequal to your Proficiency Bonus, and you regain all\nexpended uses when you finish a Long Rest.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–6 feet tall)\nSpeed:\n30 feet\nAs an Elf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nElven Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose a lineage\nfrom the Elven Lineages table. You gain the level 1\nbenefit of that lineage.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the lineage).\nElven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |\nFey Ancestry.\nYou have Advantage on saving\nthrows you make to avoid or end the Charmed\ncondition.\nKeen Senses.\nYou have proficiency in the Insight,\nPerception, or Survival skill.\nTrance.\nYou don’t need to sleep, and magic can’t\nput you to sleep. You can finish a Long Rest in 4\nhours if you spend those hours in a trancelike meditation, during which you retain consciousness.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–6 feet tall)\nSpeed:\n30 feet\nAs an Elf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nElven Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose a lineage\nfrom the Elven Lineages table. You gain the level 1\nbenefit of that lineage.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the lineage).\nElven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |\nFey Ancestry.\nYou have Advantage on saving\nthrows you make to avoid or end the Charmed\ncondition.\nKeen Senses.\nYou have proficiency in the Insight,\nPerception, or Survival skill.\nTrance.\nYou don’t need to sleep, and magic can’t\nput you to sleep. You can finish a Long Rest in 4\nhours if you spend those hours in a trancelike meditation, during which you retain consciousness.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 5–6 feet tall)",
+      "expected": "Medium (about 5–6 feet tall)",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 60 feet.",
+      "expected": "You have Darkvision with a range of\n60 feet.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_elven-lineage",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Elven Lineage",
+      "expected": "Elven Lineage",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_elven-lineage",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You are part of a lineage that\ngrants you supernatural abilities. Choose a lineage\nfrom the Elven Lineages table. You gain the level 1\nbenefit of that lineage.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the lineage).\nElven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |",
+      "expected": "You are part of a lineage that\ngrants you supernatural abilities. Choose a lineage\nfrom the Elven Lineages table. You gain the level 1\nbenefit of that lineage.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the lineage).\nElven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_fey-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Fey Ancestry",
+      "expected": "Fey Ancestry",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_fey-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Advantage on saving throws you make to avoid or end the Charmed condition.",
+      "expected": "You have Advantage on saving\nthrows you make to avoid or end the Charmed\ncondition.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_keen-senses",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Keen Senses",
+      "expected": "Keen Senses",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_keen-senses",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have proficiency in the Insight, Perception, or Survival skill.",
+      "expected": "You have proficiency in the Insight,\nPerception, or Survival skill.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_trance",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Trance",
+      "expected": "Trance",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_elf_trance",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.",
+      "expected": "You don’t need to sleep, and magic can’t\nput you to sleep. You can finish a Long Rest in 4\nhours if you spend those hours in a trancelike meditation, during which you retain consciousness.",
+      "page": 84,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nSmall (about 3–4 feet tall)\nSpeed:\n30 feet\nAs a Gnome, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nGnomish Cunning.\nYou have Advantage on Intelligence, Wisdom, and Charisma saving throws.\nGnomish Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose one of the\nfollowing options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting\nability for the spells you cast with this trait (choose\nthe ability when you select the lineage):\nForest Gnome.\nYou know the\nMinor Illusion\ncantrip.\nYou also always have the\nSpeak with Animals\nspell\nprepared. You can cast it without a spell slot a\nnumber of times equal to your Proficiency Bonus,\nand you regain all expended uses when you finish\na Long Rest. You can also use any spell slots you\nhave to cast the spell.\nRock Gnome.\nYou know the\nMending\nand\nPrestidigitation\ncantrips. In addition, you can spend 10\nminutes casting\nPrestidigitation\nto create a Tiny\nclockwork device (AC 5, 1 HP), such as a toy, fire\nstarter, or music box. When you create the device,\nyou determine its function by choosing one effect\nfrom\nPrestidigitation; the device produces that\neffect whenever you or another creature takes a\nBonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of\nthose options for the device when you create it.\nFor example, if you choose the spell’s ignite-extinguish effect, you determine whether the device\nignites or extinguishes fire; the device doesn’t do\nboth. You can have three such devices in existence\nat a time, and each falls apart 8 hours after its\ncreation or when you dismantle it with a touch as\na Utilize action.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nSmall (about 3–4 feet tall)\nSpeed:\n30 feet\nAs a Gnome, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nGnomish Cunning.\nYou have Advantage on Intelligence, Wisdom, and Charisma saving throws.\nGnomish Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose one of the\nfollowing options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting\nability for the spells you cast with this trait (choose\nthe ability when you select the lineage):\nForest Gnome.\nYou know the\nMinor Illusion\ncantrip.\nYou also always have the\nSpeak with Animals\nspell\nprepared. You can cast it without a spell slot a\nnumber of times equal to your Proficiency Bonus,\nand you regain all expended uses when you finish\na Long Rest. You can also use any spell slots you\nhave to cast the spell.\nRock Gnome.\nYou know the\nMending\nand\nPrestidigitation\ncantrips. In addition, you can spend 10\nminutes casting\nPrestidigitation\nto create a Tiny\nclockwork device (AC 5, 1 HP), such as a toy, fire\nstarter, or music box. When you create the device,\nyou determine its function by choosing one effect\nfrom\nPrestidigitation; the device produces that\neffect whenever you or another creature takes a\nBonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of\nthose options for the device when you create it.\nFor example, if you choose the spell’s ignite-extinguish effect, you determine whether the device\nignites or extinguishes fire; the device doesn’t do\nboth. You can have three such devices in existence\nat a time, and each falls apart 8 hours after its\ncreation or when you dismantle it with a touch as\na Utilize action.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Small (about 3–4 feet tall)",
+      "expected": "Small (about 3–4 feet tall)",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 60 feet.",
+      "expected": "You have Darkvision with a range of\n60 feet.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_gnomish-cunning",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Gnomish Cunning",
+      "expected": "Gnomish Cunning",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_gnomish-cunning",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Advantage on Intelligence, Wisdom, and Charisma saving throws.",
+      "expected": "You have Advantage on Intelligence, Wisdom, and Charisma saving throws.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_gnomish-lineage",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Gnomish Lineage",
+      "expected": "Gnomish Lineage",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_gnome_gnomish-lineage",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You are part of a lineage that grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):\n\n**Forest Gnome.** You know the *Minor Illusion* cantrip. You also always have the *Speak with Animals* spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell.\n\n**Rock Gnome.** You know the *Mending* and *Prestidigitation* cantrips. In addition, you can spend 10 minutes casting *Prestidigitation* to create a Tiny clockwork device (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from *Prestidigitation*; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell's ignite-extinguish effect, you determine whether the device ignites or extinguishes fire; the device doesn't do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action.",
+      "expected": "You are part of a lineage that\ngrants you supernatural abilities. Choose one of the\nfollowing options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting\nability for the spells you cast with this trait (choose\nthe ability when you select the lineage):\nForest Gnome.\nYou know the\nMinor Illusion\ncantrip.\nYou also always have the\nSpeak with Animals\nspell\nprepared. You can cast it without a spell slot a\nnumber of times equal to your Proficiency Bonus,\nand you regain all expended uses when you finish\na Long Rest. You can also use any spell slots you\nhave to cast the spell.\nRock Gnome.\nYou know the\nMending\nand\nPrestidigitation\ncantrips. In addition, you can spend 10\nminutes casting\nPrestidigitation\nto create a Tiny\nclockwork device (AC 5, 1 HP), such as a toy, fire\nstarter, or music box. When you create the device,\nyou determine its function by choosing one effect\nfrom\nPrestidigitation; the device produces that\neffect whenever you or another creature takes a\nBonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of\nthose options for the device when you create it.\nFor example, if you choose the spell’s ignite-extinguish effect, you determine whether the device\nignites or extinguishes fire; the device doesn’t do\nboth. You can have three such devices in existence\nat a time, and each falls apart 8 hours after its\ncreation or when you dismantle it with a touch as\na Utilize action.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 7–8 feet tall)\nSpeed:\n35 feet\nAs a Goliath, you have these special traits.\nGiant Ancestry.\nYou are descended from Giants.\nChoose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen\nbenefit a number of times equal to your Proficiency\nBonus, and you regain all expended uses when you\nfinish a Long Rest:\nCloud’s Jaunt (Cloud Giant).\nAs a Bonus Action, you\nmagically teleport up to 30 feet to an unoccupied\nspace you can see.\nFire’s Burn (Fire Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you can\nalso deal 1d10 Fire damage to that target.\nFrost’s Chill (Frost Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you\ncan also deal 1d6 Cold damage to that target and\nreduce its Speed by 10 feet until the start of your\nnext turn.\nHill’s Tumble (Hill Giant).\nWhen you hit a Large\nor smaller creature with an attack roll and deal\ndamage to it, you can give that target the Prone\ncondition.\nStone’s Endurance (Stone Giant).\nWhen you take\ndamage, you can take a Reaction to roll 1d12. Add\nyour Constitution modifier to the number rolled\nand reduce the damage by that total.\nStorm’s Thunder (Storm Giant).\nWhen you take\ndamage from a creature within 60 feet of you, you\ncan take a Reaction to deal 1d8 Thunder damage\nto that creature.\nLarge Form.\nStarting at character level 5, you can\nchange your size to Large as a Bonus Action if you’re\nin a big enough space. This transformation lasts for\n10 minutes or until you end it (no action required).\nFor that duration, you have Advantage on Strength\nchecks, and your Speed increases by 10 feet. Once\nyou use this trait, you can’t use it again until you\nfinish a Long Rest.\nPowerful Build.\nYou have Advantage on any ability check you make to end the Grappled condition.\nYou also count as one size larger when determining\nyour carrying capacity.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 7–8 feet tall)\nSpeed:\n35 feet\nAs a Goliath, you have these special traits.\nGiant Ancestry.\nYou are descended from Giants.\nChoose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen\nbenefit a number of times equal to your Proficiency\nBonus, and you regain all expended uses when you\nfinish a Long Rest:\nCloud’s Jaunt (Cloud Giant).\nAs a Bonus Action, you\nmagically teleport up to 30 feet to an unoccupied\nspace you can see.\nFire’s Burn (Fire Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you can\nalso deal 1d10 Fire damage to that target.\nFrost’s Chill (Frost Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you\ncan also deal 1d6 Cold damage to that target and\nreduce its Speed by 10 feet until the start of your\nnext turn.\nHill’s Tumble (Hill Giant).\nWhen you hit a Large\nor smaller creature with an attack roll and deal\ndamage to it, you can give that target the Prone\ncondition.\nStone’s Endurance (Stone Giant).\nWhen you take\ndamage, you can take a Reaction to roll 1d12. Add\nyour Constitution modifier to the number rolled\nand reduce the damage by that total.\nStorm’s Thunder (Storm Giant).\nWhen you take\ndamage from a creature within 60 feet of you, you\ncan take a Reaction to deal 1d8 Thunder damage\nto that creature.\nLarge Form.\nStarting at character level 5, you can\nchange your size to Large as a Bonus Action if you’re\nin a big enough space. This transformation lasts for\n10 minutes or until you end it (no action required).\nFor that duration, you have Advantage on Strength\nchecks, and your Speed increases by 10 feet. Once\nyou use this trait, you can’t use it again until you\nfinish a Long Rest.\nPowerful Build.\nYou have Advantage on any ability check you make to end the Grappled condition.\nYou also count as one size larger when determining\nyour carrying capacity.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 7–8 feet tall)",
+      "expected": "Medium (about 7–8 feet tall)",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "35 feet",
+      "expected": "35 feet",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_giant-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Giant Ancestry",
+      "expected": "Giant Ancestry",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_giant-ancestry",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You are descended from Giants. Choose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:\n\n- **Cloud's Jaunt (Cloud Giant)**. As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see.\n- **Fire's Burn (Fire Giant)**. When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target.\n- **Frost's Chill (Frost Giant)**. When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn.\n- **Hill's Tumble (Hill Giant)**. When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition.\n- **Stone's Endurance (Stone Giant)**. When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.\n- **Storm's Thunder (Storm Giant)**. When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature.",
+      "expected": "You are descended from Giants.\nChoose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen\nbenefit a number of times equal to your Proficiency\nBonus, and you regain all expended uses when you\nfinish a Long Rest:\nCloud’s Jaunt (Cloud Giant).\nAs a Bonus Action, you\nmagically teleport up to 30 feet to an unoccupied\nspace you can see.\nFire’s Burn (Fire Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you can\nalso deal 1d10 Fire damage to that target.\nFrost’s Chill (Frost Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you\ncan also deal 1d6 Cold damage to that target and\nreduce its Speed by 10 feet until the start of your\nnext turn.\nHill’s Tumble (Hill Giant).\nWhen you hit a Large\nor smaller creature with an attack roll and deal\ndamage to it, you can give that target the Prone\ncondition.\nStone’s Endurance (Stone Giant).\nWhen you take\ndamage, you can take a Reaction to roll 1d12. Add\nyour Constitution modifier to the number rolled\nand reduce the damage by that total.\nStorm’s Thunder (Storm Giant).\nWhen you take\ndamage from a creature within 60 feet of you, you\ncan take a Reaction to deal 1d8 Thunder damage\nto that creature.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_large-form",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Large Form",
+      "expected": "Large Form",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_large-form",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Starting at character level 5, you can change your size to Large as a Bonus Action if you're in a big enough space. This transformation lasts for 10 minutes or until you end it (no action required). For that duration, you have Advantage on Strength checks, and your Speed increases by 10 feet. Once you use this trait, you can't use it again until you finish a Long Rest.",
+      "expected": "Starting at character level 5, you can\nchange your size to Large as a Bonus Action if you’re\nin a big enough space. This transformation lasts for\n10 minutes or until you end it (no action required).\nFor that duration, you have Advantage on Strength\nchecks, and your Speed increases by 10 feet. Once\nyou use this trait, you can’t use it again until you\nfinish a Long Rest.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_powerful-build",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Powerful Build",
+      "expected": "Powerful Build",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_goliath_powerful-build",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.",
+      "expected": "You have Advantage on any ability check you make to end the Grappled condition.\nYou also count as one size larger when determining\nyour carrying capacity.",
+      "page": 85,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nSmall (about 2–3 feet tall)\nSpeed:\n30 feet\nAs a Halfling, you have these special traits.\nBrave.\nYou have Advantage on saving throws you\nmake to avoid or end the Frightened condition.\nHalfling Nimbleness.\nYou can move through the\nspace of any creature that is a size larger than you,\nbut you can’t stop in the same space.\nLuck.\nWhen you roll a 1 on the d20 of a D20 Test,\nyou can reroll the die, and you must use the new\nroll.\nNaturally Stealthy.\nYou can take the Hide action\neven when you are obscured only by a creature that\nis at least one size larger than you.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nSmall (about 2–3 feet tall)\nSpeed:\n30 feet\nAs a Halfling, you have these special traits.\nBrave.\nYou have Advantage on saving throws you\nmake to avoid or end the Frightened condition.\nHalfling Nimbleness.\nYou can move through the\nspace of any creature that is a size larger than you,\nbut you can’t stop in the same space.\nLuck.\nWhen you roll a 1 on the d20 of a D20 Test,\nyou can reroll the die, and you must use the new\nroll.\nNaturally Stealthy.\nYou can take the Hide action\neven when you are obscured only by a creature that\nis at least one size larger than you.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Small (about 2–3 feet tall) ",
+      "expected": "Small (about 2–3 feet tall)",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_brave",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Brave",
+      "expected": "Brave",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_brave",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Advantage on saving throws you make to avoid or end the Frightened condition.",
+      "expected": "You have Advantage on saving throws you\nmake to avoid or end the Frightened condition.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_halfling-nimbleness",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Halfling Nimbleness",
+      "expected": "Halfling Nimbleness",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_halfling-nimbleness",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.",
+      "expected": "You can move through the\nspace of any creature that is a size larger than you,\nbut you can’t stop in the same space.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_luck",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Luck",
+      "expected": "Luck",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_luck",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.",
+      "expected": "When you roll a 1 on the d20 of a D20 Test,\nyou can reroll the die, and you must use the new\nroll.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_naturally-stealthy",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Naturally Stealthy",
+      "expected": "Naturally Stealthy",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_halfling_naturally-stealthy",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you.",
+      "expected": "You can take the Hide action\neven when you are obscured only by a creature that\nis at least one size larger than you.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 2–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Human, you have these special traits.\nResourceful.\nYou gain Heroic Inspiration whenever you finish a Long Rest.\nSkillful.\nYou gain proficiency in one skill of your\nchoice.\nVersatile.\nYou gain an Origin feat of your choice\n(see “Feats”). Skilled is recommended.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 2–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Human, you have these special traits.\nResourceful.\nYou gain Heroic Inspiration whenever you finish a Long Rest.\nSkillful.\nYou gain proficiency in one skill of your\nchoice.\nVersatile.\nYou gain an Origin feat of your choice\n(see “Feats”). Skilled is recommended.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species",
+      "expected": "Medium (about 4–7 feet tall) or Small (about 2–4\nfeet tall), chosen when you select this species",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_resourceful",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Resourceful",
+      "expected": "Resourceful",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_resourceful",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+      "expected": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_skillful",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Skillful",
+      "expected": "Skillful",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_skillful",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You gain proficiency in one skill of your choice.",
+      "expected": "You gain proficiency in one skill of your\nchoice.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_versatile",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Versatile",
+      "expected": "Versatile",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_human_versatile",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You gain an Origin feat of your choice (see \"Feats\"). Skilled is recommended.",
+      "expected": "You gain an Origin feat of your choice\n(see “Feats”). Skilled is recommended.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 6–7 feet tall)\nSpeed:\n30 feet\nAs an Orc, you have these special traits.\nAdrenaline Rush.\nYou can take the Dash action as\na Bonus Action. When you do so, you gain a number\nof Temporary Hit Points equal to your Proficiency\nBonus.\nYou can use this trait a number of times equal\nto your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nRelentless Endurance.\nWhen you are reduced to\n0 Hit Points but not killed outright, you can drop to\n1 Hit Point instead. Once you use this trait, you can’t\ndo so again until you finish a Long Rest.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 6–7 feet tall)\nSpeed:\n30 feet\nAs an Orc, you have these special traits.\nAdrenaline Rush.\nYou can take the Dash action as\na Bonus Action. When you do so, you gain a number\nof Temporary Hit Points equal to your Proficiency\nBonus.\nYou can use this trait a number of times equal\nto your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nRelentless Endurance.\nWhen you are reduced to\n0 Hit Points but not killed outright, you can drop to\n1 Hit Point instead. Once you use this trait, you can’t\ndo so again until you finish a Long Rest.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 6–7 feet tall)",
+      "expected": "Medium (about 6–7 feet tall)",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_adrenaline-rush",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Adrenaline Rush",
+      "expected": "Adrenaline Rush",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_adrenaline-rush",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.\n\nYou can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.",
+      "expected": "You can take the Dash action as\na Bonus Action. When you do so, you gain a number\nof Temporary Hit Points equal to your Proficiency\nBonus.\nYou can use this trait a number of times equal\nto your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 120 feet.",
+      "expected": "You have Darkvision with a range of\n120 feet.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_relentless-endurance",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Relentless Endurance",
+      "expected": "Relentless Endurance",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_orc_relentless-endurance",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can't do so again until you finish a Long Rest.",
+      "expected": "When you are reduced to\n0 Hit Points but not killed outright, you can drop to\n1 Hit Point instead. Once you use this trait, you can’t\ndo so again until you finish a Long Rest.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling",
+      "model": "api_v2.species",
+      "field": "$description",
+      "observed": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 3–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Tiefling, you have the following special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nFiendish Legacy.\nYou are the recipient of a legacy\nthat grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the\nlevel 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the legacy).\nFiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |\nOtherworldly Presence.\nYou know the\nThaumaturgy\ncantrip. When you cast it with this trait, the\nspell uses the same spellcasting ability you use for\nyour Fiendish Legacy trait.",
+      "expected": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 3–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Tiefling, you have the following special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nFiendish Legacy.\nYou are the recipient of a legacy\nthat grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the\nlevel 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the legacy).\nFiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |\nOtherworldly Presence.\nYou know the\nThaumaturgy\ncantrip. When you cast it with this trait, the\nspell uses the same spellcasting ability you use for\nyour Fiendish Legacy trait.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_size",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Size",
+      "expected": "Size",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_size",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species",
+      "expected": "Medium (about 4–7 feet tall) or Small (about 3–4\nfeet tall), chosen when you select this species",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_speed",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Speed",
+      "expected": "Speed",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_speed",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "30 feet",
+      "expected": "30 feet",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Darkvision",
+      "expected": "Darkvision",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_darkvision",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You have Darkvision with a range of 60 feet.",
+      "expected": "You have Darkvision with a range of\n60 feet.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Fiendish Legacy",
+      "expected": "Fiendish Legacy",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You are the recipient of a legacy\nthat grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the\nlevel 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the legacy).\nFiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |",
+      "expected": "You are the recipient of a legacy\nthat grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the\nlevel 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the legacy).\nFiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_otherworldly-presence",
+      "model": "api_v2.speciestrait",
+      "field": "name",
+      "observed": "Otherworldly Presence",
+      "expected": "Otherworldly Presence",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tiefling_otherworldly-presence",
+      "model": "api_v2.speciestrait",
+      "field": "desc",
+      "observed": "You know the *Thaumaturgy* cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish Legacy trait.",
+      "expected": "You know the\nThaumaturgy\ncantrip. When you cast it with this trait, the\nspell uses the same spellcasting ability you use for\nyour Fiendish Legacy trait.",
+      "page": 86,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Origin",
+      "expected": "Origin",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "",
+      "expected": "",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Origin Feat\nYou gain the following benefits.\nInitiative Proficiency.\nWhen you roll Initiative,\nyou can add your Proficiency Bonus to the roll.\nInitiative Swap.\nImmediately after you roll Initiative, you can swap your Initiative with the Initiative\nof one willing ally in the same combat. You can’t\nmake this swap if you or the ally has the Incapacitated condition.",
+      "expected": "Origin Feat\nYou gain the following benefits.\nInitiative Proficiency.\nWhen you roll Initiative,\nyou can add your Proficiency Bonus to the roll.\nInitiative Swap.\nImmediately after you roll Initiative, you can swap your Initiative with the Initiative\nof one willing ally in the same combat. You can’t\nmake this swap if you or the ally has the Incapacitated condition.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert_1_initative-proficiency",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Initiative Proficiency",
+      "expected": "Initiative Proficiency",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert_1_initative-proficiency",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you roll Initiative, you can add your Proficiency Bonus to the roll.",
+      "expected": "When you roll Initiative,\nyou can add your Proficiency Bonus to the roll.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert_2_initative-proficiency",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Initiative Swap",
+      "expected": "Initiative Swap",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alert_2_initative-proficiency",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition.",
+      "expected": "Immediately after you roll Initiative, you can swap your Initiative with the Initiative\nof one willing ally in the same combat. You can’t\nmake this swap if you or the ally has the Incapacitated condition.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Origin",
+      "expected": "Origin",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "",
+      "expected": "",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Origin Feat\nYou gain the following benefits.\nTwo Cantrips.\nYou learn two cantrips of your\nchoice from the Cleric, Druid, or Wizard spell list.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you\nselect this feat).\nLevel 1 Spell.\nChoose a level 1 spell from the same\nlist you selected for this feat’s cantrips. You always\nhave that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it\nin that way when you finish a Long Rest. You can\nalso cast the spell using any spell slots you have.\nSpell Change.\nWhenever you gain a new level, you\ncan replace one of the spells you chose for this feat\nwith a different spell of the same level from the chosen spell list.\nRepeatable.\nYou can take this feat more than\nonce, but you must choose a different spell list each\ntime.",
+      "expected": "Origin Feat\nYou gain the following benefits.\nTwo Cantrips.\nYou learn two cantrips of your\nchoice from the Cleric, Druid, or Wizard spell list.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you\nselect this feat).\nLevel 1 Spell.\nChoose a level 1 spell from the same\nlist you selected for this feat’s cantrips. You always\nhave that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it\nin that way when you finish a Long Rest. You can\nalso cast the spell using any spell slots you have.\nSpell Change.\nWhenever you gain a new level, you\ncan replace one of the spells you chose for this feat\nwith a different spell of the same level from the chosen spell list.\nRepeatable.\nYou can take this feat more than\nonce, but you must choose a different spell list each\ntime.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Two Cantrips",
+      "expected": "Two Cantrips",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).",
+      "expected": "You learn two cantrips of your\nchoice from the Cleric, Druid, or Wizard spell list.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you\nselect this feat).",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Level 1 Spell",
+      "expected": "Level 1 Spell",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.",
+      "expected": "Choose a level 1 spell from the same\nlist you selected for this feat’s cantrips. You always\nhave that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it\nin that way when you finish a Long Rest. You can\nalso cast the spell using any spell slots you have.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_3",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Spell Change",
+      "expected": "Spell Change",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_3",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.",
+      "expected": "Whenever you gain a new level, you\ncan replace one of the spells you chose for this feat\nwith a different spell of the same level from the chosen spell list.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_4",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Repeatable",
+      "expected": "Repeatable",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magic-initiate_4",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You can take this feat more than once, but you must choose a different spell list each time.",
+      "expected": "You can take this feat more than\nonce, but you must choose a different spell list each\ntime.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_savage-attacker",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Origin",
+      "expected": "Origin",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_savage-attacker",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "",
+      "expected": "",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_savage-attacker",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Origin Feat\nYou’ve trained to deal particularly damaging\nstrikes. Once per turn when you hit a target with\na weapon, you can roll the weapon’s damage dice\ntwice and use either roll against the target.",
+      "expected": "Origin Feat\nYou’ve trained to deal particularly damaging\nstrikes. Once per turn when you hit a target with\na weapon, you can roll the weapon’s damage dice\ntwice and use either roll against the target.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_savage-attacker_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target.",
+      "expected": "You’ve trained to deal particularly damaging\nstrikes. Once per turn when you hit a target with\na weapon, you can roll the weapon’s damage dice\ntwice and use either roll against the target.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Origin",
+      "expected": "Origin",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "",
+      "expected": "",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Origin Feat\nYou gain proficiency in any combination of three\nskills or tools of your choice.\nRepeatable.\nYou can take this feat more than\nonce.",
+      "expected": "Origin Feat\nYou gain proficiency in any combination of three\nskills or tools of your choice.\nRepeatable.\nYou can take this feat more than\nonce.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You gain proficiency in any combination of three skills or tools of your choice.",
+      "expected": "You gain proficiency in any combination of three\nskills or tools of your choice.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Repeatable",
+      "expected": "Repeatable",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_skilled_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You can take this feat more than once.",
+      "expected": "You can take this feat more than\nonce.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "General",
+      "expected": "General",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 4+",
+      "expected": "Level 4+",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "General Feat (Prerequisite: Level 4+)\nIncrease one ability score of your choice by 2, or\nincrease two ability scores of your choice by 1. This\nfeat can’t increase an ability score above 20.\nRepeatable.\nYou can take this feat more than\nonce.",
+      "expected": "General Feat (Prerequisite: Level 4+)\nIncrease one ability score of your choice by 2, or\nincrease two ability scores of your choice by 1. This\nfeat can’t increase an ability score above 20.\nRepeatable.\nYou can take this feat more than\nonce.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20.",
+      "expected": "Increase one ability score of your choice by 2, or\nincrease two ability scores of your choice by 1. This\nfeat can’t increase an ability score above 20.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Repeatable",
+      "expected": "Repeatable",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ability-score-improvement_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You can take this feat more than once.",
+      "expected": "You can take this feat more than\nonce.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "General",
+      "expected": "General",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 4+, Strength or Dexterity 13+",
+      "expected": "Level 4+, Strength or Dexterity 13+",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "General Feat (Prerequisite: Level 4+, Strength or\nDexterity 13+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 20.\nPunch and Grab.\nWhen you hit a creature with an\nUnarmed Strike as part of the Attack action on your\nturn, you can use both the Damage and the Grapple\noption. You can use this benefit only once per turn.\nAttack Advantage.\nYou have Advantage on attack\nrolls against a creature Grappled by you.\nFast Wrestler.\nYou don’t have to spend extra\nmovement to move a creature Grappled by you if the\ncreature is your size or smaller.",
+      "expected": "General Feat (Prerequisite: Level 4+, Strength or\nDexterity 13+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 20.\nPunch and Grab.\nWhen you hit a creature with an\nUnarmed Strike as part of the Attack action on your\nturn, you can use both the Damage and the Grapple\noption. You can use this benefit only once per turn.\nAttack Advantage.\nYou have Advantage on attack\nrolls against a creature Grappled by you.\nFast Wrestler.\nYou don’t have to spend extra\nmovement to move a creature Grappled by you if the\ncreature is your size or smaller.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase your Strength or Dexterity score by 1, to a maximum of 20.",
+      "expected": "Increase your Strength or\nDexterity score by 1, to a maximum of 20.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Punch and Grab",
+      "expected": "Punch and Grab",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.",
+      "expected": "When you hit a creature with an\nUnarmed Strike as part of the Attack action on your\nturn, you can use both the Damage and the Grapple\noption. You can use this benefit only once per turn.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_3",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Attack Advantage",
+      "expected": "Attack Advantage",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_3",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You have Advantage on attack rolls against a creature Grappled by you.",
+      "expected": "You have Advantage on attack\nrolls against a creature Grappled by you.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_4",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Fast Wrestler",
+      "expected": "Fast Wrestler",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappler_4",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.",
+      "expected": "You don’t have to spend extra\nmovement to move a creature Grappled by you if the\ncreature is your size or smaller.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_archery",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Fighting Style",
+      "expected": "Fighting Style",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_archery",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Fighting Style Feature",
+      "expected": "Fighting Style Feature",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_archery",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nYou gain a +2 bonus to attack rolls you make with\nRanged weapons.",
+      "expected": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nYou gain a +2 bonus to attack rolls you make with\nRanged weapons.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_archery_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You gain a +2 bonus to attack rolls you make with Ranged weapons.",
+      "expected": "You gain a +2 bonus to attack rolls you make with\nRanged weapons.",
+      "page": 87,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_defense",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Fighting Style",
+      "expected": "Fighting Style",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_defense",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Fighting Style Feature",
+      "expected": "Fighting Style Feature",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_defense",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhile you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+      "expected": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhile you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_defense_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+      "expected": "While you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_great-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Fighting Style",
+      "expected": "Fighting Style",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_great-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Fighting Style Feature",
+      "expected": "Fighting Style Feature",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_great-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you roll damage for an attack you make with\na Melee weapon that you are holding with two\nhands, you can treat any 1 or 2 on a damage die as a\n3. The weapon must have the Two-Handed or Versatile property to gain this benefit.",
+      "expected": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you roll damage for an attack you make with\na Melee weapon that you are holding with two\nhands, you can treat any 1 or 2 on a damage die as a\n3. The weapon must have the Two-Handed or Versatile property to gain this benefit.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_great-weapon-fighting_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit.",
+      "expected": "When you roll damage for an attack you make with\na Melee weapon that you are holding with two\nhands, you can treat any 1 or 2 on a damage die as a\n3. The weapon must have the Two-Handed or Versatile property to gain this benefit.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_two-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Fighting Style",
+      "expected": "Fighting Style",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_two-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Fighting Style Feature",
+      "expected": "Fighting Style Feature",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_two-weapon-fighting",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you make an extra attack as a result of using\na weapon that has the Light property, you can add\nyour ability modifier to the damage of that attack if\nyou aren’t already adding it to the damage.",
+      "expected": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you make an extra attack as a result of using\na weapon that has the Light property, you can add\nyour ability modifier to the damage of that attack if\nyou aren’t already adding it to the damage.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_two-weapon-fighting_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage.",
+      "expected": "When you make an extra attack as a result of using\na weapon that has the Light property, you can add\nyour ability modifier to the damage of that attack if\nyou aren’t already adding it to the damage.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nPeerless Aim.\nWhen you miss with an attack roll,\nyou can hit instead. Once you use this benefit, you\ncan’t use it again until the start of your next turn.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nPeerless Aim.\nWhen you miss with an attack roll,\nyou can hit instead. Once you use this benefit, you\ncan’t use it again until the start of your next turn.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 1, to a maximum of 30.",
+      "expected": "Increase one ability score\nof your choice by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Peerless Aim",
+      "expected": "Peerless Aim",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-combat-prowess_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you miss with an attack roll, you can hit instead. Once you use this benefit, you can't use it again until the start of your next turn.",
+      "expected": "When you miss with an attack roll,\nyou can hit instead. Once you use this benefit, you\ncan’t use it again until the start of your next turn.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nBlink Steps.\nImmediately after you take the Attack action or the Magic action, you can teleport up\nto 30 feet to an unoccupied space you can see.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nBlink Steps.\nImmediately after you take the Attack action or the Magic action, you can teleport up\nto 30 feet to an unoccupied space you can see.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 1, to a maximum of 30.",
+      "expected": "Increase one ability score\nof your choice by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Blink Steps",
+      "expected": "Blink Steps",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-dimensional-travel_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see.",
+      "expected": "Immediately after you take the Attack action or the Magic action, you can teleport up\nto 30 feet to an unoccupied space you can see.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nImprove Fate.\nWhen you or another creature\nwithin 60 feet of you succeeds on or fails a D20\nTest, you can roll 2d4 and apply the total rolled as a\nbonus or penalty to the d20 roll. Once you use this\nbenefit, you can’t use it again until you roll Initiative\nor finish a Short or Long Rest.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nImprove Fate.\nWhen you or another creature\nwithin 60 feet of you succeeds on or fails a D20\nTest, you can roll 2d4 and apply the total rolled as a\nbonus or penalty to the d20 roll. Once you use this\nbenefit, you can’t use it again until you roll Initiative\nor finish a Short or Long Rest.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 1, to a maximum of 30.",
+      "expected": "Increase one ability score\nof your choice by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Improve Fate",
+      "expected": "Improve Fate",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-fate_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you or another creature within 60 feet of you succeeds on or fails a D20 Test, you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll. Once you use this benefit, you can't use it again until you roll Initiative or finish a Short or Long Rest.",
+      "expected": "When you or another creature\nwithin 60 feet of you succeeds on or fails a D20\nTest, you can roll 2d4 and apply the total rolled as a\nbonus or penalty to the d20 roll. Once you use this\nbenefit, you can’t use it again until you roll Initiative\nor finish a Short or Long Rest.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 30.\nOvercome Defenses.\nThe Bludgeoning, Piercing, and Slashing damage you deal always ignores\nResistance.\nOverwhelming Strike.\nWhen you roll a 20 on the\nd20 for an attack roll, you can deal extra damage\nto the target equal to the ability score increased by\nthis feat. The extra damage’s type is the same as the\nattack’s type.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 30.\nOvercome Defenses.\nThe Bludgeoning, Piercing, and Slashing damage you deal always ignores\nResistance.\nOverwhelming Strike.\nWhen you roll a 20 on the\nd20 for an attack roll, you can deal extra damage\nto the target equal to the ability score increased by\nthis feat. The extra damage’s type is the same as the\nattack’s type.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase your Strength or\nDexterity score by 1, to a maximum of 30.",
+      "expected": "Increase your Strength or\nDexterity score by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Overcome Defenses",
+      "expected": "Overcome Defenses",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance.",
+      "expected": "The Bludgeoning, Piercing, and Slashing damage you deal always ignores\nResistance.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_3",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Overwhelming Strike",
+      "expected": "Overwhelming Strike",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-irresistible-offense_3",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat. The extra damage's type is the same as the attack's type.",
+      "expected": "When you roll a 20 on the\nd20 for an attack roll, you can deal extra damage\nto the target equal to the ability score increased by\nthis feat. The extra damage’s type is the same as the\nattack’s type.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+, Spellcasting Feature",
+      "expected": "Level 19+, Spellcasting Feature",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting\nFeature)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Intelligence,\nWisdom, or Charisma score by 1, to a maximum of\n30.\nFree Casting.\nWhenever you cast a spell with a\nlevel 1–4 spell slot, roll 1d4. If the number you roll is\nthe same as the slot’s level, the slot isn’t expended.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting\nFeature)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Intelligence,\nWisdom, or Charisma score by 1, to a maximum of\n30.\nFree Casting.\nWhenever you cast a spell with a\nlevel 1–4 spell slot, roll 1d4. If the number you roll is\nthe same as the slot’s level, the slot isn’t expended.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase your Intelligence,\nWisdom, or Charisma score by 1, to a maximum of\n30.",
+      "expected": "Increase your Intelligence,\nWisdom, or Charisma score by 1, to a maximum of\n30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Free Casting",
+      "expected": "Free Casting",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-spell-recall_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot's level, the slot isn't expended.",
+      "expected": "Whenever you cast a spell with a\nlevel 1–4 spell slot, roll 1d4. If the number you roll is\nthe same as the slot’s level, the slot isn’t expended.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nMerge with Shadows.\nWhile within Dim Light or\nDarkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you\nimmediately after you take an action, a Bonus Action, or a Reaction.\nShadowy Form.\nWhile within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nMerge with Shadows.\nWhile within Dim Light or\nDarkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you\nimmediately after you take an action, a Bonus Action, or a Reaction.\nShadowy Form.\nWhile within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 1, to a maximum of 30.",
+      "expected": "Increase one ability score\nof your choice by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Merge with Shadows",
+      "expected": "Merge with Shadows",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.",
+      "expected": "While within Dim Light or\nDarkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you\nimmediately after you take an action, a Bonus Action, or a Reaction.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_3",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Shadowy Form",
+      "expected": "Shadowy Form",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-the-night-spirit_3",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+      "expected": "While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight",
+      "model": "api_v2.feat",
+      "field": "type",
+      "observed": "Epic Boon",
+      "expected": "Epic Boon",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight",
+      "model": "api_v2.feat",
+      "field": "prerequisite",
+      "observed": "Level 19+",
+      "expected": "Level 19+",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight",
+      "model": "api_v2.feat",
+      "field": "$description",
+      "observed": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nTruesight.\nYou have Truesight with a range of 60\nfeet.",
+      "expected": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nTruesight.\nYou have Truesight with a range of 60\nfeet.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight_1",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Ability Score Increase",
+      "expected": "Ability Score Increase",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight_1",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "Increase one ability score of your choice by 1, to a maximum of 30.",
+      "expected": "Increase one ability score\nof your choice by 1, to a maximum of 30.",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight_2",
+      "model": "api_v2.featbenefit",
+      "field": "name",
+      "observed": "Truesight",
+      "expected": "Truesight",
+      "page": 88,
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_boon-of-truesight_2",
+      "model": "api_v2.featbenefit",
+      "field": "desc",
+      "observed": "You have Truesight with a range of 60 feet.",
+      "expected": "You have Truesight with a range of 60\nfeet.",
+      "page": 88,
+      "matches": true
+    }
+  ],
+  "failures": [],
+  "unresolved": [],
+  "definitions": [
+    {
+      "model": "api_v2.background",
+      "owner": "srd-2024_acolyte",
+      "name": "Acolyte",
+      "page": 83,
+      "text": "Ability Scores:\nIntelligence, Wisdom, Charisma\nFeat:\nMagic Initiate (Cleric) (see “Feats”)\nSkill Proficiencies:\nInsight and Religion\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Calligrapher’s Supplies,\nBook (prayers), Holy Symbol, Parchment (10 sheets),\nRobe, 8 GP; or (B) 50 GP"
+    },
+    {
+      "model": "api_v2.background",
+      "owner": "srd-2024_criminal",
+      "name": "Criminal",
+      "page": 83,
+      "text": "Ability Scores:\nDexterity, Constitution, Intelligence\nFeat:\nAlert (see “Feats”)\nSkill Proficiencies:\nSleight of Hand and Stealth\nTool Proficiency:\nThieves’ Tools\nEquipment:\nChoose A or B:\n(A) 2 Daggers, Thieves’\nTools, Crowbar, 2 Pouches, Traveler’s Clothes,\n16 GP; or (B) 50 GP"
+    },
+    {
+      "model": "api_v2.background",
+      "owner": "srd-2024_sage",
+      "name": "Sage",
+      "page": 83,
+      "text": "Ability Scores:\nConstitution, Intelligence, Wisdom\nFeat:\nMagic Initiate (Wizard) (see “Feats”)\nSkill Proficiencies:\nArcana and History\nTool Proficiency:\nCalligrapher’s Supplies\nEquipment:\nChoose A or B:\n(A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8\nsheets), Robe, 8 GP; or (B) 50 GP"
+    },
+    {
+      "model": "api_v2.background",
+      "owner": "srd-2024_soldier",
+      "name": "Soldier",
+      "page": 83,
+      "text": "Ability Scores:\nStrength, Dexterity, Constitution\nFeat:\nSavage Attacker (see “Feats”)\nSkill Proficiencies:\nAthletics and Intimidation\nTool Proficiency:\nChoose one kind of\nGaming Set\n(see\n“Equipment”)\nEquipment:\nChoose A or B:\n(A) Spear, Shortbow, 20\nArrows, Gaming Set (same as above), Healer’s Kit,\nQuiver, Traveler’s Clothes, 14 GP; or (B) 50 GP"
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_dragonborn",
+      "name": "Dragonborn",
+      "page": 84,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–7 feet tall)\nSpeed:\n30 feet\nAs a Dragonborn, you have these special traits.\nDraconic Ancestry.\nYour lineage stems from a\ndragon progenitor. Choose the kind of dragon from\nthe Draconic Ancestors table. Your choice affects\nyour Breath Weapon and Damage Resistance traits\nas well as your appearance.\nDraconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |\nBreath Weapon.\nWhen you take the Attack action\non your turn, you can replace one of your attacks\nwith an exhalation of magical energy in either a\n15-foot Cone or a 30-foot Line that is 5 feet wide\n(choose the shape each time). Each creature in that\narea must make a Dexterity saving throw (DC 8 plus\nyour Constitution modifier and Proficiency Bonus).\nOn a failed save, a creature takes 1d10 damage of\nthe type determined by your Draconic Ancestry\ntrait. On a successful save, a creature takes half as\nmuch damage. This damage increases by 1d10 when\nyou reach character levels 5 (2d10), 11 (3d10), and\n17 (4d10).\nYou can use this Breath Weapon a number of\ntimes equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.\nDamage Resistance.\nYou have Resistance to the\ndamage type determined by your Draconic Ancestry trait.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nDraconic Flight.\nWhen you reach character level\n5, you can channel draconic magic to give yourself\ntemporary flight. As a Bonus Action, you sprout\nspectral wings on your back that last for 10 minutes\nor until you retract the wings (no action required)\nor have the Incapacitated condition. During that\ntime, you have a Fly Speed equal to your Speed. Your\nwings appear to be made of the same energy as your\nBreath Weapon. Once you use this trait, you can’t\nuse it again until you finish a Long Rest."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_dwarf",
+      "name": "Dwarf",
+      "page": 84,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–5 feet tall)\nSpeed:\n30 feet\nAs a Dwarf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nDwarven Resilience.\nYou have Resistance to\nPoison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned\ncondition.\nDwarven Toughness.\nYour Hit Point maximum\nincreases by 1, and it increases by 1 again whenever\nyou gain a level.\nStonecunning.\nAs a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You\nmust be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\nYou can use this Bonus Action a number of times\nequal to your Proficiency Bonus, and you regain all\nexpended uses when you finish a Long Rest."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_elf",
+      "name": "Elf",
+      "page": 84,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 5–6 feet tall)\nSpeed:\n30 feet\nAs an Elf, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nElven Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose a lineage\nfrom the Elven Lineages table. You gain the level 1\nbenefit of that lineage.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the lineage).\nElven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |\nFey Ancestry.\nYou have Advantage on saving\nthrows you make to avoid or end the Charmed\ncondition.\nKeen Senses.\nYou have proficiency in the Insight,\nPerception, or Survival skill.\nTrance.\nYou don’t need to sleep, and magic can’t\nput you to sleep. You can finish a Long Rest in 4\nhours if you spend those hours in a trancelike meditation, during which you retain consciousness."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_gnome",
+      "name": "Gnome",
+      "page": 85,
+      "text": "Creature Type:\nHumanoid\nSize:\nSmall (about 3–4 feet tall)\nSpeed:\n30 feet\nAs a Gnome, you have these special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nGnomish Cunning.\nYou have Advantage on Intelligence, Wisdom, and Charisma saving throws.\nGnomish Lineage.\nYou are part of a lineage that\ngrants you supernatural abilities. Choose one of the\nfollowing options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting\nability for the spells you cast with this trait (choose\nthe ability when you select the lineage):\nForest Gnome.\nYou know the\nMinor Illusion\ncantrip.\nYou also always have the\nSpeak with Animals\nspell\nprepared. You can cast it without a spell slot a\nnumber of times equal to your Proficiency Bonus,\nand you regain all expended uses when you finish\na Long Rest. You can also use any spell slots you\nhave to cast the spell.\nRock Gnome.\nYou know the\nMending\nand\nPrestidigitation\ncantrips. In addition, you can spend 10\nminutes casting\nPrestidigitation\nto create a Tiny\nclockwork device (AC 5, 1 HP), such as a toy, fire\nstarter, or music box. When you create the device,\nyou determine its function by choosing one effect\nfrom\nPrestidigitation; the device produces that\neffect whenever you or another creature takes a\nBonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of\nthose options for the device when you create it.\nFor example, if you choose the spell’s ignite-extinguish effect, you determine whether the device\nignites or extinguishes fire; the device doesn’t do\nboth. You can have three such devices in existence\nat a time, and each falls apart 8 hours after its\ncreation or when you dismantle it with a touch as\na Utilize action."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_goliath",
+      "name": "Goliath",
+      "page": 85,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 7–8 feet tall)\nSpeed:\n35 feet\nAs a Goliath, you have these special traits.\nGiant Ancestry.\nYou are descended from Giants.\nChoose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen\nbenefit a number of times equal to your Proficiency\nBonus, and you regain all expended uses when you\nfinish a Long Rest:\nCloud’s Jaunt (Cloud Giant).\nAs a Bonus Action, you\nmagically teleport up to 30 feet to an unoccupied\nspace you can see.\nFire’s Burn (Fire Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you can\nalso deal 1d10 Fire damage to that target.\nFrost’s Chill (Frost Giant).\nWhen you hit a target\nwith an attack roll and deal damage to it, you\ncan also deal 1d6 Cold damage to that target and\nreduce its Speed by 10 feet until the start of your\nnext turn.\nHill’s Tumble (Hill Giant).\nWhen you hit a Large\nor smaller creature with an attack roll and deal\ndamage to it, you can give that target the Prone\ncondition.\nStone’s Endurance (Stone Giant).\nWhen you take\ndamage, you can take a Reaction to roll 1d12. Add\nyour Constitution modifier to the number rolled\nand reduce the damage by that total.\nStorm’s Thunder (Storm Giant).\nWhen you take\ndamage from a creature within 60 feet of you, you\ncan take a Reaction to deal 1d8 Thunder damage\nto that creature.\nLarge Form.\nStarting at character level 5, you can\nchange your size to Large as a Bonus Action if you’re\nin a big enough space. This transformation lasts for\n10 minutes or until you end it (no action required).\nFor that duration, you have Advantage on Strength\nchecks, and your Speed increases by 10 feet. Once\nyou use this trait, you can’t use it again until you\nfinish a Long Rest.\nPowerful Build.\nYou have Advantage on any ability check you make to end the Grappled condition.\nYou also count as one size larger when determining\nyour carrying capacity."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_halfling",
+      "name": "Halfling",
+      "page": 86,
+      "text": "Creature Type:\nHumanoid\nSize:\nSmall (about 2–3 feet tall)\nSpeed:\n30 feet\nAs a Halfling, you have these special traits.\nBrave.\nYou have Advantage on saving throws you\nmake to avoid or end the Frightened condition.\nHalfling Nimbleness.\nYou can move through the\nspace of any creature that is a size larger than you,\nbut you can’t stop in the same space.\nLuck.\nWhen you roll a 1 on the d20 of a D20 Test,\nyou can reroll the die, and you must use the new\nroll.\nNaturally Stealthy.\nYou can take the Hide action\neven when you are obscured only by a creature that\nis at least one size larger than you."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_human",
+      "name": "Human",
+      "page": 86,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 2–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Human, you have these special traits.\nResourceful.\nYou gain Heroic Inspiration whenever you finish a Long Rest.\nSkillful.\nYou gain proficiency in one skill of your\nchoice.\nVersatile.\nYou gain an Origin feat of your choice\n(see “Feats”). Skilled is recommended."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_orc",
+      "name": "Orc",
+      "page": 86,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 6–7 feet tall)\nSpeed:\n30 feet\nAs an Orc, you have these special traits.\nAdrenaline Rush.\nYou can take the Dash action as\na Bonus Action. When you do so, you gain a number\nof Temporary Hit Points equal to your Proficiency\nBonus.\nYou can use this trait a number of times equal\nto your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.\nDarkvision.\nYou have Darkvision with a range of\n120 feet.\nRelentless Endurance.\nWhen you are reduced to\n0 Hit Points but not killed outright, you can drop to\n1 Hit Point instead. Once you use this trait, you can’t\ndo so again until you finish a Long Rest."
+    },
+    {
+      "model": "api_v2.species",
+      "owner": "srd-2024_tiefling",
+      "name": "Tiefling",
+      "page": 86,
+      "text": "Creature Type:\nHumanoid\nSize:\nMedium (about 4–7 feet tall) or Small (about 3–4\nfeet tall), chosen when you select this species\nSpeed:\n30 feet\nAs a Tiefling, you have the following special traits.\nDarkvision.\nYou have Darkvision with a range of\n60 feet.\nFiendish Legacy.\nYou are the recipient of a legacy\nthat grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the\nlevel 1 benefit of the chosen legacy.\nWhen you reach character levels 3 and 5, you\nlearn a higher-level spell, as shown on the table.\nYou always have that spell prepared. You can cast it\nonce without a spell slot, and you regain the ability\nto cast it in that way when you finish a Long Rest.\nYou can also cast the spell using any spell slots you\nhave of the appropriate level.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait\n(choose the ability when you select the legacy).\nFiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |\nOtherworldly Presence.\nYou know the\nThaumaturgy\ncantrip. When you cast it with this trait, the\nspell uses the same spellcasting ability you use for\nyour Fiendish Legacy trait."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_alert",
+      "name": "Alert",
+      "page": 87,
+      "text": "Origin Feat\nYou gain the following benefits.\nInitiative Proficiency.\nWhen you roll Initiative,\nyou can add your Proficiency Bonus to the roll.\nInitiative Swap.\nImmediately after you roll Initiative, you can swap your Initiative with the Initiative\nof one willing ally in the same combat. You can’t\nmake this swap if you or the ally has the Incapacitated condition."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_magic-initiate",
+      "name": "Magic Initiate",
+      "page": 87,
+      "text": "Origin Feat\nYou gain the following benefits.\nTwo Cantrips.\nYou learn two cantrips of your\nchoice from the Cleric, Druid, or Wizard spell list.\nIntelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you\nselect this feat).\nLevel 1 Spell.\nChoose a level 1 spell from the same\nlist you selected for this feat’s cantrips. You always\nhave that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it\nin that way when you finish a Long Rest. You can\nalso cast the spell using any spell slots you have.\nSpell Change.\nWhenever you gain a new level, you\ncan replace one of the spells you chose for this feat\nwith a different spell of the same level from the chosen spell list.\nRepeatable.\nYou can take this feat more than\nonce, but you must choose a different spell list each\ntime."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_savage-attacker",
+      "name": "Savage Attacker",
+      "page": 87,
+      "text": "Origin Feat\nYou’ve trained to deal particularly damaging\nstrikes. Once per turn when you hit a target with\na weapon, you can roll the weapon’s damage dice\ntwice and use either roll against the target."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_skilled",
+      "name": "Skilled",
+      "page": 87,
+      "text": "Origin Feat\nYou gain proficiency in any combination of three\nskills or tools of your choice.\nRepeatable.\nYou can take this feat more than\nonce."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_ability-score-improvement",
+      "name": "Ability Score Improvement",
+      "page": 87,
+      "text": "General Feat (Prerequisite: Level 4+)\nIncrease one ability score of your choice by 2, or\nincrease two ability scores of your choice by 1. This\nfeat can’t increase an ability score above 20.\nRepeatable.\nYou can take this feat more than\nonce."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_grappler",
+      "name": "Grappler",
+      "page": 87,
+      "text": "General Feat (Prerequisite: Level 4+, Strength or\nDexterity 13+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 20.\nPunch and Grab.\nWhen you hit a creature with an\nUnarmed Strike as part of the Attack action on your\nturn, you can use both the Damage and the Grapple\noption. You can use this benefit only once per turn.\nAttack Advantage.\nYou have Advantage on attack\nrolls against a creature Grappled by you.\nFast Wrestler.\nYou don’t have to spend extra\nmovement to move a creature Grappled by you if the\ncreature is your size or smaller."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_archery",
+      "name": "Archery",
+      "page": 87,
+      "text": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nYou gain a +2 bonus to attack rolls you make with\nRanged weapons."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_defense",
+      "name": "Defense",
+      "page": 88,
+      "text": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhile you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_great-weapon-fighting",
+      "name": "Great Weapon Fighting",
+      "page": 88,
+      "text": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you roll damage for an attack you make with\na Melee weapon that you are holding with two\nhands, you can treat any 1 or 2 on a damage die as a\n3. The weapon must have the Two-Handed or Versatile property to gain this benefit."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_two-weapon-fighting",
+      "name": "Two-Weapon Fighting",
+      "page": 88,
+      "text": "Fighting Style Feat (Prerequisite: Fighting Style\nFeature)\nWhen you make an extra attack as a result of using\na weapon that has the Light property, you can add\nyour ability modifier to the damage of that attack if\nyou aren’t already adding it to the damage."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-combat-prowess",
+      "name": "Boon of Combat Prowess",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nPeerless Aim.\nWhen you miss with an attack roll,\nyou can hit instead. Once you use this benefit, you\ncan’t use it again until the start of your next turn."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-dimensional-travel",
+      "name": "Boon of Dimensional Travel",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nBlink Steps.\nImmediately after you take the Attack action or the Magic action, you can teleport up\nto 30 feet to an unoccupied space you can see."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-fate",
+      "name": "Boon of Fate",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nImprove Fate.\nWhen you or another creature\nwithin 60 feet of you succeeds on or fails a D20\nTest, you can roll 2d4 and apply the total rolled as a\nbonus or penalty to the d20 roll. Once you use this\nbenefit, you can’t use it again until you roll Initiative\nor finish a Short or Long Rest."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-irresistible-offense",
+      "name": "Boon of Irresistible Offense",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Strength or\nDexterity score by 1, to a maximum of 30.\nOvercome Defenses.\nThe Bludgeoning, Piercing, and Slashing damage you deal always ignores\nResistance.\nOverwhelming Strike.\nWhen you roll a 20 on the\nd20 for an attack roll, you can deal extra damage\nto the target equal to the ability score increased by\nthis feat. The extra damage’s type is the same as the\nattack’s type."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-spell-recall",
+      "name": "Boon of Spell Recall",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting\nFeature)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease your Intelligence,\nWisdom, or Charisma score by 1, to a maximum of\n30.\nFree Casting.\nWhenever you cast a spell with a\nlevel 1–4 spell slot, roll 1d4. If the number you roll is\nthe same as the slot’s level, the slot isn’t expended."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-the-night-spirit",
+      "name": "Boon of the Night Spirit",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nMerge with Shadows.\nWhile within Dim Light or\nDarkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you\nimmediately after you take an action, a Bonus Action, or a Reaction.\nShadowy Form.\nWhile within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant."
+    },
+    {
+      "model": "api_v2.feat",
+      "owner": "srd-2024_boon-of-truesight",
+      "name": "Boon of Truesight",
+      "page": 88,
+      "text": "Epic Boon Feat (Prerequisite: Level 19+)\nYou gain the following benefits.\nAbility Score Increase.\nIncrease one ability score\nof your choice by 1, to a maximum of 30.\nTruesight.\nYou have Truesight with a range of 60\nfeet."
+    }
+  ],
+  "tables": [
+    {
+      "page": 84,
+      "caption": "Draconic Ancestors",
+      "text": "Draconic Ancestors\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |",
+      "ownerLabel": "Draconic Ancestry.",
+      "nextLabel": "Breath Weapon."
+    },
+    {
+      "page": 85,
+      "caption": "Elven Lineages",
+      "text": "Elven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet.  You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |",
+      "ownerLabel": "Elven Lineage.",
+      "nextLabel": "Fey Ancestry."
+    },
+    {
+      "page": 86,
+      "caption": "Fiendish Legacies",
+      "text": "Fiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |",
+      "ownerLabel": "Fiendish Legacy.",
+      "nextLabel": "Otherworldly Presence."
+    }
+  ]
+}

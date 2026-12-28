@@ -4,13 +4,13 @@
 
 This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-Source: official SRD 5.2, Legal Information, page 1. JSON transcription/structure is from [Open5e](https://github.com/open5e/open5e-api/tree/e69ac13b49dae6a9d84abf38fc674fe1db5b392b/data/v2/wizards-of-the-coast/srd-2024). This acquisition preserves the selected upstream files unchanged. Open5e's transcription is not represented as an exact copy of the PDF. No corrections have been applied.
+Source: official SRD 5.2, Legal Information, page 1. JSON transcription/structure is from [Open5e](https://github.com/open5e/open5e-api/tree/e69ac13b49dae6a9d84abf38fc674fe1db5b392b/data/v2/wizards-of-the-coast/srd-2024). This acquisition preserves the selected upstream files unchanged. Open5e's transcription is not represented as an exact copy of the PDF. S02 applies corrections only through the separately attributed [normalization overlay](../../data/corrections/srd-5.2.1/README.md); the raw snapshot is never patched.
 
 ## SRD 5.2.1 audit material
 
 This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-The 5.2.1 material here is the documented audit and expected correction values; it does not mean the raw snapshot has 5.2.1 parity. Derived audit summaries and numeric comparisons are identified separately from unchanged source files.
+The 5.2.1 material includes 15,374 guarded field overlays, 403 annotations and 220 attributed additions, with original PDF hashes, printed pages and change descriptions. These include complete definitions, corrected metadata, progression tables and enclosing rules. See [the correction register and verification instructions](../../data/corrections/srd-5.2.1/README.md) and [the completed source review](S03_PARITY_REVIEW.md). The raw snapshot remains unchanged. The [review attestation](baseline-review.json) binds the approved normalized records and evidence used by the production offline seed; executable mechanics remain separately tracked.
 
 ## Shared lookup dependency
 
@@ -27,4 +27,4 @@ Open5e's `core` document declares both `cc-by-40` and `ogl-10a`, identifies itse
 - Original publisher/document/license fixtures and the README are retained with their upstream notices. The repository's own root MIT license does not relicense these data files.
 - No image binaries, icon metadata, or icon document are selected. Fifteen image references in shared lookup records are diagnosed as excluded; S02 must not fetch them or infer permission from the rules license.
 
-S03 must carry the relevant notices, source URLs, license text and change descriptions into the offline bundle. No Wizards endorsement is implied. The [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) includes its warranty disclaimer and liability limitations.
+S03 carries the relevant notices, source URLs, license text and change descriptions into the offline bundle. No Wizards endorsement is implied. The [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) includes its warranty disclaimer and liability limitations.

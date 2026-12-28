@@ -1,0 +1,616 @@
+{
+  "formatVersion": 1,
+  "reviewedBy": "Codex — S03 source parity review",
+  "sourceCommit": "e69ac13b49dae6a9d84abf38fc674fe1db5b392b",
+  "pdfSha256": "8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87",
+  "adapterRevision": "open5e/srd-2024@9",
+  "correctionRevision": "srd-5.2.1@12",
+  "correctionFileSha256": "47713952c16a4dfe579934b4f03a9f036bc8dac22dc45d43e4f0538cacf894c0",
+  "normalizationRevision": "8527a4fffa4f43d0c7e415481e7e5b200e907e11846fde054a7694c2660661e4",
+  "recordsSha256": "3141bff134e5e0006e60cd47bc2fd893d8d39cc4bc4bd9604c7a0f08e13158c1",
+  "classTablesSha256": "2091338cac20c95d46cd88cc7f73b47d941cfda63f9b9d44b22b163a1aa0ff1e",
+  "originalRows": 6887,
+  "normalizedRows": 7107,
+  "categories": 46,
+  "fieldOverlays": 15374,
+  "annotations": 403,
+  "additions": 220,
+  "comparisonCount": 76459,
+  "failures": [],
+  "unresolved": [],
+  "scopes": [
+    {
+      "path": "docs/content/s03-spell-parity.json",
+      "sha256": "bb963bbd0270e14020d101291aa891d4c64596ff87457d30a120b2bf1c9fa3dd",
+      "checks": 5145,
+      "scope": "All 339 spell headers: level, school, class list, V/S/M, consumption, priced material lower bound, ritual, concentration, maximum duration, complete casting-time choices/reaction trigger and textual/numeric range with mile conversion. Zero and null unit denote a nonnumeric range sentinel, whose meaning is in range_text. No body/target/damage/casting-option or other-category semantic certification."
+    },
+    {
+      "path": "docs/content/s03-spell-definitions.json",
+      "sha256": "62b5601e373e01be14b07576deadd042336d1ad5c09fce5e1cc74a83fc23c7d9",
+      "checks": 678,
+      "scope": "Full bounded spell description and upgrade-text token comparison; preserves word/numeric/operator order while ignoring presentation markup. Does not certify inferred targeting/damage fields."
+    },
+    {
+      "path": "docs/content/s03-spell-options.json",
+      "sha256": "ccb3fca55b047ec67d0b89b799fd6831d3e68986c11913bf461f472aaa99b482",
+      "checks": 1569,
+      "scope": "Exact option inventory for all 124 printed upgrade sections, 682 option-level bounds, every populated dice/count/shape/range/duration/concentration projection and authored summary, and five printed base target/projectile counts. Primary dice and branch-limited/projectile counts are identified explicitly. Does not certify complete target semantics or null-override completeness."
+    },
+    {
+      "path": "docs/content/s03-creature-parity.json",
+      "sha256": "c80b799812fde45b70a67f5cd63526a133c0f49ac0be64c44f0bddfe9010bc5c",
+      "checks": 22844,
+      "scope": "Printed size/type/subcategory/alignment and size alternatives, AC, HP/dice, six scores/saves, movement/hover, CR, all skills, senses/passive perception/telepathy, complete language display/named-language associations, initiative, XP/PB and defenses. Language IDs associate explicitly named languages, including understood languages; permissions, dialects, All and unspecified choices remain in languages_desc. Five missing named-language identities retain their literal printed listing without invented scripts/secrecy/exotic flags. Unspecified weight, numerical ordinary-sight limit and armor-source label are null; original defaults remain only in source.fields. Defense arrays represent unconditional identities; qualifiers remain in display prose. Does not certify enclosing general text."
+    },
+    {
+      "path": "docs/content/s03-creature-definitions.json",
+      "sha256": "d708090813192f4608ed61396da0d73ba48752210623dd22e3e7f61ffcd2de5e",
+      "checks": 1318,
+      "scope": "Complete action/trait prose within independently bounded official stat blocks; unresolved names/segments never pass."
+    },
+    {
+      "path": "docs/content/s03-creature-attacks.json",
+      "sha256": "69c159eac1841ab6c568fb736866e14aecd701daf929c98104f4b08a5a5977c5",
+      "checks": 5851,
+      "scope": "All 390 direct attack bonuses, primary/extra damage formulas, range/reach and inherited units, explicit roll-label classification and root creature-only restriction. The 2024 Attack Roll labels do not identify Weapon versus Spell, so that unprinted classification is null rather than the upstream default WEAPON. No root creature-only clause is printed; specific conditional Hit effects remain in full prose. Explicit unresolved forms never pass."
+    },
+    {
+      "path": "docs/content/s03-creature-action-metadata.json",
+      "sha256": "4d1fce5cef188fbc367eee35cf9ee50626bf9743c7c8f4dfc4c84b0ea19b7714",
+      "checks": 7581,
+      "scope": "Complete labels for 989 actions and 329 traits; every action section/order, root daily/recharge/rest/form qualifier and legendary-use cost. Full names preserve non-form equipment prerequisites. Body/nested-spell constraints remain verbatim in the independently compared full descriptions; null metadata is not unlimited use."
+    },
+    {
+      "path": "docs/content/s03-weapon-parity.json",
+      "sha256": "501e361f386d895dad2732ccec81dc7aa1c520767a47d00194f6e41b4e60e86e",
+      "checks": 520,
+      "scope": "All 38 printed weapon rows: damage, simple/martial, document-inherited range units, ranges, item price/weight, complete property/mastery assignments and details; complete property/mastery prose. All 13 armor rows: AC/base/Dex/cap, strength, stealth and item cost/weight. Does not certify other equipment or enclosing introduction."
+    },
+    {
+      "path": "docs/content/s03-equipment-definitions.json",
+      "sha256": "b6ecd181f66c17ec2a1a4905aea3e621055069c8c1a85faf88307cd00ebd5f00",
+      "checks": 99,
+      "scope": "All 99 indexed printed tool/adventuring-gear definition bodies, including internal tables. Does not certify separate catalogue prices/weights, vehicles or enclosing general equipment rules."
+    },
+    {
+      "path": "docs/content/s03-origin-definitions.json",
+      "sha256": "d8a7be90e2f1fac04e313a129613216eae04e314a08d8274ef72d8c0a6be60af",
+      "checks": 269,
+      "scope": "Complete 4 background, 9 species and 17 feat definitions and all mapped child descriptions/names, including physically reconstructed lineage/ancestry tables; all feat type/prerequisite fields. Full parent definitions preserve unprojected creature-type and header prose. Does not certify character-creation or class rules."
+    },
+    {
+      "path": "docs/content/s03-class-definitions.json",
+      "sha256": "a112d954275007788ecd95c1125fb8071f367e064008570c8777fbd630088b71",
+      "checks": 522,
+      "scope": "All 232 indexed level-feature bodies and initial grants; all 12 core-trait tables and base-class primary abilities/saves/hit dice; all 8 complete class spell lists and both Metamagic/Invocation option sections. Main progression tables are physically excluded for separate numeric/table audits. Remaining column placeholders, repeated grant levels, class/general creation prose and the Paladin oath sidebar are not certified by this report."
+    },
+    {
+      "path": "docs/content/s03-general-definitions.json",
+      "sha256": "9fb880d7d3abce5244dce43a613856543e01c66974af2c3a8d00237cf135fe1e",
+      "checks": 184,
+      "scope": "All 11 retained general ruleset introductions, 56 playing/creation rule bodies and heading/index metadata; complete 26 tables and ten sidebars; five omitted general sections/language definitions. Full fragment coverage across printed pages 5–27; title-only chapter labels carry no omitted prose. No missing section or unparsed fragment is silently approved."
+    },
+    {
+      "path": "docs/content/s03-magic-definitions.json",
+      "sha256": "3802d6b0aea4129059c05cfb1a2d5446de33f87a3fa5cc68b3f71c7f6a9d2b90",
+      "checks": 2883,
+      "scope": "Complete bodies and printed metadata headers of all 258 indexed magic-item definitions, including all retained legal variant rows and generic Item families. Structured variable-rarity/base-item/properties and default physical statistics require their own comparison."
+    },
+    {
+      "path": "docs/content/s03-magic-metadata.json",
+      "sha256": "bfad79bb55e13edda9501f573b8f8ea67219d4b0341435e6ea95a9cec1f87c03",
+      "checks": 10872,
+      "scope": "All retained valid MagicItem rarity branches, legal concrete armor/weapon bindings, normal-form weight and object statistics. Generic selections and publication-absent physical values stay null. Prices are not falsely reported as zero; advisory rarity values and base-cost/consumable rules remain separate published rules."
+    },
+    {
+      "path": "docs/content/s03-class-progression.json",
+      "sha256": "2bf0543adf2eb74bcf09aafed9d0676b1b1a5541244627d9fb334bf5b3e2d814",
+      "checks": 5443,
+      "scope": "Independent complete 12 progression tables, every column placeholder and sparse grant cell, repeated/subclass/support grant inventories, 24 class/subclass introductions and entry instructions, Paladin oath sidebar and caster progression descriptors."
+    },
+    {
+      "path": "docs/content/s03-equipment-catalogue.json",
+      "sha256": "a5757044733c2ac4275e01ffe662fed124762bcc379a8ac794fb36fc74ccd2fa",
+      "checks": 2480,
+      "scope": "Remaining equipment price/weight catalogue, tool variant clauses, vehicle/mount capacities and statistics, all service prices and available definitions, plus omitted Arcane Focus variants. Weapon/armor prices are independently covered by the weapon report; general chapter prose and non-price item projections require separate review."
+    },
+    {
+      "path": "docs/content/s03-enclosing-rules.json",
+      "sha256": "d1f9b346fa07bb9d1823c4666307dfdbb27b9d80fe3a9fc6a54db53b149c28e3",
+      "checks": 173,
+      "scope": "Complete printed pages 89–106, 176–208 and 254–257 as six attributed reference definitions; all indexed glossary/toolbox/crafting excerpt bodies, including physical table cells, remain separately addressable. These references preserve general rules and qualifications that do not fit individual entity fields."
+    },
+    {
+      "path": "docs/content/s03-shared-lookups.json",
+      "sha256": "401a4de0c60c771e38e40cc711d0e006abaafd66f1b1ab0e3bba632615437ec4",
+      "checks": 203,
+      "scope": "All 75 authoritative 2024 ability/alignment/condition/creature-type/damage-type/skill descriptions; shared ability summaries, skill abilities, school summaries, size spaces/hit dice/order/unit inheritance and language classifications/descriptions/script/secrecy fields."
+    },
+    {
+      "path": "docs/content/s03-spell-projections.json",
+      "sha256": "a622a8d0a4bc83333e1875b9e30491c2849f3bfcb530c3ca171561e79c80ad83",
+      "checks": 3051,
+      "scope": "Every base spell target/origin index, legacy selection/projectile count, named saving-throw projection, attack-roll requirement, primary dice index, dealt-damage types and published standard geometry. These projections do not execute mechanics or replace full conditional/alternative target/effect rules."
+    },
+    {
+      "path": "docs/content/s03-spell-override-completeness.json",
+      "sha256": "6775977074ba91a8c639f92a25dab6c5a84885ba844a2d326671de9c0e7df17f",
+      "checks": 4774,
+      "scope": "Every one of the six nullable scalar fields in all 682 options, including missing required overrides and correct inheritance; complete printed upgrade text in every option; all 124 upgrade families explicitly accounted for, including eleven non-scalar/secondary-component families. Branch, projectile and additional-damage indexing never replaces full rules or executes mechanics."
+    }
+  ],
+  "crossReferenceCount": 45,
+  "crossReferences": [
+    {
+      "entry": "srd-2024_finesse-wp_making-an-attack_srd-2024_combat_making-an-attack",
+      "anchor": "Making an Attack",
+      "sourceModel": "api_v2.weaponproperty",
+      "sourceKey": "srd-2024_finesse-wp",
+      "targetModel": "api_v2.rule",
+      "targetKey": "srd-2024_combat_making-an-attack"
+    },
+    {
+      "entry": "srd-2024_nick-mastery_light_srd-2024_light-wp",
+      "anchor": "Light",
+      "sourceModel": "api_v2.weaponproperty",
+      "sourceKey": "srd-2024_nick-mastery",
+      "targetModel": "api_v2.weaponproperty",
+      "targetKey": "srd-2024_light-wp"
+    },
+    {
+      "entry": "srd-2024_necklace-of-fireballs_srd-2024_fireball",
+      "anchor": "Fireball",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_necklace-of-fireballs",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_fireball"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_fireball",
+      "anchor": "Fireball",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_fireball"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_detect-magic",
+      "anchor": "Detect Magic",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_detect-magic"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_detect-thoughts",
+      "anchor": "Detect Thoughts",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_detect-thoughts"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_dispel-magic",
+      "anchor": "Dispel Magic",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_dispel-magic"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_invisibility",
+      "anchor": "Invisibility",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_invisibility"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_lightning-bolt",
+      "anchor": "Lightning Bolt",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_lightning-bolt"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_mage-hand",
+      "anchor": "Mage Hand",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_mage-hand"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_prestidigitation",
+      "anchor": "Prestidigitation",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_prestidigitation"
+    },
+    {
+      "entry": "srd-2024_lich_spellcasting_srd-2024_animate-dead",
+      "anchor": "Animate Dead",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_animate-dead"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_dimension-door",
+      "anchor": "Dimension Door",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_dimension-door"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_plane-shift",
+      "anchor": "Plane Shift",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_plane-shift"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_chain-lightning",
+      "anchor": "Chain Lightning",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_chain-lightning"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_finger-of-death",
+      "anchor": "Finger of Death",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_finger-of-death"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_power-word-kill",
+      "anchor": "Power Word Kill",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_power-word-kill"
+    },
+    {
+      "entry": "srd-2024_lich_srd-2024_scrying",
+      "anchor": "Scrying",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_spellcasting",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_scrying"
+    },
+    {
+      "entry": "srd-2024_lich_protective-magic_srd-2024_counterspell",
+      "anchor": "Counterspell",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_protective-magic",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_counterspell"
+    },
+    {
+      "entry": "srd-2024_lich_protective-magic_srd-2024_shield",
+      "anchor": "Shield",
+      "sourceModel": "api_v2.creatureaction",
+      "sourceKey": "srd-2024_lich_protective-magic",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_shield"
+    },
+    {
+      "entry": "srd-2024_finger-of-death_srd-2024_zombie",
+      "anchor": "Zombie",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_finger-of-death",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_zombie"
+    },
+    {
+      "entry": "srd-2024_figurine-of-wondrous-power-ivory-goats_srd-2024_giant-goat",
+      "anchor": "Giant Goat",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_figurine-of-wondrous-power-ivory-goats",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_giant-goat"
+    },
+    {
+      "entry": "srd-2024_figurine-of-wondrous-power-ivory-goats_srd-2024_riding-horse",
+      "anchor": "Riding Horse",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_figurine-of-wondrous-power-ivory-goats",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_riding-horse"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_poison-spray",
+      "anchor": "Poison Spray",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_poison-spray"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_chill-touch",
+      "anchor": "Chill Touch",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_chill-touch"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_fire-bolt",
+      "anchor": "Fire Bolt",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_fire-bolt"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_ray-of-sickness",
+      "anchor": "Ray of Sickness",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_ray-of-sickness"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_false-life",
+      "anchor": "False Life",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_false-life"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_hellish-rebuke",
+      "anchor": "Hellish Rebuke",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_hellish-rebuke"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_hold-person",
+      "anchor": "Hold Person",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_hold-person"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_ray-of-enfeeblement",
+      "anchor": "Ray of Enfeeblement",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_ray-of-enfeeblement"
+    },
+    {
+      "entry": "srd-2024_tiefling_fiendish-legacy_srd-2024_darkness",
+      "anchor": "Darkness",
+      "sourceModel": "api_v2.speciestrait",
+      "sourceKey": "srd-2024_tiefling_fiendish-legacy",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_darkness"
+    },
+    {
+      "entry": "srd-2024_animate-dead_srd-2024_zombie",
+      "anchor": "Zombie",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_animate-dead",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_zombie"
+    },
+    {
+      "entry": "srd-2024_animate-dead_srd-2024_skeleton",
+      "anchor": "Skeleton",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_animate-dead",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_skeleton"
+    },
+    {
+      "entry": "srd-2024_create-undead_srd-2024_ghoul",
+      "anchor": "Ghoul",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_create-undead",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_ghoul"
+    },
+    {
+      "entry": "srd-2024_create-undead_srd-2024_wight",
+      "anchor": "Wights",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_create-undead",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_wight"
+    },
+    {
+      "entry": "srd-2024_create-undead_srd-2024_mummy",
+      "anchor": "Mummies",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_create-undead",
+      "targetModel": "api_v2.creature",
+      "targetKey": "srd-2024_mummy"
+    },
+    {
+      "entry": "srd-2024_fighter_epic-boon_srd-2024_boon-of-combat-prowess",
+      "anchor": "Boon of Combat Prowess",
+      "sourceModel": "api_v2.classfeature",
+      "sourceKey": "srd-2024_fighter_epic-boon",
+      "targetModel": "api_v2.feat",
+      "targetKey": "srd-2024_boon-of-combat-prowess"
+    },
+    {
+      "entry": "srd-2024_fighter_fighting-style_srd-2024_defense",
+      "anchor": "Defense",
+      "sourceModel": "api_v2.classfeature",
+      "sourceKey": "srd-2024_fighter_fighting-style",
+      "targetModel": "api_v2.feat",
+      "targetKey": "srd-2024_defense"
+    },
+    {
+      "entry": "srd-2024_acolyte_feat_srd-2024_magic-initiate",
+      "anchor": "Magic Initiate",
+      "sourceModel": "api_v2.backgroundbenefit",
+      "sourceKey": "srd-2024_acolyte_feat",
+      "targetModel": "api_v2.feat",
+      "targetKey": "srd-2024_magic-initiate"
+    },
+    {
+      "entry": "srd-2024_antipathysympathy_srd-2024_frightened",
+      "anchor": "Frightened",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_antipathysympathy",
+      "targetModel": "api_v2.conditiondescription",
+      "targetKey": "srd-2024_frightened"
+    },
+    {
+      "entry": "srd-2024_antipathysympathy_srd-2024_charmed",
+      "anchor": "Charmed",
+      "sourceModel": "api_v2.spell",
+      "sourceKey": "srd-2024_antipathysympathy",
+      "targetModel": "api_v2.conditiondescription",
+      "targetKey": "srd-2024_charmed"
+    },
+    {
+      "entry": "srd-2024_ring-of-telekinesis_srd-2024_telekinesis",
+      "anchor": "Telekinesis",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_ring-of-telekinesis",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_telekinesis"
+    },
+    {
+      "entry": "srd-2024_command_srd-2024_wand-of-fear",
+      "anchor": "Command",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_wand-of-fear",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_command"
+    },
+    {
+      "entry": "srd-2024_fear_srd-2024_wand-of-fear",
+      "anchor": "Fear",
+      "sourceModel": "api_v2.magicitem",
+      "sourceKey": "srd-2024_wand-of-fear",
+      "targetModel": "api_v2.spell",
+      "targetKey": "srd-2024_fear"
+    }
+  ],
+  "classScopeClosure": {
+    "columnFeatures": 98,
+    "repeatedAndSubclassGrants": true,
+    "introductions": 24,
+    "paladinOathSidebarPage": 54
+  },
+  "projectionPolicy": "Legacy spell fields are non-executable indexes of primary selection/origin, printed primary dice or damage component, explicitly named dealt damage types and geometry. Counts can represent maximum selections, projectiles or creation-branch units. Multiple saves/geometries and variable counts remain qualified by full prose; null never supplies an invented scalar. All 682 variants retain complete printed upgrade rules. F05 owns executable effects and eligibility.",
+  "exclusionPolicy": "All 6887 originals retained; eleven invalid published variants remain inspectable and unavailable. Fifteen image placeholders are excluded. Existing A02 deferrals and fractional-price valuation boundaries remain explicit. No live world entities are installed.",
+  "helpers": [
+    {
+      "path": "data/corrections/srd-5.2.1/verify.py",
+      "sha256": "7a84255ac001857b1dfd854a99d0ddbb81e01f9e66e4360909c056db5faf3daa"
+    },
+    {
+      "path": "docs/content/audit-class-definitions.py",
+      "sha256": "e5efd68c927a7ae49b1ac303cf4147899eb159b318c6887ea79131458a93eabd"
+    },
+    {
+      "path": "docs/content/audit-class-progression.py",
+      "sha256": "100ca3e9f35ad1fc8d09a3181f2aa46d3428b1ea887b11c3ab58fac153464571"
+    },
+    {
+      "path": "docs/content/audit-creature-action-metadata.py",
+      "sha256": "0df3c762c45bf40f8d5314194c39d196235dfb1f06c3efffe99a6344ffc88f54"
+    },
+    {
+      "path": "docs/content/audit-creature-attacks.py",
+      "sha256": "7537a551114efe73f8a44b0c05dea41dc9631ba230be2e5c3568bf5de6380e8f"
+    },
+    {
+      "path": "docs/content/audit-creature-definitions.py",
+      "sha256": "c853ed923125063edd2da2f70d31c0754d81683d0f7f4fb481b8bd06d5b6580f"
+    },
+    {
+      "path": "docs/content/audit-creature-parity.py",
+      "sha256": "762be1d50f9bf4673a29cb8333c317ad329741179e4ee03f85e5aa8bec1c3075"
+    },
+    {
+      "path": "docs/content/audit-enclosing-rules.py",
+      "sha256": "68aa9e96fc98c92290f51befb36aeaf0973bc46bd9b1795ba1d0b914306f763e"
+    },
+    {
+      "path": "docs/content/audit-equipment-catalogue.py",
+      "sha256": "cb01fa0f564ccef915d46774e9a057704951a1d211fe99d01ded6bb6cca04f56"
+    },
+    {
+      "path": "docs/content/audit-equipment-definitions.py",
+      "sha256": "541235ea69f9e5ef56f34bc8d6cd409a251a0852d673ca6e82063767d554c7da"
+    },
+    {
+      "path": "docs/content/audit-general-definitions.py",
+      "sha256": "72a76fa083d4f9d226f63a90e925b40668856762e4ce5b225279ebb9a1b54120"
+    },
+    {
+      "path": "docs/content/audit-magic-definitions.py",
+      "sha256": "6ac068988617f6ded19144a1a3c501a4fd7db1ab907a950c28f4265cc892f5fd"
+    },
+    {
+      "path": "docs/content/audit-magic-metadata.py",
+      "sha256": "a2056e32423ea80421e9067106d624804079b439b8f279536eb469d8bf5a45e5"
+    },
+    {
+      "path": "docs/content/audit-origin-definitions.py",
+      "sha256": "dc2f21fd108c4a68630019fbfb04151b6b34165c89fc50fcc74d7afab4d9cb82"
+    },
+    {
+      "path": "docs/content/audit-shared-lookups.py",
+      "sha256": "207549530bc6a57514cef2aaab0dda952a4111c41a2f50b6143583fdaf9ada21"
+    },
+    {
+      "path": "docs/content/audit-snapshot.py",
+      "sha256": "17cd0f6c1836352e980296a356dc937b9f3500d220e0b77f91b126d8a2d91b8f"
+    },
+    {
+      "path": "docs/content/audit-spell-definitions.py",
+      "sha256": "8bf3b783c84b1509cff6889a94c23425bb504dca0539049e444033ba1a480cc8"
+    },
+    {
+      "path": "docs/content/audit-spell-options.py",
+      "sha256": "0c30b2ccc79849533b87cdf2b67ef25c93f4caf32d19736769282e15dd101dde"
+    },
+    {
+      "path": "docs/content/audit-spell-override-completeness.py",
+      "sha256": "0277b4c49ddc55a574f79653c4806d28770c611e12180bf248236e22ac0094c6"
+    },
+    {
+      "path": "docs/content/audit-spell-parity.py",
+      "sha256": "eae58cffe2810b9c0d774c6199ac7bce4abaca7884d658c838b04a75e5ab2758"
+    },
+    {
+      "path": "docs/content/audit-spell-projections.py",
+      "sha256": "2363ed2af4715401f229f0b142d6d9c483330e3ba38ac6fe78fcf996129a5513"
+    },
+    {
+      "path": "docs/content/audit-weapon-parity.py",
+      "sha256": "100be3f552203e16cfe637fa17e099fb95e97fda55b8a497e68bf8b05c89f0b6"
+    },
+    {
+      "path": "docs/content/complete-parity-review.py",
+      "sha256": "6ed853ae9b963903d5c14afc1dfcfd06737e7333f83b8adee45e22b7599ffb6f"
+    },
+    {
+      "path": "docs/content/pdf-parity-common.py",
+      "sha256": "183cd563eee3e11ee54ff9269484470bc3ed05b6a47b6272c1e21fabb613e390"
+    },
+    {
+      "path": "docs/content/pdf-tables.py",
+      "sha256": "d5f0839f9c9d0eb96e902658a7d3f245271bde92e83bc5afa89822150c517584"
+    }
+  ]
+}

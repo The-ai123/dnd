@@ -1,4 +1,10 @@
-# S01 source acquisition and audit
+# Content source acquisition, audit and normalization
+
+S03 source review and the production offline seed are accepted. The artifact contains **7,107 records across 46 models**, 99 files and 105,449,086 bytes. See [S03 acceptance and build/load contract](../contracts/S03.md), [production bundle report](s03-bundle-report.json), [complete source review](S03_PARITY_REVIEW.md) and [hash-bound attestation](baseline-review.json).
+
+Twenty source reports provide **76,459 passing comparisons**, with all 45 generic cross-reference anchors resolved. Adapter `open5e/srd-2024@9` and overlay `srd-5.2.1@12` preserve 6,887 original rows and supply 15,374 guarded overlays, 403 annotations and 220 attributed additions. Eleven invalid weapon variants remain unavailable. Source evidence uses UTF-8/LF; clean-filter byte preservation is verified.
+
+The [S02 adapter contract](../contracts/S02.md) and [correction register](../../data/corrections/srd-5.2.1/README.md) describe normalization and provenance. The real default production build/load gate passes. Durable installation and editor integration belong to C07/D01; executable mechanics and their coverage flags remain F05 work.
 
 Start with [S01_HANDOFF.md](S01_HANDOFF.md), [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md), [SRD_5.2.1_AUDIT.md](SRD_5.2.1_AUDIT.md), and [ATTRIBUTION.md](ATTRIBUTION.md).
 

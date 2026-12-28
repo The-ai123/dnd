@@ -1,0 +1,2042 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "e69ac13b49dae6a9d84abf38fc674fe1db5b392b",
+  "pdfSha256": "8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87",
+  "correctionFileSha256": "47713952c16a4dfe579934b4f03a9f036bc8dac22dc45d43e4f0538cacf894c0",
+  "scope": "All 75 authoritative 2024 ability/alignment/condition/creature-type/damage-type/skill descriptions; shared ability summaries, skill abilities, school summaries, size spaces/hit dice/order/unit inheritance and language classifications/descriptions/script/secrecy fields.",
+  "checkCount": 203,
+  "checks": [
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_cha",
+      "field": "desc",
+      "observed": "Confidence, poise, and charm",
+      "expected": "Confidence, poise, and charm",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_con",
+      "field": "desc",
+      "observed": "Health and stamina",
+      "expected": "Health and stamina",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_dex",
+      "field": "desc",
+      "observed": "Agility, reflexes, and balance",
+      "expected": "Agility, reflexes, and balance",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_int",
+      "field": "desc",
+      "observed": "Reasoning and memory",
+      "expected": "Reasoning and memory",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_str",
+      "field": "desc",
+      "observed": "Physical might",
+      "expected": "Physical might",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.abilitydescription",
+      "entry": "srd-2024_wis",
+      "field": "desc",
+      "observed": "Perceptiveness and mental fortitude",
+      "expected": "Perceptiveness and mental fortitude",
+      "page": 5,
+      "basis": "Literal Ability Descriptions table",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "cha",
+      "field": "short_desc",
+      "observed": "Confidence, poise, and charm",
+      "expected": "Confidence, poise, and charm",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "con",
+      "field": "short_desc",
+      "observed": "Health and stamina",
+      "expected": "Health and stamina",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "dex",
+      "field": "short_desc",
+      "observed": "Agility, reflexes, and balance",
+      "expected": "Agility, reflexes, and balance",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "int",
+      "field": "short_desc",
+      "observed": "Reasoning and memory",
+      "expected": "Reasoning and memory",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "str",
+      "field": "short_desc",
+      "observed": "Physical might",
+      "expected": "Physical might",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.ability",
+      "entry": "wis",
+      "field": "short_desc",
+      "observed": "Perceptiveness and mental fortitude",
+      "expected": "Perceptiveness and mental fortitude",
+      "page": 5,
+      "basis": "Authoritative 2024 ability summary replaces shared older-edition prose",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_acrobatics",
+      "field": "desc",
+      "observed": "Stay on your feet in a tricky situation, or perform an acrobatic stunt.",
+      "expected": "Stay on your feet in a tricky situation, or perform an acrobatic stunt.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_animal-handling",
+      "field": "desc",
+      "observed": "Calm or train an animal, or get an animal to behave in a certain way.",
+      "expected": "Calm or train an animal, or get an animal to behave in a certain way.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_arcana",
+      "field": "desc",
+      "observed": "Recall lore about spells, magic items, and the planes of existence.",
+      "expected": "Recall lore about spells, magic items, and the planes of existence.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_athletics",
+      "field": "desc",
+      "observed": "Jump farther than normal, stay afloat in rough water, or break something.",
+      "expected": "Jump farther than normal, stay afloat in rough water, or break something.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_deception",
+      "field": "desc",
+      "observed": "Tell a convincing lie, or wear a disguise convincingly.",
+      "expected": "Tell a convincing lie, or wear a disguise convincingly.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_history",
+      "field": "desc",
+      "observed": "Recall lore about historical events, people, nations, and cultures.",
+      "expected": "Recall lore about historical events, people, nations, and cultures.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_insight",
+      "field": "desc",
+      "observed": "Discern a person's mood and intentions.",
+      "expected": "Discern a person’s mood and intentions.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_intimidation",
+      "field": "desc",
+      "observed": "Awe or threaten someone into doing what you want.",
+      "expected": "Awe or threaten someone into doing what you want.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_investigation",
+      "field": "desc",
+      "observed": "Find obscure information in books, or deduce how something works.",
+      "expected": "Find obscure information in books, or deduce how something works.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_medicine",
+      "field": "desc",
+      "observed": "Diagnose an illness, or determine what killed the recently slain.",
+      "expected": "Diagnose an illness, or determine what killed the recently slain.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_nature",
+      "field": "desc",
+      "observed": "Recall lore about terrain, plants, animals, and weather.",
+      "expected": "Recall lore about terrain, plants, animals, and weather.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_perception",
+      "field": "desc",
+      "observed": "Using a combination of senses, notice something that's easy to miss.",
+      "expected": "Using a combination of senses, notice something that’s easy to miss.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_performance",
+      "field": "desc",
+      "observed": "Act, tell a story, perform music, or dance.",
+      "expected": "Act, tell a story, perform music, or dance.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_persuasion",
+      "field": "desc",
+      "observed": "Honestly and graciously convince someone of something.",
+      "expected": "Honestly and graciously convince someone of something.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_religion",
+      "field": "desc",
+      "observed": "Recall lore about gods, religious rituals, and holy symbols.",
+      "expected": "Recall lore about gods, religious rituals, and holy symbols.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_sleight-of-hand",
+      "field": "desc",
+      "observed": "Pick a pocket, conceal a handheld object, or perform legerdemain.",
+      "expected": "Pick a pocket, conceal a handheld object, or perform legerdemain.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_stealth",
+      "field": "desc",
+      "observed": "Escape notice by moving quietly and hiding behind things.",
+      "expected": "Escape notice by moving quietly and hiding behind things.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skilldescription",
+      "entry": "srd-2024_survival",
+      "field": "desc",
+      "observed": "Follow tracks, forage, find a trail, or avoid natural hazards.",
+      "expected": "Follow tracks, forage, find a trail, or avoid natural hazards.",
+      "page": 9,
+      "basis": "Complete printed skill example-use cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "acrobatics",
+      "field": "ability",
+      "observed": "dex",
+      "expected": "dex",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "animal-handling",
+      "field": "ability",
+      "observed": "wis",
+      "expected": "wis",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "arcana",
+      "field": "ability",
+      "observed": "int",
+      "expected": "int",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "athletics",
+      "field": "ability",
+      "observed": "str",
+      "expected": "str",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "deception",
+      "field": "ability",
+      "observed": "cha",
+      "expected": "cha",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "history",
+      "field": "ability",
+      "observed": "int",
+      "expected": "int",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "insight",
+      "field": "ability",
+      "observed": "wis",
+      "expected": "wis",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "intimidation",
+      "field": "ability",
+      "observed": "cha",
+      "expected": "cha",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "investigation",
+      "field": "ability",
+      "observed": "int",
+      "expected": "int",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "medicine",
+      "field": "ability",
+      "observed": "wis",
+      "expected": "wis",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "nature",
+      "field": "ability",
+      "observed": "int",
+      "expected": "int",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "perception",
+      "field": "ability",
+      "observed": "wis",
+      "expected": "wis",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "performance",
+      "field": "ability",
+      "observed": "cha",
+      "expected": "cha",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "persuasion",
+      "field": "ability",
+      "observed": "cha",
+      "expected": "cha",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "religion",
+      "field": "ability",
+      "observed": "int",
+      "expected": "int",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "sleight-of-hand",
+      "field": "ability",
+      "observed": "dex",
+      "expected": "dex",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "stealth",
+      "field": "ability",
+      "observed": "dex",
+      "expected": "dex",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.skill",
+      "entry": "survival",
+      "field": "ability",
+      "observed": "wis",
+      "expected": "wis",
+      "page": 9,
+      "basis": "Printed default skill ability; situational alternatives remain in general rules",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_chaotic-evil",
+      "field": "desc",
+      "observed": "Chaotic Evil creatures act with arbitrary violence, spurred by their hatred or bloodlust. A villain pursuing schemes of vengeance and havoc is probably Chaotic Evil.",
+      "expected": "Chaotic Evil creatures act\nwith arbitrary violence, spurred by their hatred or\nbloodlust. A villain pursuing schemes of vengeance\nand havoc is probably Chaotic Evil.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_chaotic-good",
+      "field": "desc",
+      "observed": "Chaotic Good creatures act as their conscience directs with little regard for what others expect. A rebel who waylays a cruel baron's tax collectors and uses the stolen money to help the poor is probably Chaotic Good.",
+      "expected": "Chaotic Good creatures act as\ntheir conscience directs with little regard for what\nothers expect. A rebel who waylays a cruel baron’s\ntax collectors and uses the stolen money to help the\npoor is probably Chaotic Good.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_chaotic-neutral",
+      "field": "desc",
+      "observed": "Chaotic Neutral creatures follow their whims, valuing their personal freedom above all else. A scoundrel who wanders the land living by their wits is probably Chaotic Neutral.",
+      "expected": "Chaotic Neutral creatures\nfollow their whims, valuing their personal freedom\nabove all else. A scoundrel who wanders the land\nliving by their wits is probably Chaotic Neutral.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_lawful-evil",
+      "field": "desc",
+      "observed": "Lawful Evil creatures methodically take what they want within the limits of a code of tradition, loyalty, or order. An aristocrat exploiting citizens while scheming for power is probably Lawful Evil.",
+      "expected": "Lawful Evil creatures methodically take what they want within the limits of a code\nof tradition, loyalty, or order. An aristocrat exploiting citizens while scheming for power is probably\nLawful Evil.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_lawful-good",
+      "field": "desc",
+      "observed": "Lawful Good creatures endeavor to do the right thing as expected by society. Someone who fights injustice and protects the innocent without hesitation is probably Lawful Good.",
+      "expected": "Lawful Good creatures endeavor to do the right thing as expected by society.\nSomeone who fights injustice and protects the innocent without hesitation is probably Lawful Good.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_lawful-neutral",
+      "field": "desc",
+      "observed": "Lawful Neutral individuals act in accordance with law, tradition, or personal codes. Someone who follows a disciplined rule of life and isn't swayed either by the demands of those in need or by the temptations of evil is probably Lawful Neutral.",
+      "expected": "Lawful Neutral individuals\nact in accordance with law, tradition, or personal\ncodes. Someone who follows a disciplined rule of\nlife—and isn’t swayed either by the demands of\nthose in need or by the temptations of evil—is probably Lawful Neutral.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_neutral",
+      "field": "desc",
+      "observed": "Neutral is the alignment of those who prefer to avoid moral questions and don't take sides, doing what seems best at the time. Someone who's bored by moral debate is probably Neutral.",
+      "expected": "Neutral is the alignment of those who\nprefer to avoid moral questions and don’t take sides,\ndoing what seems best at the time. Someone who’s\nbored by moral debate is probably Neutral.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_neutral-evil",
+      "field": "desc",
+      "observed": "Neutral Evil is the alignment of those who are untroubled by the harm they cause as they pursue their desires. A criminal who robs and murders as they please is probably Neutral Evil.",
+      "expected": "Neutral Evil is the alignment of\nthose who are untroubled by the harm they cause as\nthey pursue their desires. A criminal who robs and\nmurders as they please is probably Neutral Evil.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.alignmentdescription",
+      "entry": "srd-2024_neutral-good",
+      "field": "desc",
+      "observed": "Neutral Good creatures do the best they can, working within rules but not feeling bound by them. A kindly person who helps others according to their needs is probably Neutral Good.",
+      "expected": "Neutral Good creatures do the\nbest they can, working within rules but not feeling\nbound by them. A kindly person who helps others\naccording to their needs is probably Neutral Good.",
+      "page": 21,
+      "basis": "Complete independently bounded alignment paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_blinded",
+      "field": "desc",
+      "observed": "While you have the Blinded condition, you experience the following effects.\n * Can’t See. You can’t see and automatically fail any ability check that requires sight.\n * Attacks Affected. Attack rolls against you have Advantage, and your attack rolls have Disadvantage.",
+      "expected": "While you have the Blinded condition, you experience the following effects.\nCan’t See.\nYou can’t see and automatically fail any\nability check that requires sight.\nAttacks Affected.\nAttack rolls against you have\nAdvantage, and your attack rolls have Disadvantage.",
+      "page": 177,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_charmed",
+      "field": "desc",
+      "observed": "While you have the Charmed condition, you experience the following effects. \n* Can’t Harm the Charmer. You can’t attack the charmer or target the charmer with damaging abilities or magical effects. \n* Social Advantage. The charmer has Advantage on any ability check to interact with you socially.",
+      "expected": "While you have the Charmed condition, you experience the following effects.\nCan’t Harm the Charmer.\nYou can’t attack the\ncharmer or target the charmer with damaging abilities or magical effects.\nSocial Advantage.\nThe charmer has Advantage on\nany ability check to interact with you socially.",
+      "page": 178,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_deafened",
+      "field": "desc",
+      "observed": "While you have the Deafened condition, you experience the following effect.\n* Can’t Hear. You can’t hear and automatically fail any ability check that requires hearing.",
+      "expected": "While you have the Deafened condition, you experience the following effect.\nCan’t Hear.\nYou can’t hear and automatically fail\nany ability check that requires hearing.",
+      "page": 181,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_exhaustion",
+      "field": "desc",
+      "observed": "While you have the Exhaustion condition, you experience the following effects. \n* Exhaustion Levels. This condition is cumulative. Each time you receive it, you gain 1 Exhaustion level. You die if your Exhaustion level is 6.\n* D20 Tests Affected. When you make a D20 Test, the roll is reduced by 2 times your Exhaustion level.\n* Speed Reduced. Your Speed is reduced by a number of feet equal to 5 times your Exhaustion level.\n* Removing Exhaustion Levels. Finishing a Long Rest removes 1 of your Exhaustion levels. When your Exhaustion level reaches 0, the condition ends.",
+      "expected": "While you have the Exhaustion condition, you\nexperience the following effects.\nExhaustion Levels.\nThis condition is cumulative.\nEach time you receive it, you gain 1 Exhaustion\nlevel. You die if your Exhaustion level is 6.\nD20 Tests Affected.\nWhen you make a D20 Test,\nthe roll is reduced by 2 times your Exhaustion level.\nSpeed Reduced.\nYour Speed is reduced by a number of feet equal to 5 times your Exhaustion level.\nRemoving Exhaustion Levels.\nFinishing a Long\nRest removes 1 of your Exhaustion levels. When\nyour Exhaustion level reaches 0, the condition ends.",
+      "page": 181,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_frightened",
+      "field": "desc",
+      "observed": "While you have the Frightened condition, you experience the following effects. \n* Ability Checks and Attacks Affected. You have Disadvantage on ability checks and attack rolls while the source of fear is within line of sight. \n * Can’t Approach. You can’t willingly move closer to the source of fear.",
+      "expected": "While you have the Frightened condition, you experience the following effects.\nAbility Checks and Attacks Affected.\nYou have\nDisadvantage on ability checks and attack rolls\nwhile the source of fear is within line of sight.\nCan’t Approach.\nYou can’t willingly move closer to\nthe source of fear.",
+      "page": 182,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_grappled",
+      "field": "desc",
+      "observed": "While you have the Grappled condition, you experience the following effects. \n* Speed 0. Your Speed is 0 and can’t increase. \n* Attacks Affected. You have Disadvantage on attack rolls against any target other than the grappler. \n* Movable. The grappler can drag or carry you when it moves, but every foot of movement costs it 1 extra foot unless you are Tiny or two or more sizes smaller than it.",
+      "expected": "While you have the Grappled condition, you experience the following effects.\nSpeed 0.\nYour Speed is 0 and can’t increase.\nAttacks Affected.\nYou have Disadvantage on attack rolls against any target other than the grappler.\nMovable.\nThe grappler can drag or carry you\nwhen it moves, but every foot of movement costs it 1\nextra foot unless you are Tiny or two or more sizes\nsmaller than it.",
+      "page": 182,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_incapacitated",
+      "field": "desc",
+      "observed": "While you have the Incapacitated condition, you experience the following effects. \n* Inactive. You can’t take any action, Bonus Action, or Reaction. \n* No Concentration. Your Concentration is broken. \n* Speechless. You can’t speak. \n* Surprised. If you’re Incapacitated when you roll Initiative, you have Disadvantage on the roll.",
+      "expected": "While you have the Incapacitated condition, you experience the following effects.\nInactive.\nYou can’t take any action, Bonus Action,\nor Reaction.\nNo Concentration.\nYour Concentration is broken.\nSpeechless.\nYou can’t speak.\nSurprised.\nIf you’re Incapacitated when you roll\nInitiative, you have Disadvantage on the roll.",
+      "page": 184,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_invisible",
+      "field": "desc",
+      "observed": "While you have the Invisible condition, you experience the following effects. \n* Surprise. If you’re Invisible when you roll Initiative, you have Advantage on the roll. \n* Concealed. You aren’t affected by any effect that requires its target to be seen unless the effect’s creator can somehow see you. Any equipment you are wearing or carrying is also concealed.\n* Attacks Affected. Attack rolls against you have Disadvantage, and your attack rolls have Advantage. If a creature can somehow see you, you don’t gain this benefit against that creature.",
+      "expected": "While you have the Invisible condition, you experience the following effects.\nSurprise.\nIf you’re Invisible when you roll Initiative, you have Advantage on the roll.\nConcealed.\nYou aren’t affected by any effect that\nrequires its target to be seen unless the effect’s creator can somehow see you. Any equipment you are\nwearing or carrying is also concealed.\nAttacks Affected.\nAttack rolls against you have\nDisadvantage, and your attack rolls have Advantage. If a creature can somehow see you, you don’t\ngain this benefit against that creature.",
+      "page": 184,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_paralyzed",
+      "field": "desc",
+      "observed": "While you have the Paralyzed condition, you experience the following effects. \n* Incapacitated. You have the Incapacitated condition. \n* Speed 0. Your Speed is 0 and can’t increase. \n* Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. \n* Attacks Affected. Attack rolls against you have Advantage.\n* Automatic Critical Hits. Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you.",
+      "expected": "While you have the Paralyzed condition, you experience the following effects.\nIncapacitated.\nYou have the Incapacitated\ncondition.\nSpeed 0.\nYour Speed is 0 and can’t increase.\nSaving Throws Affected.\nYou automatically fail\nStrength and Dexterity saving throws.\nAttacks Affected.\nAttack rolls against you have\nAdvantage.\nAutomatic Critical Hits.\nAny attack roll that hits\nyou is a Critical Hit if the attacker is within 5 feet of\nyou.",
+      "page": 186,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_petrified",
+      "field": "desc",
+      "observed": "While you have the Petrified condition, you experience the following effects. \n* Turned to Inanimate Substance. You are transformed, along with any nonmagical objects you are wearing and carrying, into a solid inanimate substance (usually stone). Your weight increases by a factor of ten, and you cease aging. \n* Incapacitated. You have the Incapacitated condition. \n* Speed 0. Your Speed is 0 and can’t increase.\n* Attacks Affected. Attack rolls against you have Advantage. \n* Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. \n* Resist Damage. You have Resistance to all damage. \n* Poison Immunity. You have Immunity to the Poisoned condition.",
+      "expected": "While you have the Petrified condition, you experience the following effects.\nTurned to Inanimate Substance.\nYou are transformed, along with any nonmagical objects you are\nwearing and carrying, into a solid inanimate substance (usually stone). Your weight increases by a\nfactor of ten, and you cease aging.\nIncapacitated.\nYou have the Incapacitated\ncondition.\nSpeed 0.\nYour Speed is 0 and can’t increase.\nAttacks Affected.\nAttack rolls against you have\nAdvantage.\nSaving Throws Affected.\nYou automatically fail\nStrength and Dexterity saving throws.\nResist Damage.\nYou have Resistance to all\ndamage.\nPoison Immunity.\nYou have Immunity to the Poisoned condition.",
+      "page": 186,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_poisoned",
+      "field": "desc",
+      "observed": "While you have the Poisoned condition, you experience the following effect. \n* Ability Checks and Attacks Affected. You have Disadvantage on attack rolls and ability checks.",
+      "expected": "While you have the Poisoned condition, you experience the following effect.\nAbility Checks and Attacks Affected.\nYou have\nDisadvantage on attack rolls and ability checks.",
+      "page": 186,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_prone",
+      "field": "desc",
+      "observed": "While you have the Prone condition, you experience the following effects. \n* Restricted Movement. Your only movement options are to crawl or to spend an amount of movement equal to half your Speed (round down) to right yourself and thereby end the condition. If your Speed is 0, you can’t right yourself. \n* Attacks Affected. You have Disadvantage on attack rolls. An attack roll against you has Advantage if the attacker is within 5 feet of you. Otherwise, that attack roll has Disadvantage.",
+      "expected": "While you have the Prone condition, you experience\nthe following effects.\nRestricted Movement.\nYour only movement options are to crawl or to spend an amount of movement equal to half your Speed (round down) to\nright yourself and thereby end the condition. If your\nSpeed is 0, you can’t right yourself.\nAttacks Affected.\nYou have Disadvantage on attack rolls. An attack roll against you has Advantage\nif the attacker is within 5 feet of you. Otherwise,\nthat attack roll has Disadvantage.",
+      "page": 186,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_restrained",
+      "field": "desc",
+      "observed": "While you have the Restrained condition, you experience the following effects.\n* Speed 0. Your Speed is 0 and can’t increase.\n* Attacks Affected. Attack rolls against you have Advantage, and your attack rolls have Disadvantage. \n* Saving Throws Affected. You have Disadvantage on Dexterity saving throws.",
+      "expected": "While you have the Restrained condition, you experience the following effects.\nSpeed 0.\nYour Speed is 0 and can’t increase.\nAttacks Affected.\nAttack rolls against you have\nAdvantage, and your attack rolls have Disadvantage.\nSaving Throws Affected.\nYou have Disadvantage\non Dexterity saving throws.",
+      "page": 187,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_stunned",
+      "field": "desc",
+      "observed": "While you have the Stunned condition, you experience the following effects. \n* Incapacitated. You have the Incapacitated condition. \n* Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. \n* Attacks Affected. Attack rolls against you have Advantage.",
+      "expected": "While you have the Stunned condition, you experience the following effects.\nIncapacitated.\nYou have the Incapacitated\ncondition.\nSaving Throws Affected.\nYou automatically fail\nStrength and Dexterity saving throws.\nAttacks Affected.\nAttack rolls against you have\nAdvantage.",
+      "page": 189,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.conditiondescription",
+      "entry": "srd-2024_unconscious",
+      "field": "desc",
+      "observed": "While you have the Unconscious condition, you experience the following effects. \n* Inert. You have the Incapacitated and Prone conditions, and you drop whatever you’re holding. When this condition ends, you remain Prone. \n* Speed 0. Your Speed is 0 and can’t increase.\n* Attacks Affected. Attack rolls against you have Advantage. \n* Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. \n* Automatic Critical Hits. Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you. Unaware. You’re unaware of your surroundings.",
+      "expected": "While you have the Unconscious condition, you experience the following effects.\nInert.\nYou have the Incapacitated and Prone\nconditions, and you drop whatever you’re holding.\nWhen this condition ends, you remain Prone.\nSpeed 0.\nYour Speed is 0 and can’t increase.\nAttacks Affected.\nAttack rolls against you have\nAdvantage.\nSaving Throws Affected.\nYou automatically fail\nStrength and Dexterity saving throws.\nAutomatic Critical Hits.\nAny attack roll that hits\nyou is a Critical Hit if the attacker is within 5 feet of\nyou.\nUnaware.\nYou’re unaware of your surroundings.",
+      "page": 191,
+      "basis": "Complete condition definition, excluding adjacent glossary entries",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_aberration",
+      "field": "desc",
+      "observed": "Aberrations are utterly alien beings, such as aboleths and cloakers.",
+      "expected": "Aberrations\nare utterly alien beings, such as aboleths and cloakers.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_beast",
+      "field": "desc",
+      "observed": "Beasts are non-Humanoid natural creatures, like horses and wolves, as well as most giant animals.",
+      "expected": "Beasts\nare non-Humanoid natural creatures, like\nhorses and wolves, as well as most giant animals.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_celestial",
+      "field": "desc",
+      "observed": "Celestials are magical creatures, such as angels and pegasi, with ties to the Upper Planes.",
+      "expected": "Celestials\nare magical creatures, such as angels and\npegasi, with ties to the Upper Planes.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_construct",
+      "field": "desc",
+      "observed": "Constructs are magically created creatures such as homunculi and shield guardians.",
+      "expected": "Constructs\nare magically created creatures such as\nhomunculi and shield guardians.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_dragon",
+      "field": "desc",
+      "observed": "Dragons are scaly beings of ancient origin, such as red dragons and wyverns.",
+      "expected": "Dragons\nare scaly beings of ancient origin, such as\nred dragons and wyverns.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_elemental",
+      "field": "desc",
+      "observed": "Elementals are beings from the Elemental Planes, such as efreet and water elementals.",
+      "expected": "Elementals\nare beings from the Elemental Planes,\nsuch as efreet and water elementals.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_fey",
+      "field": "desc",
+      "observed": "Fey are creatures tied to the Feywild or the forces of nature, such as dryads and goblins.",
+      "expected": "Fey\nare creatures tied to the Feywild or the forces\nof nature, such as dryads and goblins.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_fiend",
+      "field": "desc",
+      "observed": "Fiends are creatures tied to terrifying Lower Planes, such as balors and hell hounds.",
+      "expected": "Fiends\nare creatures tied to terrifying Lower\nPlanes, such as balors and hell hounds.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_giant",
+      "field": "desc",
+      "observed": "Giants are towering beings with humanlike shapes, like fire giants and trolls.",
+      "expected": "Giants\nare towering beings with humanlike shapes,\nlike fire giants and trolls.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_humanoid",
+      "field": "desc",
+      "observed": "Humanoids are people defined by their roles and professions, such as mages, pirates, and warriors. They include members of varied species.",
+      "expected": "Humanoids\nare people defined by their roles and\nprofessions, such as mages, pirates, and warriors.\nThey include members of varied species.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_monstrosity",
+      "field": "desc",
+      "observed": "Monstrosities are unnatural creatures with strange origins, such as mimics and owlbears.",
+      "expected": "Monstrosities\nare unnatural creatures with\nstrange origins, such as mimics and owlbears.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_ooze",
+      "field": "desc",
+      "observed": "Oozes are gelatinous creatures, including black puddings and gelatinous cubes.",
+      "expected": "Oozes\nare gelatinous creatures, including black\npuddings and gelatinous cubes.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_plant",
+      "field": "desc",
+      "observed": "Plants are sentient vegetation and fungal monsters, such as shambling mounds and treants.",
+      "expected": "Plants\nare sentient vegetation and fungal monsters,\nsuch as shambling mounds and treants.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.creaturetypedescription",
+      "entry": "srd-2024_undead",
+      "field": "desc",
+      "observed": "Undead are spirits and the reanimated dead, such as ghosts, vampires, and zombies.",
+      "expected": "Undead\nare spirits and the reanimated dead, such\nas ghosts, vampires, and zombies.",
+      "page": 254,
+      "basis": "Complete printed creature-type paragraph",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_acid",
+      "field": "desc",
+      "observed": "Corrosive liquids, digestive enzymes",
+      "expected": "Corrosive liquids, digestive enzymes",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_bludgeoning",
+      "field": "desc",
+      "observed": "Blunt objects, constriction, falling",
+      "expected": "Blunt objects, constriction, falling",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_cold",
+      "field": "desc",
+      "observed": "Freezing water, icy blasts",
+      "expected": "Freezing water, icy blasts",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_fire",
+      "field": "desc",
+      "observed": "Flames, unbearable heat",
+      "expected": "Flames, unbearable heat",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_force",
+      "field": "desc",
+      "observed": "Pure magical energy",
+      "expected": "Pure magical energy",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_lightning",
+      "field": "desc",
+      "observed": "Electricity",
+      "expected": "Electricity",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_necrotic",
+      "field": "desc",
+      "observed": "Life-draining energy",
+      "expected": "Life-draining energy",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_piercing",
+      "field": "desc",
+      "observed": "Fangs, puncturing objects",
+      "expected": "Fangs, puncturing objects",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_poison",
+      "field": "desc",
+      "observed": "Toxic gas, venom",
+      "expected": "Toxic gas, venom",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_psychic",
+      "field": "desc",
+      "observed": "Mind-rending energy",
+      "expected": "Mind-rending energy",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_radiant",
+      "field": "desc",
+      "observed": "Holy energy, searing radiation",
+      "expected": "Holy energy, searing radiation",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_slashing",
+      "field": "desc",
+      "observed": "Claws, cutting objects",
+      "expected": "Claws, cutting objects",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.damagetypedescription",
+      "entry": "srd-2024_thunder",
+      "field": "desc",
+      "observed": "Concussive sound",
+      "expected": "Concussive sound",
+      "page": 180,
+      "basis": "Literal damage-type example cell",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "abjuration",
+      "field": "desc",
+      "observed": "Prevents or reverses harmful effects",
+      "expected": "Prevents or reverses harmful effects",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "conjuration",
+      "field": "desc",
+      "observed": "Transports creatures or objects",
+      "expected": "Transports creatures or objects",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "divination",
+      "field": "desc",
+      "observed": "Reveals information",
+      "expected": "Reveals information",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "enchantment",
+      "field": "desc",
+      "observed": "Influences minds",
+      "expected": "Influences minds",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "evocation",
+      "field": "desc",
+      "observed": "Channels energy to create effects that are often destructive",
+      "expected": "Channels energy to create effects that are often destructive",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "illusion",
+      "field": "desc",
+      "observed": "Deceives the mind or senses",
+      "expected": "Deceives the mind or senses",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "necromancy",
+      "field": "desc",
+      "observed": "Manipulates life and death",
+      "expected": "Manipulates life and death",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.spellschool",
+      "entry": "transmutation",
+      "field": "desc",
+      "observed": "Transforms creatures or objects",
+      "expected": "Transforms creatures or objects",
+      "page": 105,
+      "basis": "Printed 2024 school typical-effects summary; older shared prose remains only in original source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "gargantuan",
+      "field": "space_diameter",
+      "observed": 20.0,
+      "expected": 20.0,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "gargantuan",
+      "field": "suggested_hit_dice",
+      "observed": "d20",
+      "expected": "d20",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "gargantuan",
+      "field": "rank",
+      "observed": 6,
+      "expected": 6,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "gargantuan",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "huge",
+      "field": "space_diameter",
+      "observed": 15.0,
+      "expected": 15.0,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "huge",
+      "field": "suggested_hit_dice",
+      "observed": "d12",
+      "expected": "d12",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "huge",
+      "field": "rank",
+      "observed": 5,
+      "expected": 5,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "huge",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "large",
+      "field": "space_diameter",
+      "observed": 10.0,
+      "expected": 10.0,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "large",
+      "field": "suggested_hit_dice",
+      "observed": "d10",
+      "expected": "d10",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "large",
+      "field": "rank",
+      "observed": 4,
+      "expected": 4,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "large",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "medium",
+      "field": "space_diameter",
+      "observed": 5.0,
+      "expected": 5.0,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "medium",
+      "field": "suggested_hit_dice",
+      "observed": "d8",
+      "expected": "d8",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "medium",
+      "field": "rank",
+      "observed": 3,
+      "expected": 3,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "medium",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "small",
+      "field": "space_diameter",
+      "observed": 5.0,
+      "expected": 5.0,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "small",
+      "field": "suggested_hit_dice",
+      "observed": "d6",
+      "expected": "d6",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "small",
+      "field": "rank",
+      "observed": 2,
+      "expected": 2,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "small",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "tiny",
+      "field": "space_diameter",
+      "observed": 2.5,
+      "expected": 2.5,
+      "page": 14,
+      "basis": "Literal square combat-space dimensions; body dimensions are not inferred",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "tiny",
+      "field": "suggested_hit_dice",
+      "observed": "d4",
+      "expected": "d4",
+      "page": 255,
+      "basis": "Printed Hit Dice by Size column",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "tiny",
+      "field": "rank",
+      "observed": 1,
+      "expected": 1,
+      "page": 14,
+      "basis": "Printed Tiny through Gargantuan ordering",
+      "matches": true
+    },
+    {
+      "model": "api_v2.size",
+      "entry": "tiny",
+      "field": "distance_unit",
+      "observed": null,
+      "expected": null,
+      "page": 14,
+      "basis": "Core size rows inherit their owning document feet unit",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "abyssal",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Abyssal |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Abyssal |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "abyssal",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "abyssal",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "abyssal",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "celestial",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Celestial |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Celestial |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "celestial",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "celestial",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "celestial",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "common",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| — | Common |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| — | Common |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "common",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "common",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "common",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "deep-speech",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Deep Speech |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Deep Speech |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "deep-speech",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "deep-speech",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "deep-speech",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "draconic",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 2 | Draconic |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 2 | Draconic |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "draconic",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "draconic",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "draconic",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "druidic",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Druidic |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Druidic |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "druidic",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "druidic",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "druidic",
+      "field": "is_secret",
+      "observed": true,
+      "expected": true,
+      "page": 41,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "dwarvish",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 3–4 | Dwarvish |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 3–4 | Dwarvish |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "dwarvish",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "dwarvish",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "dwarvish",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "elvish",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 5–6 | Elvish |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 5–6 | Elvish |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "elvish",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "elvish",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "elvish",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "giant",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 7 | Giant |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 7 | Giant |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "giant",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "giant",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "giant",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "gnomish",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 8 | Gnomish |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 8 | Gnomish |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "gnomish",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "gnomish",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "gnomish",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "goblin",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 9 | Goblin |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 9 | Goblin |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "goblin",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "goblin",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "goblin",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "halfling",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 10–11 | Halfling |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 10–11 | Halfling |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "halfling",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "halfling",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "halfling",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "infernal",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Infernal |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Infernal |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "infernal",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "infernal",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "infernal",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "orc",
+      "field": "desc",
+      "observed": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 12 | Orc |",
+      "expected": "Standard Languages\n| 1d12 | Language |\n| --- | --- |\n| 12 | Orc |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "orc",
+      "field": "is_exotic",
+      "observed": false,
+      "expected": false,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "orc",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "orc",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "primordial",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Primordial* |\n*Primordial includes the Aquan, Auran, Ignan, and Terran dialects.\nCreatures that know one of these dialects can communicate with\nthose that know a different one.",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Primordial* |\n*Primordial includes the Aquan, Auran, Ignan, and Terran dialects.\nCreatures that know one of these dialects can communicate with\nthose that know a different one.",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "primordial",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "primordial",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "primordial",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "sylvan",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Sylvan |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Sylvan |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "sylvan",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "sylvan",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "sylvan",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "thieves-cant",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Thieves’ Cant |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Thieves’ Cant |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "thieves-cant",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "thieves-cant",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "thieves-cant",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "undercommon",
+      "field": "desc",
+      "observed": "Rare Languages\n| Language |\n| --- |\n| Undercommon |",
+      "expected": "Rare Languages\n| Language |\n| --- |\n| Undercommon |",
+      "page": 20,
+      "basis": "Literal current-edition language classification; unsupported older typical-speaker descriptions are retained only in source fields",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "undercommon",
+      "field": "is_exotic",
+      "observed": true,
+      "expected": true,
+      "page": 20,
+      "basis": "Rare versus Standard language list mapped to the legacy classification flag",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "undercommon",
+      "field": "script_language",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "No script assignment is published in these language lists",
+      "matches": true
+    },
+    {
+      "model": "api_v2.language",
+      "entry": "undercommon",
+      "field": "is_secret",
+      "observed": null,
+      "expected": null,
+      "page": 20,
+      "basis": "Druidic is explicitly secret; no unsupported secrecy boolean is inferred for other languages",
+      "matches": true
+    }
+  ],
+  "failures": [],
+  "unresolved": []
+}

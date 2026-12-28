@@ -1,0 +1,3610 @@
+{
+  "formatVersion": 1,
+  "adapterRevision": "open5e/srd-2024@9",
+  "revision": "8527a4fffa4f43d0c7e415481e7e5b200e907e11846fde054a7694c2660661e4",
+  "recordCount": 7107,
+  "rejectedCount": 0,
+  "normalizedSha256": "3141bff134e5e0006e60cd47bc2fd893d8d39cc4bc4bd9604c7a0f08e13158c1",
+  "baselineComplete": true,
+  "classTableRows": 240,
+  "classTablesSha256": "2091338cac20c95d46cd88cc7f73b47d941cfda63f9b9d44b22b163a1aa0ff1e",
+  "categories": {
+    "ability": 6,
+    "abilitydescription": 6,
+    "alignment": 9,
+    "alignmentdescription": 9,
+    "armor": 13,
+    "background": 4,
+    "backgroundbenefit": 20,
+    "characterclass": 24,
+    "classfeature": 352,
+    "classfeatureitem": 1816,
+    "condition": 15,
+    "conditiondescription": 15,
+    "creature": 331,
+    "creatureaction": 989,
+    "creatureactionattack": 390,
+    "creaturetrait": 329,
+    "creaturetype": 14,
+    "creaturetypedescription": 14,
+    "crossreference": 45,
+    "damagetype": 13,
+    "damagetypedescription": 13,
+    "document": 2,
+    "feat": 17,
+    "featbenefit": 35,
+    "gamesystem": 3,
+    "item": 215,
+    "itemcategory": 25,
+    "itemrarity": 6,
+    "language": 24,
+    "license": 3,
+    "magicitem": 775,
+    "publisher": 2,
+    "rule": 228,
+    "ruleset": 21,
+    "service": 30,
+    "size": 6,
+    "skill": 18,
+    "skilldescription": 18,
+    "species": 9,
+    "speciestrait": 51,
+    "spell": 339,
+    "spellcastingoption": 682,
+    "spellschool": 8,
+    "weapon": 38,
+    "weaponproperty": 17,
+    "weaponpropertyassignment": 108
+  },
+  "dataStatus": {
+    "invalid": 11,
+    "mapped": 7096
+  },
+  "scope": {
+    "deferred": 40,
+    "enabled": 6923,
+    "support": 144
+  },
+  "dependencyStatus": {
+    "excluded-image": 15,
+    "resolved": 18959
+  },
+  "diagnosticCounts": {
+    "DEFERRED_BEHAVIOR": 40,
+    "DEFERRED_COMPONENT": 324,
+    "EXCLUDED_IMAGE": 15,
+    "FRACTIONAL_GOLD_REQUIRES_VALUATION": 50,
+    "INVALID_PRINTED_VARIANT": 11,
+    "PROSE_LINK_REQUIRES_REVIEW": 1
+  },
+  "diagnostics": [
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_paladin_oath-of-devotion_holy-nimbus\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_paladin_oath-of-devotion_sacred-weapon\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.featbenefit\",\"srd-2024_boon-of-the-night-spirit_2\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.featbenefit\",\"srd-2024_boon-of-the-night-spirit_3\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_conjure-celestial\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_continual-flame\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_dancing-lights\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_darkness\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_daylight\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_faerie-fire\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_fire-shield\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_flame-blade\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_flaming-sphere\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_light\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_moonbeam\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_prismatic-wall\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_produce-flame\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_shining-smite\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_starry-wisp\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_sunbeam\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_sunburst\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_symbol\"]",
+      "field": "$coverage",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_ranger_feral-senses\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.featbenefit\",\"srd-2024_boon-of-truesight_2\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_dragonborn_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_dwarf_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_dwarf_stonecunning\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_elf_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_gnome_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_orc_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_tiefling_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_arcane-eye\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_blur\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_darkvision\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_faithful-hound\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_illusory-script\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_mirage-arcane\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_mirror-image\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_see-invisibility\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_BEHAVIOR",
+      "record": "[\"api_v2.spell\",\"srd-2024_true-seeing\"]",
+      "field": "$coverage",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.rule\",\"srd-5.2.1_spell-stat-block_animate-objects\"]",
+      "field": "Blindsight",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.rule\",\"srd-5.2.1_spell-stat-block_summon-dragon\"]",
+      "field": "Blindsight",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_hallow\"]",
+      "field": "Darkness",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.rule\",\"srd-5.2.1_spell-stat-block_giant-insect\"]",
+      "field": "Darkvision",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.rule\",\"srd-5.2.1_spell-stat-block_summon-dragon\"]",
+      "field": "Darkvision",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_hallow\"]",
+      "field": "Daylight",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_warlock_eldritch-invocation-options\"]",
+      "field": "Devil's Sight",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_elf_elven-lineage\"]",
+      "field": "Drow Dancing Lights grant",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_elf_elven-lineage\"]",
+      "field": "Drow Darkness grant",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_elf_elven-lineage\"]",
+      "field": "Drow Faerie Fire grant",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_elf_elven-lineage\"]",
+      "field": "Drow extended Darkvision",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_thaumaturgy\"]",
+      "field": "Fire Play illumination changes",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_warlock_eldritch-invocation-options\"]",
+      "field": "Gaze of Two Minds",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.speciestrait\",\"srd-2024_tiefling_fiendish-legacy\"]",
+      "field": "Infernal Darkness grant",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_tiny-hut\"]",
+      "field": "Interior illumination command",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_warlock_eldritch-invocation-options\"]",
+      "field": "One with Shadows",
+      "message": "lighting",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_find-familiar\"]",
+      "field": "Telepathic Connection remote perception",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.spell\",\"srd-2024_private-sanctum\"]",
+      "field": "Vision-blocking security property",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_warlock_eldritch-invocation-options\"]",
+      "field": "Visions of Distant Realms",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.classfeature\",\"srd-2024_warlock_eldritch-invocation-options\"]",
+      "field": "Witch Sight",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-black-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-blue-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-brass-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-bronze-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-copper-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-gold-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-green-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-red-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-silver-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-white-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-black-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-blue-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-brass-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-bronze-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-copper-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-gold-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-green-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-red-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-silver-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-white-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_animated-armor\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_animated-flying-sword\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_animated-rug-of-smothering\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bat\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_black-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_black-pudding\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_blue-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_brass-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bronze-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_constrictor-snake\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_copper-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_crab\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_darkmantle\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_flying-snake\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gelatinous-cube\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-bat\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-centipede\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-constrictor-snake\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-crab\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-fire-beetle\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-scorpion\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-shark\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-venomous-snake\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-wolf-spider\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gold-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gray-ooze\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_green-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_grimlock\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_half-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hunter-shark\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ice-devil\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_killer-whale\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ochre-jelly\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_pseudodragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_purple-worm\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_red-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_reef-shark\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_scorpion\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_shambling-mound\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_shield-guardian\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_shrieker-fungus\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_silver-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-bats\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-crawling-claws\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-insects\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-venomous-snakes\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_tarrasque\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_venomous-snake\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_violet-fungus\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_white-dragon-wyrmling\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-black-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-blue-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-brass-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-bronze-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-copper-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-gold-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-green-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-red-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-silver-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-white-dragon\"]",
+      "field": "blindsight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_aboleth\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-black-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-blue-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-brass-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-bronze-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-copper-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-gold-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-green-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-red-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-silver-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_adult-white-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_air-elemental\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-black-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-blue-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-brass-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-bronze-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-copper-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-gold-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-green-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-red-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-silver-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ancient-white-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ankheg\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_badger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_barbed-devil\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_basilisk\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bearded-devil\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_behir\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_black-bear\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_black-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_blink-dog\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_blue-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bone-devil\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_brass-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bronze-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_brown-bear\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bugbear-stalker\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bugbear-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bulette\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_camel\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_cat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_chain-devil\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_chimera\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_chuul\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_clay-golem\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_cloaker\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_cockatrice\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_copper-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_death-dog\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_deer\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_deva\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_dire-wolf\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_djinni\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_doppelganger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_dragon-turtle\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_dretch\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_drider\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_dryad\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_dust-mephit\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_earth-elemental\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_efreeti\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_elk\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ettercap\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ettin\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_fire-elemental\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_flesh-golem\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_frog\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gargoyle\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ghast\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ghost\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ghoul\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-badger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-elk\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-fly\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-frog\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-goat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-hyena\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-lizard\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-octopus\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-owl\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-rat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-spider\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-toad\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-vulture\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-weasel\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_giant-wolf-spider\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gibbering-mouther\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gnoll-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_goat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_goblin-boss\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_goblin-minion\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_goblin-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gold-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_gorgon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_green-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_green-hag\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_grick\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_griffon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_guardian-naga\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_half-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hell-hound\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hezrou\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hobgoblin-captain\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hobgoblin-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_homunculus\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_horned-devil\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hydra\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_hyena\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ice-mephit\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_imp\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_incubus\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_invisible-stalker\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_iron-golem\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_jackal\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_kobold-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_lamia\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_lemure\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_lion\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_lizard\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_magma-mephit\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_magmin\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_manticore\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_mastiff\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_medusa\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_merrow\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_mimic\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_minotaur-of-baphomet\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_minotaur-skeleton\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_mummy\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_night-hag\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_octopus\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ogre-zombie\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ogre\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_oni\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_otyugh\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_owl\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_owlbear\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_panther\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_phase-spider\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_piranha\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_polar-bear\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_pseudodragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_quasit\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_rat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_red-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_remorhaz\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_roper\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_rust-monster\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_saber-toothed-tiger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_sahuagin-warrior\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_salamander\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_sea-hag\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_shadow\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_shield-guardian\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_silver-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_skeleton\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_specter\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_sphinx-of-wonder\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_spider\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_spirit-naga\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_steam-mephit\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_stirge\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_stone-giant\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_stone-golem\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_storm-giant\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_succubus\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-piranhas\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_swarm-of-rats\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_tiger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_troll-limb\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_troll\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_unicorn\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_vampire-familiar\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_vampire-spawn\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_vampire\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_vrock\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_warhorse-skeleton\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_water-elemental\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_weasel\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_werebear\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_wererat\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_weretiger\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_werewolf\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_white-dragon-wyrmling\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_wight\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_will-o-wisp\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_wolf\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_worg\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_wraith\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_wyvern\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_xorn\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-black-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-blue-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-brass-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-bronze-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-copper-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-gold-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-green-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-red-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-silver-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_young-white-dragon\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_zombie\"]",
+      "field": "darkvision_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_ankheg\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_bulette\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_earth-elemental\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_purple-worm\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_remorhaz\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_xorn\"]",
+      "field": "tremorsense_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_balor\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_couatl\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_erinyes\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_glabrezu\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_kraken\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_lich\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_marilith\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_mummy-lord\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_nalfeshnee\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_pit-fiend\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_planetar\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_rakshasa\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_solar\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_sphinx-of-lore\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_sphinx-of-valor\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "DEFERRED_COMPONENT",
+      "record": "[\"api_v2.creature\",\"srd-2024_storm-giant\"]",
+      "field": "truesight_range",
+      "message": "special-sense",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"blinded\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_blinded",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"charmed\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_charmed",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"deafened\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_deaftened",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"exhaustion\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_exhaustion1",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"frightened\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_frightened",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"grappled\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_grappled",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"incapacitated\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_incapacitated",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"unconscious\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_inconscious",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"invisible\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_invisible",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"paralyzed\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_paralyzed",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"petrified\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_petrified",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"poisoned\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_poisoned",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"prone\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_prone",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"restrained\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_restrained",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "EXCLUDED_IMAGE",
+      "record": "[\"api_v2.condition\",\"stunned\"]",
+      "field": "icon",
+      "message": "api_v2.image:elderberry_stunned",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_basket\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_blanket\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_bucket\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_bullets-sling-20\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_candle\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_club\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_dart\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_feed-per-day\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_flask\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_gaming-set-dice\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_gaming-set-playing-cards\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_greatclub\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_ink-pen\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_javelin\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_jug\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_ladder\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_lamp\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_oil\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_paper\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_parchment\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_pole\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_pouch\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_quarterstaff\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_rations\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_sack\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_signal-whistle\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_sling\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_string\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_tinderbox\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_torch\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-2024_waterskin\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-5.2.1_food-ale-mug\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-5.2.1_food-bread-loaf\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-5.2.1_food-cheese-wedge\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.item\",\"srd-5.2.1_food-wine-bottle-common\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lifestyle-poor\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lifestyle-squalid\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lodging-comfortable\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lodging-modest\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lodging-poor\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_lodging-squalid\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-aristocratic\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-comfortable\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-modest\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-poor\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-squalid\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_meal-wealthy\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_messenger\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_stabling-per-day\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "FRACTIONAL_GOLD_REQUIRES_VALUATION",
+      "record": "[\"api_v2.service\",\"srd-2024_untrained-hireling\"]",
+      "field": "cost",
+      "message": "Source price retained; explicit whole-gold single/bundle valuation required before generation",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-blowgun\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-dart\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-hand-crossbow\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-heavy-crossbow\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-light-crossbow\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-longbow\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-musket\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-pistol\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-shortbow\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_defender-sling\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "INVALID_PRINTED_VARIANT",
+      "record": "[\"api_v2.magicitem\",\"srd-2024_flame-tongue-dart\"]",
+      "field": "$variant",
+      "message": "A02 printed weapon-family reconciliation rejects this base-weapon variant; retained for provenance, unavailable for gameplay",
+      "blocksBaseline": false,
+      "severity": "warning"
+    },
+    {
+      "code": "PROSE_LINK_REQUIRES_REVIEW",
+      "record": "[\"api_v2.license\",\"cc-by-40\"]",
+      "field": "desc",
+      "message": "Markdown links retained as text; not executable dependencies or fetched resources",
+      "blocksBaseline": false,
+      "severity": "warning"
+    }
+  ]
+}

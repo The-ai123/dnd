@@ -1,13 +1,13 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 26, 2026. E01 is integrated with published B06/C05 and B04/B05/B07. Existing local content changes and eighteen tracked deletions are preserved outside publication.
+Updated: December 26, 2026. B06, C05 and E01 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
 
 ## 1. Status rules
 
 Use exactly **To Do**, **Active**, or **Complete** in Status. Eligibility/blockers are separate from status.
 
 - **To Do:** unclaimed or returned for more work. Includes blocked/unapproved tasks; it does not mean ready.
-- **Active:** no new implementation claim by this integration. Preserve the live local S02/S03 work and local content claims.
+- **Active:** one named owner has claimed the task, its prerequisites are Complete, required authorization exists, and exact write paths are recorded in the claim log. Work interrupted before completion remains Active only while a live owner continues it; otherwise return it to To Do with a handoff.
 - **Complete:** acceptance evidence from IMPLEMENTATION_PLAN.md is recorded and reviewed/integrated. Files or partial scaffolds alone do not qualify. A report of completion without evidence does not satisfy downstream dependencies.
 - Record actual owner/agent/chat identity; never invent owners for existing files. A03 ownership and completion evidence are recorded below.
 - Parent tasks spanning several records/features may be split into child tasks before claiming. Enumerate child IDs/dependencies/paths; mark the parent Complete only when every required child and integration check is Complete. Do not let separate agents claim both parent and children simultaneously.
@@ -47,8 +47,8 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`d6678f1`, integrated) | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | Complete | Codex - B07 chat (`codex/b07-document-revisions`) | B04, A05 | Build |
 | B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
-| S02 | Open5e adapter, corrections and normalized content schemas | To Do | — | S01, A02A, A05, B01, B07 | Build |
-| S03 | Reproducible offline bundle, attribution and data regression | To Do | — | S02 | Build |
+| S02 | Open5e adapter, corrections and normalized content schemas | Complete | Codex — S02 chat | S01, A02A, A05, B01, B07 | Build |
+| S03 | Reproducible offline bundle, attribution and data regression | Complete | Codex — S03 completion | S02 | Build |
 | C01 | Consistent snapshot/asset-manifest backups | To Do | — | B03, B04, B08 | Build |
 | C02 | Backup-gated New Session/Restore | To Do | — | C01, B05 | Build |
 | C03 | World archives/import/historical restore into separate worlds | To Do | — | C01, B07, C02 | Build |
@@ -84,20 +84,20 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** no new implementation claim by this integration. Preserve the live local S02/S03 work and local content claims.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, C05, E01 and S01.
-- **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. Local content work and deletions are excluded from publication.
-- **C05 branch completion:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** B08, F01 and C07 have satisfied prerequisites on this committed base. S02/S03 retain their local claims and publication boundaries. E02 awaits separate integration; E04/E07/E08 retain their other prerequisites. C02 still needs C01 and D02 still needs C07.
+- **Active:** no live S03 owner remains; S03 acceptance is complete. E02 awaits separate integration.
+- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05 and E01.
+- **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. S02/S03 content is included in the authorized content publication; existing deletions remain excluded.
+- **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
+- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 has a separate completed branch awaiting integration and verification; E04/E07/E08 retain their other prerequisites.
 
-### Ready work - December 24 integration handoff
+### Current ready work after S03 acceptance
 
 The following lanes have completed prerequisites. Each new owner must claim exact paths before writing and meet its own acceptance criteria.
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
 | B08 / F01 | Recovery intents / initiative and resources | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
-| S02 | Versioned Open5e adapter and validated internal content mapping | Consume [B07](docs/contracts/B07.md) and approved A02/A05 contracts; unlocks S03 |
+| S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 still requires C07 |
 | C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Complete and integrated into main | Public/private projections and epochs verified; E04/E07/E08 retain other prerequisites |
 | E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
@@ -307,6 +307,32 @@ C05 completion evidence: `npm run check` passes TypeScript and all **83 tests** 
 
 User explicitly requested merging C05 into main and pushing to GitHub. Main and origin/main both started at 2f8da87; C05 implementation 2f18706 passes TypeScript, all 83 tests, Windows packaging and the extended packaged two-window/privacy smoke test. Integrate only C05 and this handoff. Preserve the eighteen existing tracked deletions and all unpublished S02 source/content/dependency/planning changes; do not publish or stage them. B06/E01/E02 remain separate integrations. No new task is claimed.
 
+### S02 completed claim — December 26, 2026
+
+User requested “do S02”. All listed prerequisites are Complete. Codex — S02 chat owns `packages/content/**`, `data/corrections/srd-5.2.1/**`, `tests/integration/content.test.ts`, `docs/contracts/S02.md`, S02 evidence under `docs/content/`, and integration updates to `WORK_BOARD.md`, `IMPLEMENTATION_PLAN.md`, `IMPLEMENTATION_STATUS.md`. Existing eighteen tracked deletions and unrelated work are preserved. No S03 packaging or F05 executable-mechanics completion is claimed.
+
+### E01 completed isolated implementation — December 26, 2026
+
+Codex — E01 chat completed implementation in commit `5acd0e6` on codex/e01-scenes in .worktrees/e01. B04/B05 are complete. Implementation writes are isolated to that checkout: contracts/projections, engine/scenes and barrel, desktop engine-process/IPC boundary, scene and packaged tests, E01 documentation/status, and one supporting fixed-drive probe timeout in persistence/layout.ts. TypeScript passes; all 81 cases verified across the full run and two isolated baseline-timeout reruns; Windows package and packaged two-window/native/privacy smoke pass. See .worktrees/e01/WORK_BOARD.md for exact paths and verification. Main-checkout deletions and concurrent S02 changes are preserved. E01 is now Complete and integrated on this board; its implementation must not be reclaimed. No E07/E08 or content implementation is claimed.
+
+
+### B06 completed branch handoff — December 26, 2026
+
+User requested B06. Codex — B06 history chat completed and committed d6678f1 on codex/b06-history in C:/stuff/dnd/.cache/b06, based on 2f8da87. The branch implements atomic/phased whole-action history, a durable journal-derived cursor, bounded conflict-aware undo/redo, redo invalidation, dependency/ABA/incoming-reference protection, recorded outcome/link/asset restoration and immutable completion seals. TypeScript and all 88 tests pass, including thirteen B06 cases. The full test run used Windows process/junction access and a local untracked preload extending the real drive-probe startup timeout from 5 to 30 seconds; no tests were skipped or storage checks mocked, and no production timeout/dependency changes were committed. World/catalog schemas stay 5/1. Contract: .cache/b06/docs/contracts/B06.md.
+
+B06 is Complete on its isolated branch, while this main-board row remains To Do for integration. Main integration and GitHub publication were not performed because S02/E01 are active and main has concurrent content/dependency changes plus its eighteen original deletions. Preserve those changes and merge the board/status evidence when integrating. B08/F01 become prerequisite-ready only after B06 is integrated into their base. No downstream task is claimed. The B06 branch is clean and contains only the reviewed implementation, tests and documentation.
+
+### S02 completion evidence — December 26, 2026
+
+Codex — S02 chat completed the claimed adapter/correction/diagnostic scope in the local main checkout. `packages/content` maps all 46 source models and 6,887 original rows, plus 182 officially attributed additions, into 7,069 records with deterministic UUIDs, immutable generation/dependency revisions, original fixtures, source metadata and separate data/mechanics/test availability. The overlay has fourteen field corrections, three annotations and eleven retained invalid weapon variants; all 240 printed class-level rows reconcile. All typed/generic references resolve, with fifteen deliberately excluded image links. Forty-six fractional prices retain source strings and require explicit authored whole-gold valuations. No missing indexed printed heading, malformed row or invalid field mapping is hidden.
+
+Verification passes TypeScript in the isolated review copy and **all 93 integration/geometry tests** (75 existing plus 18 S02). Tests ran sequentially with ordinary Windows junction access to avoid sandbox restrictions and drive-probe contention; no production timeout or unrelated implementation was changed. Offline snapshot/catalog audits, all six snapshot tests, overlay preimage checks, deterministic normalization verification and exact comparison of all 182 added excerpts against the hash-pinned official PDF pass. See [S02 contract](docs/contracts/S02.md), [normalization report](docs/content/normalization-report.json), and [overlay attribution/verification](data/corrections/srd-5.2.1/README.md).
+
+S02 is **Complete** for its adapter/correction/diagnostic acceptance contract. The dataset remains explicitly **not baseline-complete**: full field/prose parity outside the reviewed bounded cases remains pending in `docs/content/baseline-review.json`. S03 must supply reviewed, hash-bound evidence and pass `assertBaselineComplete` before shipping a complete 5.2.1 bundle. S03 packaging, D01 installation and F05 executable mechanics are not claimed. Existing eighteen tracked deletions, E01's worktree/claim and unrelated local output remain untouched. No Git commit or publication is included in this task.
+
+### S03 implementation claim and handoff — December 26, 2026
+
+User requested “do S03”. S02 is Complete. Codex — S03 chat owns `packages/content/**` (bundle schemas, build/load/update tooling and generated artifacts), `tests/integration/content-bundle.test.ts`, S03 parity/packaging evidence under `docs/content/**`, `docs/contracts/S03.md`, and task-specific root script/status/board updates. Source corrections may be extended only with attributable exact preimages when parity work establishes a concrete defect. Preserve S02 work, eighteen original tracked deletions and independent B06/E01/E02 branches. Do not bypass the pending semantic-parity gate or mark an incomplete bundle baseline-complete.
 
 ### B06 implementation and main integration — December 26, 2026
 
@@ -335,3 +361,77 @@ Final combined verification: TypeScript and all 90 tests pass; Windows packaging
 Final main reconciliation: E01 retains published B06 `4e30f66`/`d6678f1` and C05 `d29cf55`/`2f18706`. TypeScript and all **103 tests** in thirteen files pass on this combined base. B08, F01 and C07 remain prerequisite-ready; E01 is Complete. Existing S02/S03 overlays and eighteen tracked deletions are preserved outside publication.
 
 Final package verification on the E01/B06/C05 base passes: Windows package and packaged two-window/native/privacy smoke (13.0 seconds).
+
+### S03 bundling implemented; full parity outstanding — December 26, 2026
+
+Codex — S03 chat implemented deterministic category-sharded generation, byte/hash manifests, original inventory/provenance, offline license/attribution/change notices, immutable directory publication and a strict offline decoder that reconstructs normalized data from retained sources. Version retention/import deduplication, frozen exact-revision lookup and read-only semantic/revision-only update diffs are implemented without world/editor mutations. Adapter revision `open5e/srd-2024@2` fixes JSON-object-order-dependent mixed-component output. Overlay `srd-5.2.1@2` adds 78 attributed spell material corrections (26 consumption flags and 52 single-price GP lower bounds), for 92 corrections total; raw snapshot bytes are unchanged.
+
+Current review generation: `bf108d8487992834ebd596afe70eddebf032dc403b9e70f8c21c4f4d69ba89bc`. It contains 7,069 records in all 46 models, 57 files and 27,706,696 bytes, with one hashed regression sample per model. The actual seed build/check and default seed load/retention/access remain rejected. No `generated/release` artifact, desktop installation, live NPC creation or F05 mechanics is produced.
+
+Verification: full TypeScript and **134 integration/geometry tests in 15 files pass** in an isolated copy of integrated main `e1361ee`, preserving the eighteen main-checkout deletions. This includes 18 S02 and 13 S03 cases plus the 103 integrated application/geometry cases. A final targeted content rerun checks the explicit numeric material-cost boundary. Independent snapshot/catalog audits, six snapshot tests, overlay preimage verification, all 182 official-PDF excerpt checks, deterministic generated-bundle inspection and a child-process load forbidding source reads/network calls pass. A fully bound synthetic approval is tested only in memory; it never changes the real pending review or creates a release artifact.
+
+S03 is returned to **To Do**, not Complete: all 339 spell headers have 3,442 bounded comparisons with zero remaining compared-field failures, but four multi-component material cases remain unresolved (Astral Projection, Clone, Legend Lore and Secret Chest). Full spell-body/targeting/casting-option, creature/stat/variant, table-equipment, origin/creation and enclosing toolbox/magic-item/monster prose parity remains outstanding. These are substantive remaining acceptance tasks; no user approval or boolean can substitute for performing them. See [S03 contract](docs/contracts/S03.md), [bundle report](docs/content/s03-bundle-report.json), [spell audit](docs/content/s03-spell-parity.json), and [pending baseline review](docs/content/baseline-review.json). D01 remains gated on S03. No live S03 owner is left running after this handoff; original deletions and independent integrations are preserved, and no Git publication is included.
+
+### S03 continuation claim — December 26, 2026
+
+User renewed “do s03”. Codex — this S03 continuation chat resumes the existing `packages/content/**`, correction/provenance and parity-audit paths, S03 integration tests and task-specific status documents. Implement the four exact multi-component mappings, then continue definition/stat/prose comparisons and attributable corrections. Existing eighteen tracked deletions and all prior local work remain preserved. No relaxation of the source-parity release gate is authorized or implied.
+
+
+### S03 continuation verification and remaining handoff — December 26, 2026
+
+Codex — S03 continuation chat completed the reviewed continuation scope locally. Current immutable review generation is `60d8f25ee79fe5dae586165e8d8937c13fd42ccb08a2f22f2dcae7ccd27c044c`, normalization revision `384b0766a5a8455556e0e4c1e07ff24d5909290882f67d71e77d12adbbd175d6`: **7,075 records, 46 models, 65 files, 41,079,532 bytes**. The raw 6,887-row pin is unchanged. Record/adapter/overlay revisions are `dnd/content-record@2`, `open5e/srd-2024@3` and `srd-5.2.1@4`. The correction register contains **1,970 field overlays, 375 annotations and 188 additions**; overlays include omitted metadata and presentation canonicalization as well as factual errors.
+
+Nine independent, revision-bound reports supply **32,058 passing comparisons**, zero failures and zero unresolved extraction cases within their declared scopes. The four material mappings are complete, with per-target/per-casting quantities and partial consumption. Spell descriptions/upgrades, four linked summoned stat blocks, 331 full creature descriptions, core stats/classifications/defenses/senses/skills/language display/size choices, 1,318 actions/traits and 390 attack projections are reconciled. Weapon/armor tables and properties, 99 indexed equipment definitions, complete backgrounds/species/feats and all their child descriptions/names, 232 class level-feature bodies/initial grants, twelve core-trait tables/base-class abilities/saves/hit dice, eight class spell lists and both Metamagic/Invocation sections are compared. Explicit physical table reconstruction prevents Elf/Tiefling tables and class sidebars from being attached to unrelated definitions.
+
+Concrete fixes include missing creature physical resistances and vulnerabilities/condition immunities; conditional Archmage defenses; Panther Stealth; 61 size fields and 35 additional size-choice annotations; tool DCs/crafting lists, Antitoxin text and the visually inspected 1½-pint bottle; restricted Epic Boon ability choices; Fighter/Monk save proficiencies and all missing primary abilities; truncated Druid spell-list text; omitted Fighter feature clauses; Rogue's level-10 improvement; missing Bard Subclass/Deflect Attacks level-three grants; and Dragon Companion's level-18 grant. All changed fields retain exact original preimage hashes, page/PDF attribution and source values.
+
+Final verification passes TypeScript and **all 138 integration/geometry tests in 15 files** on the isolated integrated-main `e1361ee` copy with these content overlays: 103 existing application/geometry cases, eighteen S02 cases and seventeen S03 cases. All six snapshot tests, independent source hash/identity verification, correction preimage checks and official-PDF excerpt comparisons pass. Deterministic review build/check, offline bundle inspection, all-category fixtures and the child-process source/network-independent load pass. The actual default seed check remains rejected, and no `generated/release` artifact exists. Intermediate generations were preserved in ignored `.cache/s03/intermediate-bundles`; only the current generation remains under generated/review.
+
+**S03 is still not Complete and is returned to To Do with no live owner after this handoff.** Remaining acceptance work is explicit in [baseline-review.json](docs/content/baseline-review.json): inferred spell targeting/shape/casting-option metadata; creature language-ID/subtype/armor-detail/normal-sight/weight projections; other equipment tables; magic-item variant/property coverage; repeated class grants and 98 column placeholders; general class/character-creation and enclosing rules prose. These are substantive source checks, not a request for user approval or permission to flip a review boolean. Complete those reviews/corrections, regenerate all hash-bound evidence, pass the real baseline-complete seed path and only then close S03/unlock D01. Existing eighteen tracked deletions, S02 work and B06/C05/E01 integrations remain preserved. No commit, push, desktop seed installation, world/NPC creation or F05 mechanics is included.
+
+
+### S03 spell-options continuation claim — December 26, 2026
+
+User requested continuation. Codex — S03 spell-options continuation resumes the existing content/correction/audit/bundle/test/status scope. Compare inferred spell and casting-option projections against the independently extracted official definitions; retain explicit unresolved cases and the baseline gate. Preserve existing eighteen tracked deletions and all independent integrations.
+
+
+### S03 spell/header and creature-projection continuation handoff — December 26, 2026
+
+User requested continuation, interrupted and resumed the same work. Codex — S03 spell-options continuation completed the bounded checks/corrections below in the existing local content scope. The current immutable review generation is `df511428c228675b00895ed5ba6f5803c2114dce5e39be79c4f2bacb82450ea5`, normalization revision `01e1a58681391f94763fab57bcff8f1c3d052d2cabc2d432a5da42a53fc1de00`: **7,080 records across 46 models, 66 files, 42,910,897 bytes**. Original source rows remain 6,887. Adapter/overlay revisions are `open5e/srd-2024@4` / `srd-5.2.1@5`; record schema remains `dnd/content-record@2`. The register has **3,116 field overlays, 375 annotations and 193 additions**. Numerical changes include source-default/format corrections and explicit unknowns, not only distinct mechanics defects.
+
+Ten revision-bound source reports now supply **37,621 passing comparisons** with no failures or unresolved extraction cases in their stated scopes. Spell headers cover all 339 complete casting-time choices/triggers, reaction conditions, maximum durations, textual/numeric ranges and mile conversion: 5,145 comparisons. The new option report supplies 1,546 checks for exact inventories across 124 upgrade sections, all 682 option-level bounds, every populated projection/summary and five base count projections. It corrects Bane/Bless base and higher-level counts, Disintegrate's missing +40, ambiguous Aid totals, Geas's precise level-nine ending condition, twenty casting-time fields and Freedom of Movement's nonnumeric range unit. Geas's 365-day tier is preserved; the already-correct 366-day Mass Suggestion/Planar Binding tiers are not changed. Primary damage, healing, projectile counts and creation-only branches are distinguished in the evidence; complete target semantics and missing/null overrides remain unreviewed.
+
+The creature report now supplies 22,844 comparisons. It records all 91 printed subtype tags, maps unspecified weight/ordinary-sight numeric limit/armor-source labels to null for all 331 creatures, and verifies full named-language associations. Twelve associations are corrected; five missing explicitly listed language identities are attributed additions. Their unknown scripts, secrecy and exotic flags are absent, not invented. Full language prose preserves understood-only clauses, dialects, universal All and unspecified choices. Source defaults remain unchanged in the original fixtures. The adapter's closed field contracts explicitly admit these unknown values/subtypes; all other contracts remain strict. Creature action recharge/form/attack classification/target fields remain separate parity work.
+
+The Python evidence writers now explicitly emit UTF-8 with LF, matching their scoped Git attributes. The correction register and field-contract bytes are LF, and Git clean-filter hashes equal raw-byte hashes for the current correction/contracts/source-evidence inputs. This prevents a Windows check-in from invalidating the byte-bound evidence. A regression asserts LF receipts as part of the existing determinism case.
+
+Verification passes TypeScript and **all 140 integration/geometry tests in fifteen files** on isolated integrated main `e1361ee` with current content overlays: 103 application/geometry, eighteen S02 and nineteen S03 cases. All six snapshot tests, immutable raw hash/identity checks, 3,116 correction preimages, 193 attributed additions and all official-PDF excerpt checks pass. Deterministic review generation/check, offline decoder/all-category fixtures and the source/network-independent child-process load pass. The actual default seed check remains rejected and there is no release artifact. Only the current generation remains under generated/review; intermediate generations are preserved in ignored cache. The eighteen pre-existing tracked deletions and all independent integrations remain untouched. No commit/push, desktop seed installation or executable mechanics is included.
+
+S03 returns to **To Do**, with no live owner after this handoff. The real baseline review remains pending. Next acceptance work: spell targeting/shape/base roll/save projections and null option-override completeness; creature action recharge/form/attack classification/target metadata; other equipment tables; magic-item variant/property coverage; repeated class grants and 98 column placeholders; general class/creation and enclosing rules prose. See [the current pending review](docs/content/baseline-review.json) and [S03 contract](docs/contracts/S03.md). A passing bounded report does not approve these remaining scopes; complete them before creating a baseline-complete seed and unlocking D01.
+
+
+### S03 action-metadata continuation claim — December 26, 2026
+
+User requested continuation. Codex — S03 action-metadata continuation resumes the existing content/correction/audit/bundle/test/status scope to reconcile remaining creature action metadata and continue remaining parity work. Preserve the pending baseline gate, existing eighteen tracked deletions and all independent integrations.
+
+### S03 completion claim — continued user authorization
+
+The user requested “keep going until S03 is complete” and renewed “continue”. Codex — S03 completion owns the existing content/correction/audit/bundle/test scope and its task-specific status documents, including source-evidence helpers and the final review receipts. All original eighteen tracked deletions, `.worktrees/`, and independent B06/C05/E01 integrations remain preserved. S03 remains Active until the real default seed build/load and final regression evidence pass; no downstream task is claimed.
+
+
+### S03 final acceptance — December 26, 2026
+
+S03 is **Complete locally** — December 26, 2026. The approved production seed is `1c1e9da59715c5dd4c9568b0652a3560719caa3236770eedacc1df58434597be`: **7,107 records, 46 models, 99 files and 105,449,086 bytes**. Adapter `open5e/srd-2024@9` / overlay `srd-5.2.1@12` retain 6,887 unchanged originals, 15,374 guarded overlays, 403 annotations and 220 attributed additions. Twenty hash-bound source reports pass **76,459 comparisons** and all **45 generic cross-reference anchors**; the real baseline attestation is reviewed. Independent PDF/preimage checks, default production build/load and idempotent byte verification pass.
+
+TypeScript, all **147 integration/geometry tests in fifteen files** and six snapshot tests pass. The full run passed 144 cases; three stale assertions in the bundle file were corrected (original grant provenance, expanded comparison count and model-qualified identity), then all 26 cases in that file passed. The suite includes a standalone default seed load with source reads and networking forbidden. Verification uses `.cache/s03/verification` to preserve the eighteen original tracked deletions and independent B06/C05/E01 integrations. Earlier development generations remain in ignored `.cache/s03/intermediate-bundles`.
+
+See [S03 acceptance contract](docs/contracts/S03.md), [source review](docs/content/S03_PARITY_REVIEW.md), [attestation](docs/content/baseline-review.json) and [production bundle report](docs/content/s03-bundle-report.json). This satisfies D01's S03 dependency; C07 and D01's other prerequisites remain. F05 executable mechanics, durable installation and editor integration retain their separate scope. No commit, push or deployment is included.
+
+All earlier S03 To Do/pending/review-only handoffs above are historical and superseded by this final acceptance. Existing downstream ownership and publication boundaries remain in force.
+
+
+### S02/S03 Git publication and next tasks
+
+The user requested “update git and TODO and list what is next”. Publish the completed S02/S03 implementation, reviewed production seed, source/correction evidence, regression fixtures and current status documents on main. Preserve all eighteen original tracked deletions and `.worktrees/`; exclude Python caches and temporary verification output. The earlier no-publication statements describe the implementation scope before this new authorization.
+
+Recommended next: **C07**, global library/campaign-copy/update workflows (B03/B07/C05 complete), then **D01**, editors and bundled-data integration, and **D02**, saved location/area templates. Independent ready work is **B08**, recovery of in-flight work, and **F01**, initiative/actions/resources. **E02** already has a separate completed branch; integrate and verify it before changing its main-board status. No downstream implementation is claimed by this publication.

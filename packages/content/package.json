@@ -1,0 +1,15 @@
+{
+  "name": "@dnd/content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "audit": "node --experimental-strip-types src/audit.ts",
+    "bundle:build": "node --experimental-strip-types src/build.ts --write",
+    "bundle:check": "node --experimental-strip-types src/build.ts --check",
+    "bundle:review": "node --experimental-strip-types src/build.ts --review --write",
+    "bundle:diff": "node --experimental-strip-types src/diff.ts"
+  },
+  "dependencies": { "zod": "4.6.7" }
+}

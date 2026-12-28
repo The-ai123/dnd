@@ -1,0 +1,903 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "e69ac13b49dae6a9d84abf38fc674fe1db5b392b",
+  "pdfSha256": "8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87",
+  "correctionFileSha256": "47713952c16a4dfe579934b4f03a9f036bc8dac22dc45d43e4f0538cacf894c0",
+  "scope": "All 99 indexed printed tool/adventuring-gear definition bodies, including internal tables. Does not certify separate catalogue prices/weights, vehicles or enclosing general equipment rules.",
+  "checkCount": 99,
+  "checks": [
+    {
+      "entry": "srd-2024_alchemists-supplies",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Alchemist’s Supplies (50 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n8 lb.\nUtilize:\nIdentify a substance (DC 15), or start a fire\n(DC 15)\nCraft:\nAcid, Alchemist’s Fire, Component Pouch, Oil,\nPaper, Perfume",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_brewers-supplies",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Brewer’s Supplies (20 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n9 lb.\nUtilize:\nDetect poisoned drink (DC 15), or identify alcohol (DC 10)\nCraft:\nAntitoxin",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_calligraphers-supplies",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Calligrapher’s Supplies (10 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nWrite text with impressive flourishes that guard\nagainst forgery (DC 15)\nCraft:\nInk,\nSpell Scroll",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_carpenters-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Carpenter’s Tools (8 GP)",
+      "printed": "Ability:\nStrength\nWeight:\n6 lb.\nUtilize:\nSeal or pry open a door or container (DC 20)\nCraft:\nClub, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_cartographers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Cartographer’s Tools (15 GP)",
+      "printed": "Ability:\nWisdom\nWeight:\n6 lb.\nUtilize:\nDraft a map of a small area (DC 15)\nCraft:\nMap",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_cobblers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Cobbler’s Tools (5 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nModify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)\nCraft:\nClimber’s Kit",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_cooks-utensils",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Cook’s Utensils (1 GP)",
+      "printed": "Ability:\nWisdom\nWeight:\n8 lb.\nUtilize:\nImprove food’s flavor (DC 10), or detect spoiled\nor poisoned food (DC 15)\nCraft:\nRations",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_glassblowers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Glassblower’s Tools (30 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n5 lb.\nUtilize:\nDiscern what a glass object held in the past 24\nhours (DC 15)\nCraft:\nGlass Bottle, Magnifying Glass, Spyglass, Vial",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_jewelers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Jeweler’s Tools (25 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n2 lb.\nUtilize:\nDiscern a gem’s value (DC 15)\nCraft:\nArcane Focus, Holy Symbol",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_leatherworkers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Leatherworker’s Tools (5 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nAdd a design to a leather item (DC 10)\nCraft:\nSling, Whip, Hide Armor, Leather Armor, Studded\nLeather Armor, Backpack, Crossbow Bolt Case, Map\nor Scroll Case, Parchment, Pouch, Quiver, Waterskin",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_masons-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Mason’s Tools (10 GP)",
+      "printed": "Ability:\nStrength\nWeight:\n8 lb.\nUtilize:\nChisel a symbol or hole in stone (DC 10)\nCraft:\nBlock and Tackle",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_painters-supplies",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Painter’s Supplies (10 GP)",
+      "printed": "Ability:\nWisdom\nWeight:\n5 lb.\nUtilize:\nPaint a recognizable image of something you’ve\nseen (DC 10)\nCraft:\nDruidic Focus, Holy Symbol",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_potters-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Potter’s Tools (10 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n3 lb.\nUtilize:\nDiscern what a ceramic object held in the past\n24 hours (DC 15)\nCraft:\nJug, Lamp",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_smiths-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 93,
+      "heading": "Smith’s Tools (20 GP)",
+      "printed": "Ability:\nStrength\nWeight:\n8 lb.\nUtilize:\nPry open a door or container (DC 20)\nCraft:\nAny Melee weapon (except Club, Greatclub,\nQuarterstaff, and Whip), Medium armor (except Hide),\nHeavy armor, Ball Bearings, Bucket, Caltrops, Chain,\nCrowbar, Firearm Bullets, Grappling Hook, Iron Pot,\nIron Spikes, Sling Bullets",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tinkers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Tinker’s Tools (50 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n10 lb.\nUtilize:\nAssemble a Tiny item composed of scrap, which\nfalls apart in 1 minute (DC 20)\nCraft:\nMusket, Pistol, Bell, Bullseye Lantern, Flask,\nHooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_weavers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Weaver’s Tools (1 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nMend a tear in clothing (DC 10), or sew a Tiny\ndesign (DC 10)\nCraft:\nPadded Armor, Basket, Bedroll, Blanket, Fine\nClothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s\nClothes",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_woodcarvers-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Woodcarver’s Tools (1 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nCarve a pattern in wood (DC 10)\nCraft:\nClub, Greatclub, Quarterstaff, Ranged weapons\n(except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_disguise-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Disguise Kit (25 GP)",
+      "printed": "Ability:\nCharisma\nWeight:\n3 lb.\nUtilize:\nApply makeup (DC 10)\nCraft:\nCostume",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_forgery-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Forgery Kit (15 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n5 lb.\nUtilize:\nMimic 10 or fewer words of someone else’s\nhandwriting (DC 15), or duplicate a wax seal (DC 20)",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_herbalism-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Herbalism Kit (5 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n3 lb.\nUtilize:\nIdentify a plant (DC 10)\nCraft:\nAntitoxin, Candle, Healer’s Kit,\nPotion of Healing",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_navigators-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Navigator’s Tools (25 GP)",
+      "printed": "Ability:\nWisdom\nWeight:\n2 lb.\nUtilize:\nPlot a course (DC 10), or determine position by\nstargazing (DC 15)",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_poisoners-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Poisoner’s Kit (50 GP)",
+      "printed": "Ability:\nIntelligence\nWeight:\n2 lb.\nUtilize:\nDetect a poisoned object (DC 10)\nCraft:\nBasic Poison",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_thieves-tools",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Thieves’ Tools (25 GP)",
+      "printed": "Ability:\nDexterity\nWeight:\n1 lb.\nUtilize:\nPick a lock (DC 15), or disarm a trap (DC 15)",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_acid",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Acid (25 GP)",
+      "printed": "When you take the Attack action, you can replace\none of your attacks with throwing a vial of Acid.\nTarget one creature or object you can see within\n20 feet of yourself. The target must succeed on a\nDexterity saving throw (DC 8 plus your Dexterity\nmodifier and Proficiency Bonus) or take 2d6 Acid\ndamage.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_alchemists-fire",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 94,
+      "heading": "Alchemist’s Fire (50 GP)",
+      "printed": "When you take the Attack action, you can replace\none of your attacks with throwing a flask of Alchemist’s Fire. Target one creature or object you\ncan see within 20 feet of yourself. The target must\nsucceed on a Dexterity saving throw (DC 8 plus\nyour Dexterity modifier and Proficiency Bonus) or\ntake 1d4 Fire damage and start burning (see “Rules\nGlossary”).",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_antitoxin",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Antitoxin (50 GP)",
+      "printed": "As a Bonus Action, you can drink a vial of Antitoxin\nto gain Advantage on saving throws to avoid or end\nthe Poisoned condition for 1 hour.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_backpack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Backpack (2 GP)",
+      "printed": "A Backpack holds up to 30 pounds within 1 cubic\nfoot. It can also serve as a saddlebag.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ball-bearings",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Ball Bearings (1 GP)",
+      "printed": "As a Utilize action, you can spill Ball Bearings from\ntheir pouch. They spread to cover a level, 10-footsquare area within 10 feet of yourself. A creature\nthat enters this area for the first time on a turn\nmust succeed on a DC 10 Dexterity saving throw or\nhave the Prone condition. It takes 10 minutes to recover the Ball Bearings.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_barrel",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Barrel (2 GP)",
+      "printed": "A Barrel holds up to 40 gallons of liquid or up to 4\ncubic feet of dry goods.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_basket",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Basket (4 SP)",
+      "printed": "A Basket holds up to 40 pounds within 2 cubic feet.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_bedroll",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Bedroll (1 GP)",
+      "printed": "A Bedroll sleeps one Small or Medium creature.\nWhile in a Bedroll, you automatically succeed on\nsaving throws against extreme cold (see “Gameplay\nToolbox”).",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_bell",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Bell (1 GP)",
+      "printed": "When rung as a Utilize action, a Bell produces a\nsound that can be heard up to 60 feet away.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_blanket",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Blanket (5 SP)",
+      "printed": "While wrapped in a blanket, you have Advantage on\nsaving throws against extreme cold (see “Gameplay\nToolbox”).",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_block-and-tackle",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Block and Tackle (1 GP)",
+      "printed": "A Block and Tackle allows you to hoist up to four\ntimes the weight you can normally lift.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_book",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Book (25 GP)",
+      "printed": "A Book contains fiction or nonfiction. If you consult\nan accurate nonfiction Book about its topic, you gain\na +5 bonus to Intelligence (Arcana, History, Nature,\nor Religion) checks you make about that topic.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_bottle-glass",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Bottle, Glass (2 GP)",
+      "printed": "A Glass Bottle holds up to 1 1/2 pints.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_bucket",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Bucket (5 CP)",
+      "printed": "A Bucket holds up to half a cubic foot of contents.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_burglars-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Burglar’s Pack (16 GP)",
+      "printed": "A Burglar’s Pack contains the following items:\nBackpack, Ball Bearings, Bell, 10 Candles, Crowbar,\nHooded Lantern, 7 flasks of Oil, 5 days of Rations,\nRope, Tinderbox, and Waterskin.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_caltrops",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Caltrops (1 GP)",
+      "printed": "As a Utilize action, you can spread Caltrops from\ntheir bag to cover a 5-foot-square area within 5 feet\nof yourself. A creature that enters this area for the\nfirst time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and\nhave its Speed reduced to 0 until the start of its next\nturn. It takes 10 minutes to recover the Caltrops.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_candle",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Candle (1 CP)",
+      "printed": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot\nradius and Dim Light for an additional 5 feet.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_case-crossbow-bolt",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Case, Crossbow Bolt (1 GP)",
+      "printed": "A Crossbow Bolt Case holds up to 20 Bolts.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_case-map-or-scroll",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Case, Map or Scroll (1 GP)",
+      "printed": "A Map or Scroll Case holds up to 10 sheets of paper\nor 5 sheets of parchment.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_chain",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 96,
+      "heading": "Chain (5 GP)",
+      "printed": "As a Utilize action, you can wrap a Chain around an\nunwilling creature within 5 feet of yourself that has\nthe Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics)\ncheck. If the creature’s legs are bound, the creature\nhas the Restrained condition until it escapes. Escaping the Chain requires the creature to make a\nsuccessful DC 18 Dexterity (Acrobatics) check as an\naction. Bursting the Chain requires a successful DC\n20 Strength (Athletics) check as an action.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_chest",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Chest (5 GP)",
+      "printed": "A Chest holds up to 12 cubic feet of contents.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_climbers-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Climber’s Kit (25 GP)",
+      "printed": "A Climber’s Kit includes boot tips, gloves, pitons,\nand a harness. As a Utilize action, you can use the\nClimber’s Kit to anchor yourself; when you do, you\ncan’t fall more than 25 feet from the anchor point,\nand you can’t move more than 25 feet from there\nwithout undoing the anchor as a Bonus Action.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_clothes-fine",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Clothes, Fine (15 GP)",
+      "printed": "Fine Clothes are made of expensive fabrics and\nadorned with expertly crafted details. Some events\nand locations admit only people wearing these\nclothes.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_clothes-travelers",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Clothes, Traveler’s (2 GP)",
+      "printed": "Traveler’s Clothes are resilient garments designed\nfor travel in various environments.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_component-pouch",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Component Pouch (25 GP)",
+      "printed": "A Component Pouch is watertight and filled with\ncompartments that hold all the free Material components of your spells.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_costume",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Costume (5 GP)",
+      "printed": "While wearing a Costume, you have Advantage on\nany ability check you make to impersonate the person or type of person it represents.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_crowbar",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Crowbar (2 GP)",
+      "printed": "Using a Crowbar gives you Advantage on Strength\nchecks where the Crowbar’s leverage can be\napplied.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_diplomats-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Diplomat’s Pack (39 GP)",
+      "printed": "A Diplomat’s Pack contains the following items:\nChest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map\nor Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5\nsheets of Parchment, Perfume, and Tinderbox.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_dungeoneers-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Dungeoneer’s Pack (12 GP)",
+      "printed": "A Dungeoneer’s Pack contains the following items:\nBackpack, Caltrops, Crowbar, 2 flasks of Oil, 10\ndays of Rations, Rope, Tinderbox, 10 Torches, and\nWaterskin.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_entertainers-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Entertainer’s Pack (40 GP)",
+      "printed": "An Entertainer’s Pack contains the following items:\nBackpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_explorers-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Explorer’s Pack (10 GP)",
+      "printed": "An Explorer’s Pack contains the following items:\nBackpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_flask",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Flask (2 CP)",
+      "printed": "A Flask holds up to 1 pint.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_grappling-hook",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Grappling Hook (2 GP)",
+      "printed": "As a Utilize action, you can throw the Grappling\nHook at a railing, a ledge, or another catch within 50\nfeet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you\ntied a Rope to the hook, you can then climb it.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_healers-kit",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Healer’s Kit (5 GP)",
+      "printed": "A Healer’s Kit has ten uses. As a Utilize action, you\ncan expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_holy-water",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Holy Water (25 GP)",
+      "printed": "When you take the Attack action, you can replace\none of your attacks with throwing a flask of Holy\nWater. Target one creature you can see within 20\nfeet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant\ndamage if it is a Fiend or an Undead.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_hunting-trap",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 97,
+      "heading": "Hunting Trap (5 GP)",
+      "printed": "As a Utilize action, you can set a Hunting Trap,\nwhich is a sawtooth steel ring that snaps shut when\na creature steps on a pressure plate in the center.\nThe trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the\nground. A creature that steps on the plate must\nsucceed on a DC 13 Dexterity saving throw or take\n1d4 Piercing damage and have its Speed reduced to\n0 until the start of its next turn. Thereafter, until\nthe creature breaks free of the trap, its movement\nis limited by the length of the chain (typically 3\nfeet). A creature can use its action to make a DC\n13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each\nfailed check deals 1 Piercing damage to the trapped\ncreature.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ink",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Ink (10 GP)",
+      "printed": "Ink comes in a 1-ounce bottle, which provides\nenough ink to write about 500 pages.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ink-pen",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Ink Pen (2 CP)",
+      "printed": "Using Ink, an Ink Pen is used to write or draw.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_jug",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Jug (2 CP)",
+      "printed": "A Jug holds up to 1 gallon.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ladder",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Ladder (1 SP)",
+      "printed": "A Ladder is 10 feet tall. You must climb to move up\nor down it.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_lamp",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Lamp (5 SP)",
+      "printed": "A Lamp burns Oil as fuel to cast Bright Light in a 15foot radius and Dim Light for an additional 30 feet.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_lantern-bullseye",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Lantern, Bullseye (10 GP)",
+      "printed": "A Bullseye Lantern burns Oil as fuel to cast Bright\nLight in a 60-foot Cone and Dim Light for an additional 60 feet.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_lantern-hooded",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Lantern, Hooded (5 GP)",
+      "printed": "A Hooded Lantern burns Oil as fuel to cast Bright\nLight in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower\nthe hood, reducing the light to Dim Light in a 5-foot\nradius, or raise it again.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_lock",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Lock (10 GP)",
+      "printed": "A Lock comes with a key. Without the key, a creature can use Thieves’ Tools to pick this Lock with a\nsuccessful DC 15 Dexterity (Sleight of Hand) check.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_magnifying-glass",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Magnifying Glass (100 GP)",
+      "printed": "A Magnifying Glass grants Advantage on any ability\ncheck made to appraise or inspect a highly detailed\nitem. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to\nignite, and about 5 minutes for the fire to ignite.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_manacles",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Manacles (2 GP)",
+      "printed": "As a Utilize action, you can use Manacles to bind an\nunwilling Small or Medium creature within 5 feet\nof yourself that has the Grappled, Incapacitated,\nor Restrained condition if you succeed on a DC 13\nDexterity (Sleight of Hand) check. While bound, a\ncreature has Disadvantage on attack rolls, and the\ncreature is Restrained if the Manacles are attached\nto a chain or hook that is fixed in place. Escaping\nthe Manacles requires a successful DC 20 Dexterity\n(Sleight of Hand) check as an action. Bursting them\nrequires a successful DC 25 Strength (Athletics)\ncheck as an action.\nEach set of Manacles comes with a key. Without\nthe key, a creature can use Thieves’ Tools to pick the\nManacles’ lock with a successful DC 15 Dexterity\n(Sleight of Hand) check.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_map",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Map (1 GP)",
+      "printed": "If you consult an accurate Map, you gain a +5 bonus\nto Wisdom (Survival) checks you make to find your\nway in the place represented on it.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_mirror",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Mirror (5 GP)",
+      "printed": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_net",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Net (1 GP)",
+      "printed": "When you take the Attack action, you can replace\none of your attacks with throwing a Net. Target a\ncreature you can see within 15 feet of yourself. The\ntarget must succeed on a Dexterity saving throw\n(DC 8 plus your Dexterity modifier and Proficiency\nBonus) or have the Restrained condition until it\nescapes. The target succeeds automatically if it is\nHuge or larger.\nTo escape, the target or a creature within 5 feet\nof it must take an action to make a DC 10 Strength\n(Athletics) check, freeing the Restrained creature\non a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_oil",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 98,
+      "heading": "Oil (1 SP)",
+      "printed": "You can douse a creature, object, or space with Oil\nor use it as fuel, as detailed below.\nDousing a Creature or an Object.\nWhen you\ntake the Attack action, you can replace one of your\nattacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target\nmust succeed on a Dexterity saving throw (DC 8\nplus your Dexterity modifier and Proficiency Bonus)\nor be covered in oil. If the target takes Fire damage\nbefore the oil dries (after 1 minute), the target takes\nan extra 5 Fire damage from burning oil.\nDousing a Space.\nYou can take the Utilize action to pour an Oil flask on level ground to cover a\n5-foot-square area within 5 feet of yourself. If lit,\nthe oil burns until the end of the turn 2 rounds from\nwhen the oil was lit (or 12 seconds) and deals 5 Fire\ndamage to any creature that enters the area or ends\nits turn there. A creature can take this damage only\nonce per turn.\nFuel.\nOil serves as fuel for Lamps and Lanterns.\nOnce lit, a flask of Oil burns for 6 hours in a Lamp or\nLantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize\naction) and rekindle it again until it has burned for a\ntotal of 6 hours.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_paper",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Paper (2 SP)",
+      "printed": "One sheet of Paper can hold about 250 handwritten\nwords.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_parchment",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Parchment (1 SP)",
+      "printed": "One sheet of Parchment can hold about 250 handwritten words.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_perfume",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Perfume (5 GP)",
+      "printed": "Perfume comes in a 4-ounce vial. For 1 hour after\napplying Perfume to yourself, you have Advantage\non Charisma (Persuasion) checks made to influence\nan Indifferent Humanoid within 5 feet of yourself.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_poison-basic",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Poison, Basic (100 GP)",
+      "printed": "As a Bonus Action, you can use a vial of Basic Poison\nto coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing\ndamage from the poisoned weapon or ammunition\ntakes an extra 1d4 Poison damage. Once applied,\nthe poison retains potency for 1 minute or until its\ndamage is dealt, whichever comes first.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_pole",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Pole (5 CP)",
+      "printed": "A Pole is 10 feet long. You can use it to touch\nsomething up to 10 feet away. If you must make a\nStrength (Athletics) check as part of a High or Long\nJump, you can use the Pole to vault, giving yourself\nAdvantage on the check.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_pot-iron",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Pot, Iron (2 GP)",
+      "printed": "An Iron Pot holds up to 1 gallon.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_potion-of-healing",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Potion of Healing (50 GP)",
+      "printed": "This potion is a magic item. As a Bonus Action, you\ncan drink it or administer it to another creature\nwithin 5 feet of yourself. The creature that drinks\nthe magical red fluid in this vial regains 2d4 + 2 Hit\nPoints.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_pouch",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Pouch (5 SP)",
+      "printed": "A Pouch holds up to 6 pounds within one-fifth of a\ncubic foot.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_priests-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Priest’s Pack (33 GP)",
+      "printed": "A Priest’s Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations,\nRobe, and Tinderbox.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_quiver",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Quiver (1 GP)",
+      "printed": "A Quiver holds up to 20 Arrows.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_ram-portable",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Ram, Portable (4 GP)",
+      "printed": "You can use a Portable Ram to break down doors.\nWhen doing so, you gain a +4 bonus to the Strength\ncheck. One other character can help you use the\nram, giving you Advantage on this check.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_rations",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Rations (5 SP)",
+      "printed": "Rations consist of travel-ready food, including jerky,\ndried fruit, hardtack, and nuts. See “Malnutrition”\nin “Rules Glossary” for the risks of not eating.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_robe",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Robe (1 GP)",
+      "printed": "A Robe has vocational or ceremonial significance.\nSome events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_rope",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Rope (1 GP)",
+      "printed": "As a Utilize action, you can tie a knot with Rope if\nyou succeed on a DC 10 Dexterity (Sleight of Hand)\ncheck. The Rope can be burst with a successful DC\n20 Strength (Athletics) check.\nYou can bind an unwilling creature with the Rope\nonly if the creature has the Grappled, Incapacitated,\nor Restrained condition. If the creature’s legs are\nbound, the creature has the Restrained condition\nuntil it escapes. Escaping the Rope requires the\ncreature to make a successful DC 15 Dexterity (Acrobatics) check as an action.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_sack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Sack (1 CP)",
+      "printed": "A Sack holds up to 30 pounds within 1 cubic foot.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_scholars-pack",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Scholar’s Pack (40 GP)",
+      "printed": "A Scholar’s Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10\nsheets of Parchment, and Tinderbox.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_shovel",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Shovel (2 GP)",
+      "printed": "Working for 1 hour, you can use a Shovel to dig a\nhole that is 5 feet on each side in soil or similar\nmaterial.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_signal-whistle",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 99,
+      "heading": "Signal Whistle (5 CP)",
+      "printed": "When blown as a Utilize action, a Signal Whistle\nproduces a sound that can be heard up to 600 feet\naway.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_spikes-iron",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Spikes, Iron (1 GP)",
+      "printed": "Iron Spikes come in bundles of ten. As a Utilize\naction, you can use a blunt object, such as a Light\nHammer, to hammer a spike into wood, earth, or a\nsimilar material. You can do so to jam a door shut or\nto then tie a Rope or Chain to the Spike.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_spyglass",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Spyglass (1,000 GP)",
+      "printed": "Objects viewed through a Spyglass are magnified to\ntwice their size.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_string",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "String (1 SP)",
+      "printed": "String is 10 feet long. You can tie a knot in it as a Utilize action.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tent",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Tent (2 GP)",
+      "printed": "A Tent sleeps up to two Small or Medium creatures.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_tinderbox",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Tinderbox (5 SP)",
+      "printed": "A Tinderbox is a small container holding flint, fire\nsteel, and tinder (usually dry cloth soaked in light\noil) used to kindle a fire. Using it to light a Candle,\nLamp, Lantern, or Torch—or anything else with\nexposed fuel—takes a Bonus Action. Lighting any\nother fire takes 1 minute.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_torch",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Torch (1 CP)",
+      "printed": "A Torch burns for 1 hour, casting Bright Light in\na 20-foot radius and Dim Light for an additional\n20 feet. When you take the Attack action, you can\nattack with the Torch, using it as a Simple Melee\nweapon. On a hit, the target takes 1 Fire damage.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_vial",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Vial (1 GP)",
+      "printed": "A Vial holds up to 4 ounces.",
+      "matches": true
+    },
+    {
+      "entry": "srd-2024_waterskin",
+      "model": "api_v2.item",
+      "field": "desc",
+      "page": 100,
+      "heading": "Waterskin (2 SP)",
+      "printed": "A Waterskin holds up to 4 pints. If you don’t drink\nsufficient water, you risk dehydration (see “Rules\nGlossary”).",
+      "matches": true
+    }
+  ],
+  "failures": [],
+  "unresolved": []
+}

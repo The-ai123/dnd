@@ -1,0 +1,387 @@
+{
+  "formatVersion": 1,
+  "bundleId": "1c1e9da59715c5dd4c9568b0652a3560719caa3236770eedacc1df58434597be",
+  "normalizationRevision": "8527a4fffa4f43d0c7e415481e7e5b200e907e11846fde054a7694c2660661e4",
+  "status": "baseline-complete",
+  "baselineComplete": true,
+  "originalRows": 6887,
+  "normalizedRows": 7107,
+  "files": 99,
+  "bytes": 105449086,
+  "categories": {
+    "ability": 6,
+    "abilitydescription": 6,
+    "alignment": 9,
+    "alignmentdescription": 9,
+    "armor": 13,
+    "background": 4,
+    "backgroundbenefit": 20,
+    "characterclass": 24,
+    "classfeature": 352,
+    "classfeatureitem": 1816,
+    "condition": 15,
+    "conditiondescription": 15,
+    "creature": 331,
+    "creatureaction": 989,
+    "creatureactionattack": 390,
+    "creaturetrait": 329,
+    "creaturetype": 14,
+    "creaturetypedescription": 14,
+    "crossreference": 45,
+    "damagetype": 13,
+    "damagetypedescription": 13,
+    "document": 2,
+    "feat": 17,
+    "featbenefit": 35,
+    "gamesystem": 3,
+    "item": 215,
+    "itemcategory": 25,
+    "itemrarity": 6,
+    "language": 24,
+    "license": 3,
+    "magicitem": 775,
+    "publisher": 2,
+    "rule": 228,
+    "ruleset": 21,
+    "service": 30,
+    "size": 6,
+    "skill": 18,
+    "skilldescription": 18,
+    "species": 9,
+    "speciestrait": 51,
+    "spell": 339,
+    "spellcastingoption": 682,
+    "spellschool": 8,
+    "weapon": 38,
+    "weaponproperty": 17,
+    "weaponpropertyassignment": 108
+  },
+  "dataStatus": {
+    "invalid": 11,
+    "mapped": 7096
+  },
+  "categoryFixtures": [
+    {
+      "category": "ability",
+      "id": "d2409adb-130e-8ea9-8156-25c6c017655f",
+      "model": "api_v2.ability",
+      "key": "cha",
+      "sha256": "3e35d670f4aae0daeb2f81f4ba5521313dd96356092e65594d84f891229cd5cb"
+    },
+    {
+      "category": "abilitydescription",
+      "id": "146bf64d-b44f-8fd7-b169-9467cd2e0157",
+      "model": "api_v2.abilitydescription",
+      "key": "srd-2024_cha",
+      "sha256": "c805e43b9d438e54a1f4c93d8c496f76dfa79c07161a810f8a9c5e40b00ad96d"
+    },
+    {
+      "category": "alignment",
+      "id": "46eeebcd-519e-88f2-ba76-4a9a4a4f5b8d",
+      "model": "api_v2.alignment",
+      "key": "chaotic-evil",
+      "sha256": "86846143e35b547617020c036ca14eca18d7517ef1fd7e333cc7abfac10cbd2c"
+    },
+    {
+      "category": "alignmentdescription",
+      "id": "f42e5f92-6037-805e-b92e-0aa3c3309ebf",
+      "model": "api_v2.alignmentdescription",
+      "key": "srd-2024_chaotic-evil",
+      "sha256": "882301c9815c28f07dd2cbae2e2730c941832094eb19454292323093ff448f3f"
+    },
+    {
+      "category": "armor",
+      "id": "fa63ee01-5351-899f-8333-274a36c5bef1",
+      "model": "api_v2.armor",
+      "key": "srd-2024_breastplate",
+      "sha256": "5fda7f6c0cc8c22a25359edb5f5b647dd391ae8019cb48fd47a40aee41c625cd"
+    },
+    {
+      "category": "background",
+      "id": "5d9772cf-e5aa-8919-8f8d-b66c45999177",
+      "model": "api_v2.background",
+      "key": "srd-2024_acolyte",
+      "sha256": "1abf2711e23deb51dbff5a5877a4e5685262724d09a7b804e5ee4883faf6b37a"
+    },
+    {
+      "category": "backgroundbenefit",
+      "id": "23fce083-344d-861f-8b41-0286e788d91b",
+      "model": "api_v2.backgroundbenefit",
+      "key": "srd-2024_acolyte_ability-scores",
+      "sha256": "d94cab1d773e5ce46a3afdb6ed0bd533a592a2080afc1ac94d2de7c062dec84f"
+    },
+    {
+      "category": "characterclass",
+      "id": "088c3aba-9d67-8e56-9479-e16c26e3a70e",
+      "model": "api_v2.characterclass",
+      "key": "srd-2024_barbarian",
+      "sha256": "cb063354ab2271c48fbaa1180074b1b53064b2ed9a3bd7698d67ca9f85dc3d2a"
+    },
+    {
+      "category": "classfeature",
+      "id": "324317c4-8ea6-813d-bc6e-24c974b431f4",
+      "model": "api_v2.classfeature",
+      "key": "srd-2024_barbarian_ability-score-improvement",
+      "sha256": "46a6a948bab20531329b772bf75a0390a19be22099fe0cb96a072f9f869830ec"
+    },
+    {
+      "category": "classfeatureitem",
+      "id": "09febb8e-98d3-87a6-bfe0-06fef3ba6a13",
+      "model": "api_v2.classfeatureitem",
+      "key": "srd-2024_barbarian_ability-score-improvement_12",
+      "sha256": "b3d0f9b7a5a8eb7a78eab5d5f7bea7a46d9877c9f7a86b1b710416ae07cd7274"
+    },
+    {
+      "category": "condition",
+      "id": "92114e96-a8f7-8153-8111-fc26a4acf85f",
+      "model": "api_v2.condition",
+      "key": "blinded",
+      "sha256": "e07a3e6dde3ce4d75115942ce6cbb60b06317f73d5bca87b0c4bf218c26626ed"
+    },
+    {
+      "category": "conditiondescription",
+      "id": "8eccdc34-0231-8846-aa47-57714f94d113",
+      "model": "api_v2.conditiondescription",
+      "key": "srd-2024_blinded",
+      "sha256": "322ff1fac5246c98e1d644410f452ed937998b01db0b53c8636600afb98d3ed8"
+    },
+    {
+      "category": "creature",
+      "id": "1e28709d-4268-859e-b96b-6ca4ca0f88bd",
+      "model": "api_v2.creature",
+      "key": "srd-2024_aboleth",
+      "sha256": "1fac0620e30f32b1beadcd273fdd1cefa6e9d0d3a00ef76370740bfe8481119b"
+    },
+    {
+      "category": "creatureaction",
+      "id": "9e2a580e-0222-84dd-bb8b-ac18e4086409",
+      "model": "api_v2.creatureaction",
+      "key": "srd-2024_aboleth_consume-memories",
+      "sha256": "a154c8e6e605c97a704618ad47d252d679ace9fe507cf07ccd1ef32d31c2d8c1"
+    },
+    {
+      "category": "creatureactionattack",
+      "id": "2e4372f2-3a73-83a1-9393-f622672a1a76",
+      "model": "api_v2.creatureactionattack",
+      "key": "srd-2024_aboleth_tentacle_tentacle-attack",
+      "sha256": "b3ff3a4f0a40c88ddf4630493f9f65b7327e87f2731e8a140d7f71eda916cf71"
+    },
+    {
+      "category": "creaturetrait",
+      "id": "4627f568-a5ac-8d04-a615-93a214eff541",
+      "model": "api_v2.creaturetrait",
+      "key": "srd-2024_aboleth_amphibious",
+      "sha256": "358b3044e776127f551587af6a4abc7c76db1841d8c68deb57388169e06c7c7c"
+    },
+    {
+      "category": "creaturetype",
+      "id": "553ae05d-6fee-8a36-a5a8-cfd9aea4f44e",
+      "model": "api_v2.creaturetype",
+      "key": "aberration",
+      "sha256": "7e3064e8754cbbff11c1e46a35985164b2d3cf8d2a4c88f3283d9be9cdfb933b"
+    },
+    {
+      "category": "creaturetypedescription",
+      "id": "51603869-5aed-8b4c-8ebe-c661cc4c9ed6",
+      "model": "api_v2.creaturetypedescription",
+      "key": "srd-2024_aberration",
+      "sha256": "77a5382916389bed2f459ac22f2794ca973f7d81f9fe7976951db37d2ef13bac"
+    },
+    {
+      "category": "crossreference",
+      "id": "74834738-a210-82c2-8a4b-233d0e432dfd",
+      "model": "api_v2.crossreference",
+      "key": "srd-2024_acolyte_feat_srd-2024_magic-initiate",
+      "sha256": "7c145936d33eacc05cf26b2033edb9c29a3fa59fec2962a29acea17434db2515"
+    },
+    {
+      "category": "damagetype",
+      "id": "e5bfe51b-b601-84b9-bf8b-324edcbc6329",
+      "model": "api_v2.damagetype",
+      "key": "acid",
+      "sha256": "e150c6d6ec02d0866f64a2e10c237426e0a382ca2b656e5f4cf825342030ca8e"
+    },
+    {
+      "category": "damagetypedescription",
+      "id": "d4927734-5ac3-8d0d-8984-f3a44e845e0d",
+      "model": "api_v2.damagetypedescription",
+      "key": "srd-2024_acid",
+      "sha256": "b76108f1f0d6b72c6e82cba44bd6a9e581395da1d55540f9ef115843c15258f9"
+    },
+    {
+      "category": "document",
+      "id": "f8e61fab-3fde-8fcc-aa2b-bdf64de526e6",
+      "model": "api_v2.document",
+      "key": "core",
+      "sha256": "6d05885481ecd3bc295b7421746979e2e6a06acd25d355b9f5d86bf43fd1b14f"
+    },
+    {
+      "category": "feat",
+      "id": "b02425f0-6ae8-8afb-a85c-8f885477b611",
+      "model": "api_v2.feat",
+      "key": "srd-2024_ability-score-improvement",
+      "sha256": "3935b3ae72a4a3279b206f6c6924cc63265b81ebdea9334397f1d217638ff72f"
+    },
+    {
+      "category": "featbenefit",
+      "id": "975ad5bf-a4ea-894e-a58b-60860de75ecb",
+      "model": "api_v2.featbenefit",
+      "key": "srd-2024_ability-score-improvement_1",
+      "sha256": "b780a48aa6083a7a2f9587133ba01d49394e10eb0b60e1577739ae8cab66c573"
+    },
+    {
+      "category": "gamesystem",
+      "id": "0654c62e-5a06-81d1-8baa-a14312fbd446",
+      "model": "api_v2.gamesystem",
+      "key": "5e-2014",
+      "sha256": "7816ee01aa01c5cb91fc8571e736611fad76d318ff11dd365451dec2435dd58b"
+    },
+    {
+      "category": "item",
+      "id": "f8fcc449-c7bf-82fc-9620-0de7c90674cf",
+      "model": "api_v2.item",
+      "key": "srd-2024_acid",
+      "sha256": "921f81babc0a50cd7491c5b0f1b60d5d755904de0cdebeaec70d441e7e344ea8"
+    },
+    {
+      "category": "itemcategory",
+      "id": "fa72367c-efdf-8768-824b-1b5ba80dca52",
+      "model": "api_v2.itemcategory",
+      "key": "adventuring-gear",
+      "sha256": "d6fcae9db07358ed8dfff86ebef114917a59edab8880c3441c4c030fe097e47c"
+    },
+    {
+      "category": "itemrarity",
+      "id": "f1469f3f-f65b-8a89-a234-98807c00f64e",
+      "model": "api_v2.itemrarity",
+      "key": "artifact",
+      "sha256": "548170f2fa201cccb0fad3acf2461dcdc1e3851166cb1a3bcdfd469fdef68fea"
+    },
+    {
+      "category": "language",
+      "id": "693cd2a5-1b49-8c38-8000-22b69e168d4d",
+      "model": "api_v2.language",
+      "key": "abyssal",
+      "sha256": "486fa304101bfcb24544e3ec6ce92d7a146292ced98f1f6c236df813883d90eb"
+    },
+    {
+      "category": "license",
+      "id": "b275a085-09f8-8d65-a84b-577f82b0645a",
+      "model": "api_v2.license",
+      "key": "cc-by-40",
+      "sha256": "4611e0b71c1eec82af9bff0ead00b2874ecea0ab9d03aa499866a7aaf823b035"
+    },
+    {
+      "category": "magicitem",
+      "id": "a562a180-6d3f-876e-b363-ff237a10df9a",
+      "model": "api_v2.magicitem",
+      "key": "srd-2024_adamantine-armor-breastplate",
+      "sha256": "5caef24a087b825e55ca25c4dfd77ad7c2e0dcca2621e4054def9f0c87b286f4"
+    },
+    {
+      "category": "publisher",
+      "id": "d99e588b-959a-8681-93fd-a88a1801f772",
+      "model": "api_v2.publisher",
+      "key": "open5e",
+      "sha256": "d769ebff118f8abfdd29b9657532d6731c1cab520d207f4a96dd43d5766c8b64"
+    },
+    {
+      "category": "rule",
+      "id": "5ce8b2a3-d10c-8ff4-867b-16000c512a71",
+      "model": "api_v2.rule",
+      "key": "srd-2024_combat_cover",
+      "sha256": "7dd057001140ca70739caaa830adce0b225325d70b6ceec180be54fda9b2d61c"
+    },
+    {
+      "category": "ruleset",
+      "id": "2c68e257-0429-8bfd-aec0-9670e64ff6da",
+      "model": "api_v2.ruleset",
+      "key": "srd-2024_combat",
+      "sha256": "07c6f70248f14406a32d9c6bdf8396b483b83f91e2749de0e4f54491e825359e"
+    },
+    {
+      "category": "service",
+      "id": "be69fdfa-e4ab-88ee-9192-efbe4949b929",
+      "model": "api_v2.service",
+      "key": "srd-2024_lifestyle-aristocratic",
+      "sha256": "d13227d6e53b4146ba9810c365577135ed35bb9691a1e2e6241762e21f68e367"
+    },
+    {
+      "category": "size",
+      "id": "d61b23bb-8d83-8464-9111-726c7104e625",
+      "model": "api_v2.size",
+      "key": "gargantuan",
+      "sha256": "6257f82f993981d8621897a812250e6c6fc0aa5b4a682b2aa33176db73703820"
+    },
+    {
+      "category": "skill",
+      "id": "61cdcd06-8f7b-822a-ba26-c9457c39009e",
+      "model": "api_v2.skill",
+      "key": "acrobatics",
+      "sha256": "e54e70acf48786bdcfaa908824f681c7c5e8b1c95b94bfb1142d94f8c105ec64"
+    },
+    {
+      "category": "skilldescription",
+      "id": "c556c516-5866-860b-8fa6-5948dfb3fb98",
+      "model": "api_v2.skilldescription",
+      "key": "srd-2024_acrobatics",
+      "sha256": "4039d5c7db3d170375943add208f948b60583c1f42ab5e9df2a24173decd370d"
+    },
+    {
+      "category": "species",
+      "id": "84cfbbe5-7afd-8dd5-abea-4ae2d902b2f0",
+      "model": "api_v2.species",
+      "key": "srd-2024_dragonborn",
+      "sha256": "22daeb697b5abe7b91d7bfc9b8b1c45ce2559a7664c515f7e63efd0fad5d0f27"
+    },
+    {
+      "category": "speciestrait",
+      "id": "bd8ccf82-54d6-8fd9-b54e-98ba04adbf82",
+      "model": "api_v2.speciestrait",
+      "key": "srd-2024_dragonborn_breath-weapon",
+      "sha256": "849bf8e1f609780030c690c5a44dcc0884787e8048cd97c90992fd6adb6acc84"
+    },
+    {
+      "category": "spell",
+      "id": "2aa07d34-a8dd-88ff-9fe3-2913c29efa7d",
+      "model": "api_v2.spell",
+      "key": "srd-2024_acid-arrow",
+      "sha256": "139c4d46f51fd434c4c86d341201977a59964d4f235b7335b46b52ed33c468de"
+    },
+    {
+      "category": "spellcastingoption",
+      "id": "97150fc2-e8d7-8700-9ce0-39fca614e63c",
+      "model": "api_v2.spellcastingoption",
+      "key": 10000,
+      "sha256": "ddb87e1aac9691c2463a386f2231d7b5fe9eb1273454a1b56e48f1ced5de0757"
+    },
+    {
+      "category": "spellschool",
+      "id": "95e39c6a-6f4f-8f46-a664-5d68ab1b4885",
+      "model": "api_v2.spellschool",
+      "key": "abjuration",
+      "sha256": "8c63aa6a081807b0cac57607b5c5c7f51a765cbdd5c5920f52b37f9366d0b737"
+    },
+    {
+      "category": "weapon",
+      "id": "47707213-0718-81c9-ae80-f22bffa79a66",
+      "model": "api_v2.weapon",
+      "key": "srd-2024_battleaxe",
+      "sha256": "efae13fdca8207dc53703641b00d05e030203d2717dd251c0145fc2f7dbd0d1d"
+    },
+    {
+      "category": "weaponproperty",
+      "id": "9382ec13-bff7-893d-9fa2-3465762c1990",
+      "model": "api_v2.weaponproperty",
+      "key": "srd-2024_ammunition-wp",
+      "sha256": "00c2ee82467dba1e043813e17ad43ffc5135fb39e502ea608e946d57dd24f1b2"
+    },
+    {
+      "category": "weaponpropertyassignment",
+      "id": "118c1beb-7db1-8605-98d4-7679c8e9c391",
+      "model": "api_v2.weaponpropertyassignment",
+      "key": "srd-2024_battleaxe_topple",
+      "sha256": "c1b93bc0a4bd196f61819ffebf5698cb11028789544ca659a8d81430c123a39f"
+    }
+  ]
+}
