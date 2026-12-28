@@ -32,6 +32,14 @@ export class CommandAuthority {
     });
   }
 
+  /** Trusted host recovery/checkpoint work shares command ordering without holding a read transaction. */
+  maintenance<T>(operation: () => T): Promise<T> {
+    return this.queue.run(() => {
+      const value = operation();
+      if (value && typeof (value as { then?: unknown }).then === 'function') throw new Error('Maintenance must be synchronous');
+      return value;
+    });
+  }
   query<T>(builder: (reader: CommandReader) => T) {
     return this.queue.run(() => this.store.project(builder));
   }

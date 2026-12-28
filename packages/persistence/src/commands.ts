@@ -37,6 +37,10 @@ function canonical(value: unknown): string {
     .sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([k, v]) => JSON.stringify(k) + ':' + canonical(v)).join(',') + '}';
   return JSON.stringify(value);
 }
+export function commandFingerprint(command: WorldCommand): string {
+  const { requestId: _requestId, ...identity } = command;
+  return canonical(identity);
+}
 const key = (ref: RecordReference): string => `${ref.kind}:${ref.recordId}`;
 export function currentRevision(db: Database.Database): number {
   return db.prepare('SELECT revision FROM world_revision WHERE singleton = 1').pluck().get() as number;
@@ -56,7 +60,7 @@ export function executeCommand(db: Database.Database, reader: CommandReader, wor
   const command = worldCommandSchema.parse(input);
   if (command.worldInstanceId !== worldInstanceId) throw new Error('World mismatch');
   const { requestId: _requestId, ...identity } = command;
-  const fingerprint = canonical(identity);
+  const fingerprint = commandFingerprint(command);
   return db.transaction(() => {
     const existing = db.prepare('SELECT fingerprint, response FROM command_outcomes WHERE commandId = ?')
       .get(command.commandId) as { fingerprint: string; response: string } | undefined;

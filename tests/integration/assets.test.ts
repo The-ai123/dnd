@@ -173,11 +173,11 @@ it('upgrades a B02 world without losing records and freezes its existing empty a
   repository.close();
   opened.pop();
   const legacy = new Database(join(repository.folder, 'world.sqlite'));
-  legacy.exec('DROP TABLE world_checkpoints; DROP TABLE record_revisions; DROP TABLE command_journal; DROP TABLE command_outcomes; DROP TABLE world_revision; DROP TABLE record_asset_references; DROP TABLE record_asset_versions; DROP TABLE original_assets; PRAGMA user_version = 2');
+  legacy.exec('DROP TRIGGER immutable_recovery_update; DROP TRIGGER immutable_recovery_delete; DROP TABLE recovery_events; DROP TABLE world_checkpoints; DROP TABLE record_revisions; DROP TABLE command_journal; DROP TABLE command_outcomes; DROP TABLE world_revision; DROP TABLE record_asset_references; DROP TABLE record_asset_versions; DROP TABLE original_assets; PRAGMA user_version = 2');
   legacy.close();
   const upgraded = WorldRepository.open(repository.folder, repository.worldInstanceId);
   opened.push(upgraded);
-  expect(upgraded.schemaVersion).toBe(5);
+  expect(upgraded.schemaVersion).toBe(6);
   expect(upgraded.get(reference(entity))).toEqual(entity);
   const asset = upgraded.importAsset(source());
   expect(() => upgraded.write(entity, [], [asset.hash])).toThrow(/immutable/);

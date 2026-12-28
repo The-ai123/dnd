@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 28, 2026. B06, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
+Updated: December 28, 2026. B06, B08, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
 
 ## 1. Status rules
 
@@ -46,7 +46,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | B05 | Canonical identities, sessions, clocks, reservations | Complete | Codex — B05 session chat (`codex/b05-sessions`) | B04 | Build |
 | B06 | Session action groups, conflict-aware undo/redo, completion | Complete | Codex — B06 history chat (`d6678f1`, integrated) | B05 | Build |
 | B07 | Durable editor/draft versions and checkpoints | Complete | Codex - B07 chat (`codex/b07-document-revisions`) | B04, A05 | Build |
-| B08 | In-flight job/action and filesystem-intent recovery | To Do | — | B06, B07 | Build |
+| B08 | In-flight job/action and filesystem-intent recovery | Complete | Codex — B08 recovery chat (`0055280`, integrated) | B06, B07 | Build |
 | S02 | Open5e adapter, corrections and normalized content schemas | Complete | Codex — S02 chat | S01, A02A, A05, B01, B07 | Build |
 | S03 | Reproducible offline bundle, attribution and data regression | Complete | Codex — S03 completion | S02 | Build |
 | C01 | Consistent snapshot/asset-manifest backups | To Do | — | B03, B04, B08 | Build |
@@ -85,10 +85,10 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 
 - **To Do:** remaining tasks in the table above.
 - **Active:** no live S03 owner remains; S03 acceptance is complete. E02 integration and acceptance are complete.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, E01 and E02.
+- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, E01, E02 and B08.
 - **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. S02/S03 content is included in the authorized content publication; existing deletions remain excluded.
 - **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites.
+- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. C01 and F01 are prerequisite-ready; F03 still requires F02. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites.
 
 ### Current ready work after S03 acceptance
 
@@ -96,7 +96,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B08 / F01 | Recovery intents / initiative and resources | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
+| B08 / C01 / F01 | B08 Complete; C01 backups and F01 rules ready | Consume [B08](docs/contracts/B08.md) and [B06](docs/contracts/B06.md); F03 still needs F02 |
 | S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 still requires C07 |
 | C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Complete and integrated into main | Public/private projections and epochs verified; E04/E07/E08 retain other prerequisites |
@@ -449,3 +449,19 @@ E02 is **Complete and integrated** from `codex/e02-image-tiles` (`2aac527`, impl
 Combined validation passes TypeScript, **all 158 tests in sixteen files**, Windows packaging and the packaged two-window/native/tile/privacy/workspace smoke test (10.8 seconds; runner 12.7 seconds). The expected unauthorized-workspace-sender message is a negative test. The final package uses a plain temporary directory so sharp/libvips native libraries are unpacked; the initial hidden-temp build was replaced. No dependency, database-schema or production timeout changes are needed. G03 retains physical mixed-monitor/4K performance certification.
 
 Main's eighteen original tracked deletions remain deleted. Concurrent C07 implementation and its Active claim remain unpublished and preserved, including shared host/board edits. C07 is separately owned; D01/D02 remain gated on C07, and E03 remains gated on D02. B08 and F01 remain prerequisite-ready. See [E02 contract](docs/contracts/E02.md).
+
+### B08 completed implementation — December 28, 2026
+
+Codex — B08 recovery chat owns branch codex/b08-recovery in .cache/b08. Prerequisites B06/B07 are integrated. Write scope: packages/persistence/src/recovery.ts, commands.ts, repositories.ts and index.ts; packages/engine/src/commands.ts; tests/integration/recovery.test.ts and schema-version migration fixtures; docs/contracts/B08.md; WORK_BOARD.md, IMPLEMENTATION_PLAN.md and IMPLEMENTATION_STATUS.md. Existing main deletions and other worktrees remain untouched. Recovery APIs run on the authority queue and retain acknowledged phases and saved outcomes; downstream import/backup/rules UI is not claimed.
+
+
+
+B08 is Complete on this isolated branch after implementation review. World/catalog schemas are 6/1. Append-only recovery events retain versioned operation phases and choices; exact prepared commands reconcile against fingerprint-checked durable outcomes, retaining acknowledged action groups and cursor behavior. Trusted maintenance runs on the command queue without a transaction during storyteller input. Resumable original imports verify expected content and recover publication before metadata/acknowledgement; orphan cleanup accepts only recognized safe leaf files and preserves originals and unknown files. See [B08 consumer contract](docs/contracts/B08.md).
+
+Validation: TypeScript passes. All 15 B08 cases pass, including actual child-process exits before/after command COMMIT and original publication, restart choices, stale/durable conflicts, schema-5 upgrade, immutable recovery history, source disappearance and linked-directory/hard-link cleanup protection. The complete regression run passed 161 of 162 tests in sixteen files; its sole failure was the existing default seed load exceeding its 5-second test deadline. That case passed on targeted retry with a 60-second CLI timeout (10.055 seconds), without modifying production or test defaults; all 162 distinct cases are verified. No source/content/dependency changes or packaging claim is included.
+
+This completion applies to codex/b08-recovery, based on dadaa74. Main integration/publication is separate because main retains eighteen original deletions and other chats own concurrent C07/E02 work. C01 can consume B08 once this branch is integrated; F03 still requires F02. No downstream task is claimed.
+
+### B08 main integration — December 28, 2026
+
+User authorized merging B08 into main and updating GitHub and the TODO board. Integration retains main `981e775` and B08 `0055280`; world/catalog schemas are 6/1. Earlier B08 branch-pending statements are historical and superseded by this acceptance. C01 is now prerequisite-ready; F03 still requires F02. C07 local acceptance and all unpublished implementation files remain preserved outside this publication, along with the eighteen original local deletions. No downstream task is claimed.
