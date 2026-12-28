@@ -6,6 +6,7 @@ import { channels, privateSnapshotSchema, workspaceActionSchema, workspaceViewSc
 import type { WindowRole } from '@dnd/domain';
 import { WorkerClient } from './worker-client';
 import { handleIpcRequest } from './ipc-boundary';
+import { libraryActionSchema, libraryViewSchema } from '../../../packages/contracts/src/library';
 
 declare const STORYTELLER_WINDOW_VITE_DEV_SERVER_URL: string | undefined;
 declare const PLAYER_WINDOW_VITE_DEV_SERVER_URL: string | undefined;
@@ -89,6 +90,10 @@ void app.whenReady().then(async () => {
         return response;
       }));
   }
+  ipcMain.handle('storyteller:library', async (event, input: unknown) => {
+    if (roles.get(event.sender.id) !== 'storyteller' || !event.senderFrame || event.senderFrame !== event.sender.mainFrame) throw new Error('Unauthorized library sender');
+    return libraryViewSchema.parse(await engine.call('library', libraryActionSchema.parse(input)));
+  });
   ipcMain.handle('storyteller:workspace', async (event, input: unknown) => {
     if (roles.get(event.sender.id) !== 'storyteller' || event.senderFrame !== event.sender.mainFrame) throw new Error('Unauthorized workspace sender');
     const view = workspaceViewSchema.parse(await engine.call('workspace', workspaceActionSchema.parse(input)));

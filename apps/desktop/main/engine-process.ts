@@ -1,4 +1,6 @@
 import { WorkspaceHost } from './workspace';
+import { LibraryHost } from './library';
+import { libraryActionSchema } from '../../../packages/contracts/src/library';
 import { mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
@@ -13,6 +15,7 @@ const scenes = new ScenePublisher(Date.now());
 let snapshot: PrivateSnapshot | undefined;
 let catalog: CatalogRepository | undefined;
 let workspace: WorkspaceHost;
+let library: LibraryHost;
 let frozen = false;
 process.parentPort?.on('message', ({ data }: { data: { id: number; method: string; input?: unknown } }) => {
   void queue.run(async () => {
@@ -33,6 +36,7 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
         }
         catalog = storage;
         workspace = new WorkspaceHost(catalog);
+        library = new LibraryHost(catalog, () => workspace.active);
         frozen = workspace.active !== null;
         const worldInstanceId = randomUUID();
         const projection = scenes.publish(worldInstanceId, 0,
@@ -47,10 +51,12 @@ process.parentPort?.on('message', ({ data }: { data: { id: number; method: strin
           privateNotes: 'Synthetic compatibility scene. Workspace navigation uses the private workspace bridge.',
         };
         result = snapshot;
+      } else if (data.method === 'library') {
+        result = library.run(libraryActionSchema.parse(data.input));
       } else if (data.method === 'workspace') {
         const before = JSON.stringify(workspace.active);
         result = workspace.run(data.input as Parameters<WorkspaceHost['run']>[0]);
-        if (JSON.stringify(workspace.active) !== before) frozen = true;
+        if (JSON.stringify(workspace.active) !== before) { frozen = true; library.invalidatePreviews(); }
         if (frozen && snapshot && snapshot.publicScene.identity.context !== 'frozen') {
           const publicScene = scenes.freeze();
           snapshot = { ...snapshot, publicScene,
