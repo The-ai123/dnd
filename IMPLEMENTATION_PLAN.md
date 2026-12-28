@@ -139,3 +139,12 @@ S03 is **Complete locally** — December 26, 2026. The approved production seed 
 TypeScript, all **147 integration/geometry tests in fifteen files** and six snapshot tests pass. The full run passed 144 cases; three stale assertions in the bundle file were corrected (original grant provenance, expanded comparison count and model-qualified identity), then all 26 cases in that file passed. The suite includes a standalone default seed load with source reads and networking forbidden. Verification uses `.cache/s03/verification` to preserve the eighteen original tracked deletions and independent B06/C05/E01 integrations. Earlier development generations remain in ignored `.cache/s03/intermediate-bundles`.
 
 See [S03 acceptance contract](docs/contracts/S03.md), [source review](docs/content/S03_PARITY_REVIEW.md), [attestation](docs/content/baseline-review.json) and [production bundle report](docs/content/s03-bundle-report.json). This satisfies D01's S03 dependency; C07 and D01's other prerequisites remain. F05 executable mechanics, durable installation and editor integration retain their separate scope. No commit, push or deployment is included.
+
+
+## E02 main integration — December 28, 2026
+
+E02 is **Complete and integrated** from `codex/e02-image-tiles` (`2aac527`, implementation `8981a63`) with published S02/S03 main `dadaa74`. The host retains C05 workspace actions and E01 role/frozen-scene enforcement while adding the native pyramid worker, synthetic tile protocol and bounded viewport renderer. The merged packaged regression uses the tiled renderer through workspace switching and retains the held player canvas.
+
+Combined validation passes TypeScript, **all 158 tests in sixteen files**, Windows packaging and the packaged two-window/native/tile/privacy/workspace smoke test (10.8 seconds; runner 12.7 seconds). The expected unauthorized-workspace-sender message is a negative test. The final package uses a plain temporary directory so sharp/libvips native libraries are unpacked; the initial hidden-temp build was replaced. No dependency, database-schema or production timeout changes are needed. G03 retains physical mixed-monitor/4K performance certification.
+
+Main's eighteen original tracked deletions remain deleted. Concurrent C07 implementation and its Active claim remain unpublished and preserved, including shared host/board edits. C07 is separately owned; D01/D02 remain gated on C07, and E03 remains gated on D02. B08 and F01 remain prerequisite-ready. See [E02 contract](docs/contracts/E02.md).

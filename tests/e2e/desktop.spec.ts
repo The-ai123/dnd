@@ -16,7 +16,47 @@ test('packaged offline windows, native probes and public authority boundary', as
     await expect(storyteller.getByText('Backup verified', { exact: true })).toBeVisible();
     await expect(storyteller.getByText('Catalog schema 1 ready', { exact: true })).toBeVisible();
     await expect(storyteller.getByText('Tile generation verified', { exact: true })).toBeVisible();
-    await expect(player.locator('[data-renderer="webgl"] canvas')).toBeVisible();
+    await expect(player.locator('[data-renderer="webgl-tiles"] canvas')).toBeVisible();
+    await expect.poll(async () => Number(await player.locator('[data-tile-count]').getAttribute('data-tile-count'))).toBeGreaterThan(0);
+    await expect(player.locator('[data-tile-error]')).toHaveCount(0);
+    // Emulate two monitor scales; verify physical canvas resolution and loaded tile budget.
+    const cdp = await player.context().newCDPSession(player);
+    for (const deviceScaleFactor of [1, 2]) {
+      await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 1080, deviceScaleFactor, mobile: false });
+      // CDP emulation does not consistently emit the native monitor-change resize event.
+      await player.evaluate(() => window.dispatchEvent(new Event('resize')));
+      await expect.poll(() => player.locator('canvas').evaluate(canvas => (canvas as HTMLCanvasElement).width / canvas.clientWidth)).toBe(deviceScaleFactor);
+      await expect.poll(async () => Number(await player.locator('[data-tile-count]').getAttribute('data-tile-count'))).toBeGreaterThan(0);
+      const bytes = Number(await player.locator('[data-tile-bytes]').getAttribute('data-tile-bytes'));
+      expect(bytes).toBeLessThanOrEqual(32 * 1024 ** 2);
+    }
+    await cdp.send('Emulation.clearDeviceMetricsOverride'); await cdp.detach();
+    const blockedTile = await player.evaluate(async () => (await fetch('dnd-tile://compat/99/0/0')).status);
+    expect(blockedTile).toBe(404);
+    const nativeJobs = await application.evaluate(async ({ app, utilityProcess }, worldFolder) => {
+      const child = utilityProcess.fork(`${app.getAppPath()}/.vite/build/asset-process.cjs`, [], { stdio: 'pipe' });
+      type Reply = { id: number; result?: { hash: string; manifest: { version: number } }; error?: string; code?: string };
+      function call(id: number, method: string, input: unknown): Promise<Reply> {
+        return new Promise((resolve, reject) => {
+          const timer = setTimeout(() => { child.removeListener('message', listener); reject(new Error('Native job timed out')); }, 15000);
+          const listener = (reply: Reply) => {
+            if (reply.id !== id) return;
+            clearTimeout(timer); child.removeListener('message', listener); resolve(reply);
+          };
+          child.on('message', listener); child.postMessage({ id, method, input });
+        });
+      }
+      try {
+        const probe = await call(1, 'probe', worldFolder);
+        if (!probe.result) throw new Error(probe.error);
+        const cancelled = call(2, 'pyramid', { worldFolder, hash: probe.result.hash });
+        const cancelAck = call(3, 'cancel', 2);
+        const cancellation = await cancelled; await cancelAck;
+        const retried = await call(4, 'pyramid', { worldFolder, hash: probe.result.hash });
+        return { cancellation: cancellation.code, retried: retried.result?.manifest.version };
+      } finally { child.kill(); }
+    }, testInfo.outputPath('native-image-jobs'));
+    expect(nativeJobs).toEqual({ cancellation: 'CANCELLED', retried: 1 });
     await expect(player.getByRole('alert')).toHaveCount(0);
     const security = await player.evaluate(async () => {
       const scene = await window.player.snapshot();
@@ -98,7 +138,7 @@ test('packaged offline windows, native probes and public authority boundary', as
     await expect(storyteller.getByRole('heading', { name: 'Library', exact: true })).toBeVisible();
     await storyteller.reload();
     await expect(storyteller.getByRole('heading', { name: 'Library', exact: true })).toBeVisible();
-    await expect(player.locator('[data-renderer="webgl"] canvas')).toBeVisible();
+    await expect(player.locator('[data-renderer="webgl-tiles"] canvas')).toBeVisible();
     await storyteller.getByRole('button', { name: 'Home', exact: true }).click();
     await storyteller.getByRole('button', { name: 'Play', exact: true }).last().click();
     await expect(storyteller.getByRole('navigation', { name: 'Workspace tabs' }).getByRole('button', { name: 'Play', exact: true })).toHaveCount(1);
@@ -110,7 +150,7 @@ test('packaged offline windows, native probes and public authority boundary', as
     await storyteller.getByRole('button', { name: 'Open player display' }).click();
     await expect.poll(() => application.windows().length).toBe(2);
     const reopened = application.windows().find(window => window !== storyteller)!;
-    await expect(reopened.locator('[data-renderer="webgl"] canvas')).toBeVisible();
+    await expect(reopened.locator('[data-renderer="webgl-tiles"] canvas')).toBeVisible();
     await expect(reopened.getByRole('alert')).toHaveCount(0);
   } finally { await application.close(); }
 });

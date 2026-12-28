@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 26, 2026. B06, C05 and E01 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
+Updated: December 28, 2026. B06, C05, E01 and E02 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
 
 ## 1. Status rules
 
@@ -63,7 +63,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | D05 | Notes/quests/lore with rich text and record links | To Do | — | D01, C06 | Build |
 | D06 | Tiered loot/shop generation drafts/finalized stock | To Do | — | D01, B07 | Build |
 | E01 | Private/public scene projections and epochs | Complete | Codex — E01 chat (`5acd0e6`, integrated) | B04, B05 | Build |
-| E02 | Tile-image jobs, GPU cache and viewport renderer | To Do | — | A03, B03 | Build |
+| E02 | Tile-image jobs, GPU cache and viewport renderer | Complete | Codex — E02 integration (`2aac527`) | A03, B03 | Build |
 | E03 | Geometry editor/grid/scale/cameras | To Do | — | A04, E02, D02 | Build |
 | E04 | Square tokens/stacks/health/conditions/selection/targets | To Do | — | E01, E03, A05 | Build |
 | E05 | Hover/retained/pinned inspectors and party HP panel | To Do | — | E04, D01 | Build |
@@ -84,11 +84,11 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** no live S03 owner remains; S03 acceptance is complete. E02 awaits separate integration.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05 and E01.
+- **Active:** no live S03 owner remains; S03 acceptance is complete. E02 integration and acceptance are complete.
+- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, E01 and E02.
 - **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. S02/S03 content is included in the authorized content publication; existing deletions remain excluded.
 - **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 has a separate completed branch awaiting integration and verification; E04/E07/E08 retain their other prerequisites.
+- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 is integrated; E03 still requires D02, and E04/E07/E08 retain their other prerequisites.
 
 ### Current ready work after S03 acceptance
 
@@ -100,7 +100,7 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 | S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 still requires C07 |
 | C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Complete and integrated into main | Public/private projections and epochs verified; E04/E07/E08 retain other prerequisites |
-| E02 | Production image tile jobs, GPU cache and viewport rendering | Separate completed branch `codex/e02-image-tiles` at `2aac527`; integrate and verify independently before updating its main status |
+| E02 | Complete and integrated from `codex/e02-image-tiles` (`2aac527`) | TypeScript, 158 tests and packaged native/tile/privacy/workspace smoke pass; E03 still needs D02 |
 
 Keep shared persistence, contracts, migrations, native dependencies and root status files under one integrator when scopes overlap. No downstream task is claimed by this integration.
 
@@ -435,3 +435,17 @@ All earlier S03 To Do/pending/review-only handoffs above are historical and supe
 The user requested “update git and TODO and list what is next”. Publish the completed S02/S03 implementation, reviewed production seed, source/correction evidence, regression fixtures and current status documents on main. Preserve all eighteen original tracked deletions and `.worktrees/`; exclude Python caches and temporary verification output. The earlier no-publication statements describe the implementation scope before this new authorization.
 
 Recommended next: **C07**, global library/campaign-copy/update workflows (B03/B07/C05 complete), then **D01**, editors and bundled-data integration, and **D02**, saved location/area templates. Independent ready work is **B08**, recovery of in-flight work, and **F01**, initiative/actions/resources. **E02** already has a separate completed branch; integrate and verify it before changing its main-board status. No downstream implementation is claimed by this publication.
+
+
+## E02 integration claim (completed below)
+
+User requested integration of completed `codex/e02-image-tiles` (`2aac527`, implementation `8981a63`) into current main, retaining S02/S03 and B06/C05/E01. Codex owns this isolated integration checkout, E02 conflict resolution and combined verification/status updates. Preserve all eighteen original main-checkout deletions and existing worktrees. E02 remains pending main acceptance until combined TypeScript, source tests, Windows packaging and packaged smoke checks pass.
+
+
+### E02 final integration acceptance — December 28, 2026
+
+E02 is **Complete and integrated** from `codex/e02-image-tiles` (`2aac527`, implementation `8981a63`) with published S02/S03 main `dadaa74`. The host retains C05 workspace actions and E01 role/frozen-scene enforcement while adding the native pyramid worker, synthetic tile protocol and bounded viewport renderer. The merged packaged regression uses the tiled renderer through workspace switching and retains the held player canvas.
+
+Combined validation passes TypeScript, **all 158 tests in sixteen files**, Windows packaging and the packaged two-window/native/tile/privacy/workspace smoke test (10.8 seconds; runner 12.7 seconds). The expected unauthorized-workspace-sender message is a negative test. The final package uses a plain temporary directory so sharp/libvips native libraries are unpacked; the initial hidden-temp build was replaced. No dependency, database-schema or production timeout changes are needed. G03 retains physical mixed-monitor/4K performance certification.
+
+Main's eighteen original tracked deletions remain deleted. Concurrent C07 implementation and its Active claim remain unpublished and preserved, including shared host/board edits. C07 is separately owned; D01/D02 remain gated on C07, and E03 remains gated on D02. B08 and F01 remain prerequisite-ready. See [E02 contract](docs/contracts/E02.md).
