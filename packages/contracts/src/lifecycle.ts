@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { idSchema, recordReferenceSchema, revisionSchema } from './domain';
+import { combatSchema, resourcesSchema } from './rules';
 
 const name = z.string().trim().min(1).max(256);
 const uniqueIds = z.array(idSchema).max(256).refine(ids => new Set(ids).size === ids.length, 'Duplicate identity');
@@ -15,6 +16,7 @@ export const campaignDocumentSchema = z.object({ schema: z.literal('campaign.v1'
   image: z.string().regex(/^[a-f0-9]{64}$/).optional(), description: z.string().max(100000).optional(), ruleset: z.literal('SRD 5.2.1').optional(),
   party: uniqueIds, elapsedSeconds: revisionSchema }).strict();
 export const entityDocumentSchema = z.object({ schema: z.literal('entity.v1'), name,
+  resources: resourcesSchema.optional(),
   hp: z.number().int().min(0).max(Number.MAX_SAFE_INTEGER), maxHp: z.number().int().min(1).max(Number.MAX_SAFE_INTEGER),
   inventory: z.array(z.object({ definitionId: idSchema, quantity: revisionSchema }).strict()).max(1024),
   effects: z.array(sharedEffectSchema).max(256).refine(e => new Set(e.map(v => v.id)).size === e.length, 'Duplicate effect') }).strict();
@@ -28,6 +30,7 @@ export const sessionDocumentSchema = z.object({ schema: z.literal('session.v1'),
 }).strict().refine(s => (s.status === 'complete') === (s.completedAt !== undefined), 'Completion timestamp must match status');
 export const templateIdentitySchema = z.object({ schema: z.literal('area-template.v1'), name, locationId: idSchema.optional() }).strict();
 export const encounterIdentitySchema = z.object({ schema: z.literal('encounter.v1'), name, sessionId: idSchema,
+  combat: combatSchema.optional(),
   locationId: idSchema.optional(), templateId: idSchema.optional() }).strict();
 export const placementDocumentSchema = z.object({ schema: z.literal('placement.v1'), entityId: idSchema, encounterId: idSchema,
   xFeet: z.number().finite(), yFeet: z.number().finite(), elevationFeet: z.number().finite(),

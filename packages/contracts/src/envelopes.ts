@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { editorCommitSchema } from './documents';
+import { combatConfigureSchema, rulesSpendSchema, resourcesSchema } from './rules';
 import { expectedRecordVersionsSchema, idSchema, revisionSchema, versionConflictSchema } from './domain';
 import { playerSelectionSchema, privateSnapshotSchema, publicSceneSchema } from './projections';
 import { campaignDocumentSchema, entityDocumentSchema, locationDocumentSchema, memberSchema, clockHandoffSchema } from './lifecycle';
@@ -14,6 +15,16 @@ const commandHeader = {
 
 /** Only reviewed command shapes are admitted. New handlers must extend this union. */
 export const worldCommandSchema = z.discriminatedUnion('operation', [
+  z.object({ ...commandHeader, operation: z.literal('combat.configure'), sessionId: idSchema, payload: combatConfigureSchema }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('combat.start'), sessionId: idSchema,
+    payload: z.object({ encounterId: idSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('combat.next'), sessionId: idSchema,
+    payload: z.object({ encounterId: idSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('combat.stop'), sessionId: idSchema,
+    payload: z.object({ encounterId: idSchema }).strict() }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('rules.spend'), sessionId: idSchema, payload: rulesSpendSchema }).strict(),
+  z.object({ ...commandHeader, operation: z.literal('rules.resources'), sessionId: idSchema,
+    payload: z.object({ entityId: idSchema, resources: resourcesSchema, ruling: z.string().trim().min(1).max(2048) }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.undo'), sessionId: idSchema, payload: z.object({ groupId: idSchema }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('session.redo'), sessionId: idSchema, payload: z.object({ groupId: idSchema }).strict() }).strict(),
   z.object({ ...commandHeader, operation: z.literal('editor.commit'), payload: editorCommitSchema }).strict(),
