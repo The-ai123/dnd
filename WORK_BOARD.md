@@ -1,6 +1,6 @@
 # Agent work board — task status and scheduling authority
 
-Updated: December 26, 2026. B06, C05 and E01 are integrated into main. S02 and S03 are Complete with reviewed production-seed acceptance and final regression evidence. The user authorized publishing this content work; eighteen original local deletions remain preserved outside the commit.
+Updated: December 28, 2026. F01 is Complete locally on `codex/f01-rules` in `.worktrees/f01`; main integration is pending. B06, C05 and E01 are integrated into the base, with S02/S03 production-seed acceptance retained. Main's eighteen original deletions, concurrent C07 edits and independent E02 work remain outside this branch's changes.
 
 ## 1. Status rules
 
@@ -70,7 +70,7 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 | E06 | Around routing/measurement and Over/Through | To Do | — | A04, E03, B06 | Build |
 | E07 | Wall/door/radius visibility/exploration memory | To Do | — | E01, E03 | Build |
 | E08 | Frozen/staging/live/replay player-window lifecycle | To Do | — | E01, E07, D04 | Build |
-| F01 | Initiative/rounds/actions/resources/movement budgets | To Do | — | B05, B06, B01 | Build |
+| F01 | Initiative/rounds/actions/resources/movement budgets | Complete | Codex — F01 chat (`codex/f01-rules`, local) | B05, B06, B01 | Build |
 | F02 | Effects/modifiers/triggers/timers/defenses/concentration | To Do | — | A01, F01 | Build |
 | F03 | Persisted resolution stack and reaction/ruling prompts | To Do | — | B08, F02 | Build |
 | F04 | Guided leveling/multiclass choice ledger | To Do | — | A02A, D01, F02 | Build |
@@ -84,11 +84,11 @@ P tasks are completed planning deliverables. A–G/S tasks use completion criter
 ### To Do / Active / Complete snapshot
 
 - **To Do:** remaining tasks in the table above.
-- **Active:** no live S03 owner remains; S03 acceptance is complete. E02 awaits separate integration.
-- **Complete on this integrated base:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05 and E01.
+- **Active:** no task is claimed Active on this branch; independent main C07 work and E02 integration remain separate.
+- **Complete on this branch:** P01, P02, P03, A01, A02, A02A, A02B, A03, A04, A05, B01, B02, B03, B04, B05, B06, B07, S01, S02, S03, C05, E01 and F01. F01 still needs main integration.
 - **Latest integration:** E01 `5acd0e6` reconciled with B06 `d6678f1` and C05 `2f18706`/`d29cf55`. S02/S03 content is included in the authorized content publication; existing deletions remain excluded.
 - **C05 integration:** chooser, creation/switching, Home and durable tabs pass all acceptance checks; see [C05 contract](docs/contracts/C05.md).
-- **Next:** C07 is recommended next to unlock D01/D02 and consume the completed content seed. B08 and F01 are also prerequisite-ready. E02 has a separate completed branch awaiting integration and verification; E04/E07/E08 retain their other prerequisites.
+- **Next:** preserve independent C07 work to unlock D01/D02. B08 remains ready; F02 is prerequisite-ready wherever F01 is integrated. E02 has a separate completed branch awaiting integration and verification; E04/E07/E08 retain their other prerequisites.
 
 ### Current ready work after S03 acceptance
 
@@ -96,7 +96,8 @@ The following lanes have completed prerequisites. Each new owner must claim exac
 
 | Lane | Ready work / scope boundary | Coordination and next unlock |
 | --- | --- | --- |
-| B08 / F01 | Recovery intents / initiative and resources | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
+| B08 | Recovery intents | Consume [B06](docs/contracts/B06.md); preserve recorded phases, cursor and linked consequences |
+| F02 | Effects and turn triggers | Consume [F01](docs/contracts/F01.md) after integration; preserve explicit transitions, clocks and grouped spending |
 | S03 | Complete: reviewed offline seed and source parity | [Acceptance contract](docs/contracts/S03.md); D01 still requires C07 |
 | C07 | Global library/campaign-copy/update workflows | B03/B07/C05 are complete on this branch; consume [C05](docs/contracts/C05.md). No downstream task is claimed. |
 | E01 | Complete and integrated into main | Public/private projections and epochs verified; E04/E07/E08 retain other prerequisites |
@@ -435,3 +436,11 @@ All earlier S03 To Do/pending/review-only handoffs above are historical and supe
 The user requested “update git and TODO and list what is next”. Publish the completed S02/S03 implementation, reviewed production seed, source/correction evidence, regression fixtures and current status documents on main. Preserve all eighteen original tracked deletions and `.worktrees/`; exclude Python caches and temporary verification output. The earlier no-publication statements describe the implementation scope before this new authorization.
 
 Recommended next: **C07**, global library/campaign-copy/update workflows (B03/B07/C05 complete), then **D01**, editors and bundled-data integration, and **D02**, saved location/area templates. Independent ready work is **B08**, recovery of in-flight work, and **F01**, initiative/actions/resources. **E02** already has a separate completed branch; integrate and verify it before changing its main-board status. No downstream implementation is claimed by this publication.
+
+### F01 completed claim — December 28, 2026
+
+Codex — this chat owns `codex/f01-rules` in `.worktrees/f01`, based on `dadaa74`. B01/B05/B06 are Complete. Write scope: `packages/contracts/src/{rules,lifecycle,envelopes,index}.ts`, `packages/domain/src/{rules,index}.ts`, `packages/engine/src/{rules,sessions,index}.ts`, `packages/persistence/src/lifecycle.ts`, `tests/integration/rules.test.ts`, `docs/contracts/F01.md`, WORK_BOARD.md, IMPLEMENTATION_PLAN.md and IMPLEMENTATION_STATUS.md. Preserve the main checkout's eighteen tracked deletions and independent E02 work. No downstream task, publication or merge is claimed.
+
+Completion evidence: strict commands and canonical ledgers implement app/manual initiative, explicit ties/order, zero-HP skip/removal, editable queues with acted-turn preservation, reaction/turn allowance refresh, finite/unlimited canonical resources, warning-only overspending, fractional movement cost fixtures and explicit six-second rounds. Seconds follow only their campaign and tick inactive shared entities; turn triggers remain for F02. B06 groups restore linked spending/targets/timers and recorded rolls through undo/redo, restart and idempotent retries, with external-conflict protection. Encounter ownership, completed-state freezing and durable links are enforced transactionally.
+
+TypeScript and all **168 integration/geometry tests in sixteen files** are verified: the full run passed 167, and the existing large seed-load test passed an isolated rerun with `--testTimeout=60000` after exceeding its default five-second deadline. All **21 F01 cases** also pass independently. Tests ran serially with Windows junction access; exact LF source/generated bytes were restored in this isolated worktree after the initial checkout's CRLF conversion caused hash failures. No source assertions, production timeouts, dependencies or schema versions changed. `git diff --check` passes. See [F01 contract](docs/contracts/F01.md). Status is **Complete locally**, reviewed on this branch; main integration/publication and production Play UI remain separate. Main's concurrent C07 work and original deletions remain untouched.

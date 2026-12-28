@@ -23,6 +23,7 @@ export function validateLifecycle(reader: CommandReader): void {
   };
   const reservations = new Map<string, string>();
   const placed = new Set<string>();
+  const runningSessions = new Set<string>();
   for (const [identity, doc] of typed) {
     const [kind, id] = identity.split(':');
     const targets: RecordReference[] = [];
@@ -68,6 +69,14 @@ export function validateLifecycle(reader: CommandReader): void {
       if (doc.locationId) link('location', doc.locationId);
     } else if (doc.schema === 'encounter.v1') {
       link('session', doc.sessionId);
+      if (doc.combat?.status === 'running') {
+        if (runningSessions.has(doc.sessionId)) reject('Only one running combat per session');
+        runningSessions.add(doc.sessionId);
+      }
+      for (const participant of doc.combat?.participants ?? []) {
+        link('entity', participant.entityId);
+        if (!required('session', doc.sessionId).members.some(m => m.kind === 'entity' && m.recordId === participant.entityId)) reject('Initiative requires session membership');
+      }
       if (doc.locationId) {
         link('location', doc.locationId);
         if (!required('session', doc.sessionId).members.some(m => m.kind === 'location' && m.recordId === doc.locationId)) reject('Encounter location requires session membership');
@@ -102,6 +111,12 @@ export function guardLifecycleChanges(reader: CommandReader, command: WorldComma
     if (!old || !marked(old.json)) continue;
     if (!(change.reference.kind in lifecycleSchemas)) continue;
     const doc = JSON.parse(old.json);
+    if (doc.schema === 'encounter.v1') {
+      const owningSession = sessions.find(s => s.id === doc.sessionId);
+      if (owningSession?.status === 'complete') reject('Completed encounter state is frozen');
+      if (!('sessionId' in command) || command.sessionId !== doc.sessionId) reject('Encounter changes require owning session');
+      if (change.value && JSON.parse(change.value.json).sessionId !== doc.sessionId) reject('Encounter session identity is immutable');
+    }
     if (doc.schema === 'session.v1' && doc.status === 'complete') reject('Every completed-session field is frozen');
     if (doc.schema === 'placement.v1') {
       const entityOwner = sessions.find(s => s.status === 'in-progress' && s.members.some(m => m.kind === 'entity' && m.recordId === doc.entityId));
@@ -128,7 +143,7 @@ export function guardLifecycleChanges(reader: CommandReader, command: WorldComma
     }
     if (doc.schema === 'campaign.v1') {
       const next = JSON.parse(change.value.json);
-      if (next.elapsedSeconds !== doc.elapsedSeconds && command.operation !== 'campaign.advance-clock' && !reversing) reject('Clock changes require explicit clock advancement');
+      if (next.elapsedSeconds !== doc.elapsedSeconds && !['campaign.advance-clock', 'combat.next'].includes(command.operation) && !reversing) reject('Clock changes require explicit clock advancement');
     }
     if (doc.schema === 'entity.v1') {
       const next = JSON.parse(change.value.json);

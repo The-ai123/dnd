@@ -1,4 +1,5 @@
 /** Pure domain primitives. No Electron, UI, storage or wall-clock dependencies. */
+export * from './rules';
 export type WindowRole = 'storyteller' | 'player';
 export type PresentationContext = 'live' | 'staging' | 'replay' | 'frozen';
 

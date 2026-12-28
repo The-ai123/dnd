@@ -89,6 +89,27 @@ export interface SessionStartAdmission {
   now(): string;
 }
 
+/** Shared explicit clock plan for out-of-combat advances and completed combat rounds. */
+export function advanceCampaignClock(reader: CommandReader, command: WorldCommand, session: SessionDocument, seconds: number): RecordChange[] {
+  const reference = ref('campaign', session.campaignId);
+  const campaign = campaignDocumentSchema.parse(JSON.parse(read(reader, command, reference).json));
+  campaign.elapsedSeconds += seconds;
+  if (!campaignDocumentSchema.safeParse(campaign).success) reject('Campaign clock exceeds supported range');
+  const changes = [replace(reader, reference, campaign)];
+  for (const record of reader.list('entity')) {
+    const parsed = entityDocumentSchema.safeParse(JSON.parse(record.json));
+    if (!parsed.success) continue;
+    const entity = parsed.data;
+    if (!entity.effects.some(e => e.clockCampaignId === session.campaignId && !e.turnTrigger && e.remainingSeconds > 0)) continue;
+    read(reader, command, record);
+    for (const effect of entity.effects) {
+      if (effect.clockCampaignId === session.campaignId && !effect.turnTrigger) effect.remainingSeconds = Math.max(0, effect.remainingSeconds - seconds);
+    }
+    changes.push(replace(reader, record, entity));
+  }
+  return changes;
+}
+
 /** Installed by the trusted world host, after its backup coordinator is available. */
 export function sessionHandlers(admission: SessionStartAdmission): Partial<Record<WorldCommand['operation'], CommandHandler>> {
   const handler: CommandHandler = (reader, command) => {
@@ -144,22 +165,14 @@ export function sessionHandlers(admission: SessionStartAdmission): Partial<Recor
       changes.push(replace(reader, reference, entity));
     } else if (command.operation === 'campaign.advance-clock') {
       const session = parseSession(reader, command, command.sessionId);
-      const reference = ref('campaign', session.campaignId);
-      const campaign = campaignDocumentSchema.parse(JSON.parse(read(reader, command, reference).json));
-      campaign.elapsedSeconds += command.payload.seconds;
-      campaignDocumentSchema.parse(campaign);
-      changes.push(replace(reader, reference, campaign));
-      for (const record of reader.list('entity')) {
-        const parsed = entityDocumentSchema.safeParse(JSON.parse(record.json));
-        if (!parsed.success) continue;
-        const entity = parsed.data;
-        if (!entity.effects.some(e => e.clockCampaignId === session.campaignId && !e.turnTrigger && e.remainingSeconds > 0)) continue;
-        read(reader, command, record);
-        for (const effect of entity.effects) {
-          if (effect.clockCampaignId === session.campaignId && !effect.turnTrigger) effect.remainingSeconds = Math.max(0, effect.remainingSeconds - command.payload.seconds);
+      for (const record of reader.list('encounter')) {
+        const encounter = JSON.parse(record.json);
+        if (encounter.schema === 'encounter.v1' && encounter.sessionId === command.sessionId) {
+          read(reader, command, record);
+          if (encounter.combat?.status === 'running') reject('Advance combat through Next Turn; Stop combat before explicit time advancement');
         }
-        changes.push(replace(reader, record, entity));
       }
+      changes.push(...advanceCampaignClock(reader, command, session, command.payload.seconds));
     } else reject('Lifecycle operation is not installed');
     return { changes };
   };
